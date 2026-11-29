@@ -702,7 +702,7 @@
     },
     "movement/bagan-art": {
       "completed": true,
-      "content_sha256": "18d6da223b53756b537ee17fb9f48f70acd228cb553b07ac6f21144e542b7d75",
+      "content_sha256": "cd5a710dde998d001bc413d76e23b57174a016bf6190243bcc367294a04a5d44",
       "history": [
         {
           "accepted": true,
@@ -711,7 +711,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "3f90e6318239a586d1c35a7cd3c98ae7815789c8",
       "tags": []
     },
     "movement/baghdad-modern-art-group": {
@@ -5209,7 +5209,7 @@
     },
     "movement/newar-art": {
       "completed": true,
-      "content_sha256": "2a21753ef5ead99edebcbeb4bd9fcf9122509c97bb563fd801a16e0a6fa17e01",
+      "content_sha256": "6fd3ca1875a5f9213074a618d436568d4692daa6730f40b3d9f359f7c00d2768",
       "history": [
         {
           "accepted": true,
@@ -5218,7 +5218,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "3f90e6318239a586d1c35a7cd3c98ae7815789c8",
       "tags": []
     },
     "movement/ngati-tarawhai-whakairo": {
@@ -5488,7 +5488,7 @@
     },
     "movement/pala-art": {
       "completed": true,
-      "content_sha256": "e27f02b4254d07bc9a80ac0d5437b53e878496e41cf94061898911e9ef981c80",
+      "content_sha256": "0871168ee5a5df231c5260f9f7c5fa36a88ae8c076ad8d40fe6751947ce250e8",
       "history": [
         {
           "accepted": true,
@@ -5509,7 +5509,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "3f90e6318239a586d1c35a7cd3c98ae7815789c8",
       "tags": [
         {
           "evidence": "蝋型鋳造による八金属合金の小型\nブロンズ像",
@@ -5517,6 +5517,7 @@
           "source_locator": "entities/movements/pala-art.md#定義と範囲",
           "source_refs": [
             "https://mapacademy.io/article/pala-bronze-sculptures/",
+            "https://rubinmuseum.org/projecthimalayanart/glossary/pala-dynasty/",
             "https://www.metmuseum.org/art/collection/search/38934",
             "https://www.wikidata.org/wiki/Q216243"
           ]

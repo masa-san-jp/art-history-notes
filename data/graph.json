@@ -2238,6 +2238,12 @@
       ],
       "relations": [
         {
+          "type": "influenced_by",
+          "target": "movement/pala-art",
+          "certainty": "scholarly",
+          "source": "https://en.wikipedia.org/wiki/Pala_Empire"
+        },
+        {
           "type": "diffused_to",
           "target": "place/new-york-city",
           "certainty": "scholarly",
@@ -2260,6 +2266,11 @@
           "note": "UNESCO世界遺産センターのバガン登録ページ（2019年登録）。仏教美術・建築の卓越した 集積とし、塔・寺院・僧院・巡礼地・壁画・彫刻を含む8つの構成資産・3,595件の記録された 建造物を記す"
         },
         {
+          "url": "https://en.wikipedia.org/wiki/Pala_Empire",
+          "kind": "reference",
+          "note": "『Pala Empire』の項（2026-11-30 取得、版1380700178）。「ベンガルとビハールのパーラ朝期の美術は、ネパール・ビルマ・スリランカ・ジャワの美術に影響した」と記し、典拠にStella Kramrisch『Exploring India's Sacred Art』（1994）を挙げる。二次情報"
+        },
+        {
           "url": "https://www.metmuseum.org/art/collection/search/39188",
           "kind": "institutional",
           "note": "メトロポリタン美術館収蔵《立像仏》（ビルマ、パガン期）"
@@ -2271,7 +2282,7 @@
         }
       ],
       "status": "draft",
-      "updated": "2026-09-16",
+      "updated": "2026-11-30",
       "path": "entities/movements/bagan-art.md"
     },
     "movement/baghdad-modern-art-group": {
@@ -14331,7 +14342,14 @@
           "target": "place/kathmandu"
         }
       ],
-      "relations": [],
+      "relations": [
+        {
+          "type": "influenced_by",
+          "target": "movement/pala-art",
+          "certainty": "scholarly",
+          "source": "https://rubinmuseum.org/projecthimalayanart/glossary/pala-dynasty/"
+        }
+      ],
       "sources": [
         {
           "url": "https://rubinmuseum.org/projecthimalayanart/glossary/newar/",
@@ -14340,6 +14358,11 @@
         {
           "url": "https://rubinmuseum.org/projecthimalayanart/essays/jivaramas-sketchbook/",
           "kind": "institutional"
+        },
+        {
+          "url": "https://rubinmuseum.org/projecthimalayanart/glossary/pala-dynasty/",
+          "kind": "institutional",
+          "note": "ルービン美術館 Project Himalayan Art 用語集「Pala Dynasty」。2026-11-30 取得"
         },
         {
           "url": "https://www.getty.edu/vow/AATFullDisplay?find=&logic=AND&note=&english=Y&subjectid=300018822",
@@ -14355,7 +14378,7 @@
         }
       ],
       "status": "verified",
-      "updated": "2026-08-25",
+      "updated": "2026-11-30",
       "path": "entities/movements/newar-art.md"
     },
     "movement/ngati-tarawhai-whakairo": {
@@ -15324,13 +15347,18 @@
           "note": "『Pala Bronze Sculptures』の項。ビハール・西ベンガル（現バングラデシュ含む）で 8〜12世紀に栄えた様式とし、蝋型鋳造による八金属合金のブロンズ像（仏・観音・ターラー等）が 個人礼拝用に小型・可搬に作られたと記す"
         },
         {
+          "url": "https://rubinmuseum.org/projecthimalayanart/glossary/pala-dynasty/",
+          "kind": "institutional",
+          "note": "ルービン美術館 Project Himalayan Art 用語集「Pala Dynasty」（2026-11-30 取得）。パーラ朝を北東インドで8〜12世紀に統治しナーランダー・ヴィクラマシーラー・オダンタプリーを庇護したとし、その美術が12〜13世紀のネワールとチベットの美術生産を触発したと記す"
+        },
+        {
           "url": "https://www.metmuseum.org/art/collection/search/38934",
           "kind": "institutional",
           "note": "メトロポリタン美術館収蔵《ターラー》（インド、ビハール州、パーラ期、12世紀、 銀象嵌ブロンズ）"
         }
       ],
       "status": "draft",
-      "updated": "2026-09-16",
+      "updated": "2026-11-30",
       "path": "entities/movements/pala-art.md"
     },
     "movement/papunya-tula": {
@@ -78227,6 +78255,13 @@
     },
     {
       "from": "movement/bagan-art",
+      "type": "influenced_by",
+      "to": "movement/pala-art",
+      "certainty": "scholarly",
+      "source": "https://en.wikipedia.org/wiki/Pala_Empire"
+    },
+    {
+      "from": "movement/bagan-art",
       "type": "diffused_to",
       "to": "place/new-york-city",
       "certainty": "scholarly",
@@ -80166,6 +80201,13 @@
       "from": "movement/neoconcretismo",
       "type": "originated_in",
       "to": "place/rio-de-janeiro"
+    },
+    {
+      "from": "movement/newar-art",
+      "type": "influenced_by",
+      "to": "movement/pala-art",
+      "certainty": "scholarly",
+      "source": "https://rubinmuseum.org/projecthimalayanart/glossary/pala-dynasty/"
     },
     {
       "from": "movement/newar-art",
@@ -95939,6 +95981,12 @@
       "derived": true
     },
     {
+      "from": "movement/pala-art",
+      "type": "influenced",
+      "to": "movement/bagan-art",
+      "derived": true
+    },
+    {
       "from": "place/new-york-city",
       "type": "received",
       "to": "movement/bagan-art",
@@ -97052,6 +97100,12 @@
       "from": "movement/suprematism",
       "type": "answered_by",
       "to": "movement/neoconcretismo",
+      "derived": true
+    },
+    {
+      "from": "movement/pala-art",
+      "type": "influenced",
+      "to": "movement/newar-art",
       "derived": true
     },
     {

@@ -43,12 +43,15 @@ sources:
     note: "『Pala Bronze Sculptures』の項。ビハール・西ベンガル（現バングラデシュ含む）で
       8〜12世紀に栄えた様式とし、蝋型鋳造による八金属合金のブロンズ像（仏・観音・ターラー等）が
       個人礼拝用に小型・可搬に作られたと記す"
+  - url: "https://rubinmuseum.org/projecthimalayanart/glossary/pala-dynasty/"
+    kind: institutional
+    note: "ルービン美術館 Project Himalayan Art 用語集「Pala Dynasty」（2026-11-30 取得）。パーラ朝を北東インドで8〜12世紀に統治しナーランダー・ヴィクラマシーラー・オダンタプリーを庇護したとし、その美術が12〜13世紀のネワールとチベットの美術生産を触発したと記す"
   - url: "https://www.metmuseum.org/art/collection/search/38934"
     kind: institutional
     note: "メトロポリタン美術館収蔵《ターラー》（インド、ビハール州、パーラ期、12世紀、
       銀象嵌ブロンズ）"
 status: draft
-updated: 2026-09-16
+updated: 2026-11-30
 ---
 
 # パーラ美術 / Pala Art
@@ -79,9 +82,17 @@ MAP Academyの記事「[Pala Bronze Sculptures](https://mapacademy.io/article/pa
 `diffused_to place/new-york-city`を張り、asia-south起源からamericas-northへの接続を
 記録した。
 
+## 他の文化圏への影響
+
+ルービン美術館の用語集は、パーラ朝期の彫刻・絵画・彩色写本・遺跡が12〜13世紀のネワール・チベットの
+美術生産を触発したと記す。これは受け手側の[ネワール美術](newar-art.md)に
+`influenced_by movement/pala-art`として記録した。ビルマについては[バガン美術](bagan-art.md)側に
+同じ向きで記録した（出典はKramrischを引くWikipediaで二次情報）。**未確認**: チベット側の
+movementはまだ本KBにパーラ朝への関係を持たない（メンリ派は成立が14世紀以降でネワール経由）。
+
 ## 未着手
 
 - 代表的な仏像・写本を work エンティティとして立てるかどうか
 - パーラ朝歴代の王を person エンティティとして立てるかどうか
-- シュリーヴィジャヤ美術との様式的関係（`influenced_by`）を明示するかどうか（今回は
-  シュリーヴィジャヤ側の本文にのみ記述）
+- 時間・空間の項目はMAP Academyの1資料に依拠しており、ナーランダーを`originated_in`の代表点と
+  する妥当性（実体はビハール・ベンガル全域）は確かめていないため、draftのままとした
