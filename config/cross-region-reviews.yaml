@@ -27,13 +27,6 @@ reviews:
   sources:
   - https://www.wikidata.org/wiki/Q1825525
   - https://en.wikipedia.org/wiki/Freake_Painter
-- movement_id: movement/bamana-sculpture
-  status: no-documented-cross-region-relation
-  checked: '2026-08-25'
-  note: 2026-08-25時点で、movement→movement relation、movement→placeのdiffused_to、space.active_in、movement→event/orgのexhibited_at→held_at/sited_inの4経路を、当該movementに登録された資料を対象に確認した。起源region外への文書化された接続は確認できない。未確認なのは、資料化されていない個人間往来・展示・受容、ならびに視覚的類似だけであり、視覚的類似から因果関係は推定していない。
-  sources:
-  - https://africanarchive.org/en/staemme/bamana
-  - https://www.metmuseum.org/art/collection/search/310864
 - movement_id: movement/baroque
   status: no-documented-cross-region-relation
   checked: '2026-08-25'
@@ -104,20 +97,6 @@ reviews:
   sources:
   - https://commons.wikimedia.org/wiki/File%3APrima_esposizione_triennale_1891_-_catalogo_ufficiale_illustrato_%28IA_primaesposizione00trie%29.pdf
   - https://www.treccani.it/enciclopedia/divisionismo/
-- movement_id: movement/jain-manuscript-painting
-  status: no-documented-cross-region-relation
-  checked: '2026-08-25'
-  note: 2026-08-25時点で、movement→movement relation、movement→placeのdiffused_to、space.active_in、movement→event/orgのexhibited_at→held_at/sited_inの4経路を、当該movementに登録された資料を対象に確認した。起源region外への文書化された接続は確認できない。未確認なのは、資料化されていない個人間往来・展示・受容、ならびに視覚的類似だけであり、視覚的類似から因果関係は推定していない。
-  sources:
-  - https://chitrolekha.com/ns/v8n1/v8n102.pdf
-  - https://doi.org/10.21659/cjad.81.v8n102
-- movement_id: movement/jinling-eight-masters
-  status: no-documented-cross-region-relation
-  checked: '2026-08-25'
-  note: 2026-08-25時点で、movement→movement relation、movement→placeのdiffused_to、space.active_in、movement→event/orgのexhibited_at→held_at/sited_inの4経路を、当該movementに登録された資料を対象に確認した。起源region外への文書化された接続は確認できない。未確認なのは、資料化されていない個人間往来・展示・受容、ならびに視覚的類似だけであり、視覚的類似から因果関係は推定していない。
-  sources:
-  - https://www.comuseum.com/painting/schools/eight-masters-of-nanjing/
-  - https://www.metmuseum.org/art/collection/search/36130
 - movement_id: movement/kamasan-painting
   status: no-documented-cross-region-relation
   checked: '2026-08-25'

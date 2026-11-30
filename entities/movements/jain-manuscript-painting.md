@@ -27,7 +27,8 @@ claims:
   - {field: kind, source: "https://www.metmuseum.org/essays/jain-manuscript-painting", certainty: scholarly}
 space:
   - {role: originated_in, target: place/patan}
-relations: []
+relations:
+  - {type: diffused_to, target: place/new-york-city, certainty: scholarly, source: "https://www.metmuseum.org/art/collection/search/74883"}
 sources:
   - url: "https://www.metmuseum.org/essays/jain-manuscript-painting"
     kind: institutional
@@ -57,7 +58,7 @@ images:
     license: cc0
     note: "《デーヴァーナンダーの十四の吉夢》『カルパスートラ』写本葉、不透明水彩・金・紙、c.1465年、グジャラート（ジャウンプル）。メトロポリタン美術館蔵（isPublicDomain: true）。紙への転換後、金とラピスラズリを用いた成熟期の様式を示す（John Guy の Met essay が同一葉に言及）"
 status: verified
-updated: 2026-08-25
+updated: 2026-12-01
 ---
 
 # ジャイナ写本絵画 / Jain manuscript painting
@@ -190,6 +191,16 @@ Vikrama暦から西暦への換算の一次的根拠）には当たっていな�
 （[Lahoti 2024](https://chitrolekha.com/ns/v8n1/v8n102.pdf), p.4、p.11-13）、単一都市への収斂は
 実態の単純化になりうる。一次資料には当たっていない。
 
+### 域外での受容地点——ニューヨーク
+
+動いたのは**物**である。メトロポリタン美術館はグジャラート産のジャイナ写本表紙（Patli）一対のうち
+1点（12世紀初頭、1984.496.33b、マリー＝エレーヌ及びガイ・ウェイユ寄贈、1984年）を収蔵し、
+文化を「India (Gujarat)」と記録している（[Met 74883](https://www.metmuseum.org/art/collection/search/74883)、
+取得元: Met Open Access API、2026-12-01、isPublicDomain: true）。
+`diffused_to place/new-york-city` は**この作例が域外（americas-north）の美術館に入っている
+収蔵地点**を記録するにとどめ、ニューヨークの美術運動への影響は主張しない。
+
+**未確認**: 作例がインドからニューヨークへ渡った経路・年代。Met の記録は寄贈の年（1984年）までしか示さない。
 ## 未着手
 
 - Getty AATにおける該当語彙のsubjectid特定——カーングラ派調査時と同じ理由でAATServletのテキスト
