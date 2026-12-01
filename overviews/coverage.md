@@ -1,5 +1,5 @@
 ---
-as_of: 2026-11-26
+as_of: 2026-12-02
 depends_on: []
 ---
 
@@ -12,9 +12,9 @@ depends_on: []
 受け入れ条件の閾値も同じファイルに置いてある（issue #1 と対応）。
 
 <!-- generated:coverage:start -->
-データの最新日: 2026-11-26 — `uv run --locked python tools/build_graph.py` が生成（手で書き換えない）
+データの最新日: 2026-12-02 — `uv run --locked python tools/build_graph.py` が生成（手で書き換えない）
 
-movement **181** 件（stub 0件は不算入）／内訳 {'draft': 54, 'stub': 0, 'verified': 127}
+movement **181** 件（stub 0件は不算入）／内訳 {'draft': 51, 'stub': 0, 'verified': 130}
 concept **12** 件 / method **4** 件 / method→work|movement **3** 本
 
 | 文化圏 | 9BCE | 4C | 6C | 7C | 8C | 9C | 10C | 11C | 12C | 13C | 14C | 15C | 16C | 17C | 18C | 19C | 20C | 21C | 年代不明 | 計 |
@@ -23,7 +23,7 @@ concept **12** 件 / method **4** 件 / method→work|movement **3** 本
 | europe-east（中東欧・ロシア・ビザンツ圏） |  | 1 |  |  |  |  |  |  | 1 | 1 | 1 | 1 | 2 | 2 | 1 | 1 | 3 |  |  | 14 |
 | americas-north（北米） |  |  |  |  |  |  |  |  |  | 1 |  |  |  | 1 | 1 | 1 | 4 |  | 1 | 9 |
 | mena（中東・北アフリカ） ※非西洋 |  |  |  |  |  |  |  |  | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 | 3 |  |  | 12 |
-| africa-sub（サブサハラ・アフリカ） ※非西洋 | 1 |  |  |  |  | 1 | 1 | 1 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 3 |  | 2 | 18 |
+| africa-sub（サブサハラ・アフリカ） ※非西洋 | 1 |  |  |  |  | 1 | 1 | 1 | 2 | 1 | 1 | 2 |  | 1 | 1 | 1 | 3 |  | 2 | 18 |
 | asia-central（中央アジア・チベット・モンゴル） ※非西洋 |  |  |  |  |  |  |  |  |  |  |  | 3 | 1 | 1 | 1 | 1 | 1 |  |  | 8 |
 | asia-south（南アジア） ※非西洋 |  |  |  |  | 1 | 1 |  | 1 | 1 | 1 | 1 | 1 | 2 | 3 | 2 | 1 | 2 |  | 1 | 18 |
 | asia-southeast（東南アジア） ※非西洋 |  |  | 1 | 1 |  | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 4 |  |  | 17 |

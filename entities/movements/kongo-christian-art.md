@@ -14,11 +14,9 @@ authority:
   jpsearch: null
   none_reason: null
 time:
-  start: "1509"
-  end: "17XX"
-  display: "ポルトガル人が1483年にコンゴ川河口に到達し、王ジョアン1世の子アフォンソ・
-    ムヴェンバ・ア・ンジンガ（在位1509-1543年）の治世にキリスト教が国教として確立した。
-    16〜17世紀を範囲とした"
+  start: "1491"
+  end: null
+  display: "メトロポリタン美術館のHeilbrunn Timelineは『コンゴ・キリスト教の興隆』を1491〜1600年とし、1491年にコンゴ王が洗礼を受けてジョアン1世となり、キリスト教が国教となったと記す。終期は出典で確認できていない"
 naming:
   self_identified: false
   named_by: null
@@ -29,7 +27,7 @@ naming:
     そのものではなくコンゴ王国自体の項目（Q796583）を代わりに登録した——様式単独の項目は
     検索で特定できなかった"
 claims:
-  - {field: time, source: "https://en.wikipedia.org/wiki/Afonso_I_of_Kongo", certainty: scholarly}
+  - {field: time, source: "https://www.metmuseum.org/toah/ht/08/afc.html", certainty: scholarly}
   - {field: originated_in, source: "https://www.metmuseum.org/toah/ht/08/afc.html", certainty: scholarly}
   - {field: kind, source: "https://smarthistory.org/crucifix/", certainty: scholarly}
 evidence: []
@@ -58,8 +56,8 @@ sources:
   - url: "https://www.metmuseum.org/art/collection/search/318329"
     kind: institutional
     note: "メトロポリタン美術館収蔵《十字架像》（コンゴ人、コンゴ王国）"
-status: draft
-updated: 2026-09-16
+status: verified
+updated: 2026-12-02
 ---
 
 # コンゴ・キリスト教美術 / Kongo Christian Art
@@ -69,12 +67,21 @@ updated: 2026-09-16
 Smarthistoryの記事「[Crucifix (Kongo peoples)](https://smarthistory.org/crucifix/)」
 （学術資料）はこう記す（二次情報）。ポルトガル人が1483年にコンゴ川河口に到達した後、
 コンゴの支配者たちは急速にキリスト教を受容した。王[ンバンザ・コンゴ](../places/mbanza-kongo.md)
-を都とするアフォンソ1世（アフォンソ・ムヴェンバ・ア・ンジンガ、在位1509-1543年）の治世に
+を都とするアフォンソ1世（アフォンソ・ムヴェンバ・ア・ンジンガ）の治世に
 キリスト教が国教として確立し、コンゴの王室美術家たちは新しい信仰の図像体系の中で、ヨーロッパの
 図像的原型と現地の美意識を融合させた真鍮製十字架像を制作した。十字架は指導力・権威の象徴として
 発注され、ヨーロッパと同様に信仰の証・祭壇や墓の装飾として用いられたが、同時に伝統的なコンゴの
 宗教的物品と同様、護符・治療の道具としても機能した。アフォンソ1世はキリスト教を伝統的な信仰と
 結びつけることで「アフリカ化」したとされる。
+
+## 時間
+
+`start` は1491年とした。メトロポリタン美術館Heilbrunn Timelineの『Central Africa, 1400–1600 A.D.』
+（機関資料、Wayback 2025版を2026-12-02に確認）が「Rise of Kongo Christianity, 1491–1600」を
+立て、1491年にコンゴ王が洗礼を受けてジョアン1世となり、キリスト教が国教になったと記す。
+Smarthistoryは国教化を「16世紀初頭、アフォンソ王（Afonso Mvemba a Nzinga）」と記し、年は挙げない。
+**未確認**: アフォンソ1世の在位年（1509〜1543年とする英語版Wikipediaの記述のみ、二次情報）。
+**未確認**: 終期。Metの区分は1600年までだが、十字架像の制作が17世紀以降も続いたかは確かめていない。
 
 ## kind の判定
 
@@ -82,6 +89,11 @@ Smarthistoryの記事「[Crucifix (Kongo peoples)](https://smarthistory.org/cruc
 通じて、複数世代の鋳物師が十字架像・関連の宗教美術を制作し続けた点を、
 [アラウィー朝帝都建築](alaouite-imperial-architecture.md)・[ンドプ](ndop.md)と同型の
 構造と見た。
+
+## 空間
+
+`originated_in` はンバンザ・コンゴ（[place/mbanza-kongo](../places/mbanza-kongo.md)）。Metの
+Heilbrunn Timelineは、コンゴ王国の王がこの都から統治したと記す。
 
 ## ニューヨークでの収蔵
 
