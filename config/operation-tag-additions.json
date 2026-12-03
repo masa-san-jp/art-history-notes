@@ -242,7 +242,7 @@
     },
     "movement/conceptual-art": {
       "completed": true,
-      "content_sha256": "2b842bb00551e61467d549823c8bb7f6a50f714f28515c6ec229504fdfb7569f",
+      "content_sha256": "7a38d5261cadca56dda1bbf47c1ffe7e28b2b028a72fbf51013d495b55334ef8",
       "history": [
         {
           "accepted": true,
@@ -275,7 +275,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "3c2b53d487cd5afdcf3bdc46e03bc00697cfe683",
+      "source_commit": "3f90e6318239a586d1c35a7cd3c98ae7815789c8",
       "tags": [
         {
           "evidence": "all of the planning and decisions are made beforehand and the execution is\n> a perfunctory affair. The idea becomes a machine that makes the art.",
@@ -287,6 +287,7 @@
             "https://www.documenta.de/en/retrospective/documenta_5",
             "https://www.getty.edu/vow/AATFullDisplay?find=&logic=AND&note=&english=Y&subjectid=300264827",
             "https://www.kim-cohen.com/Assets/CourseAssets/Texts/LeWitt_Paragraphs%20(1967).pdf",
+            "https://www.tate.org.uk/art/art-terms/c/conceptual-art",
             "https://www.wikidata.org/wiki/Q203209"
           ]
         },
@@ -300,6 +301,7 @@
             "https://www.documenta.de/en/retrospective/documenta_5",
             "https://www.getty.edu/vow/AATFullDisplay?find=&logic=AND&note=&english=Y&subjectid=300264827",
             "https://www.kim-cohen.com/Assets/CourseAssets/Texts/LeWitt_Paragraphs%20(1967).pdf",
+            "https://www.tate.org.uk/art/art-terms/c/conceptual-art",
             "https://www.wikidata.org/wiki/Q203209"
           ]
         }
