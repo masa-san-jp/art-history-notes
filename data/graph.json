@@ -2644,6 +2644,12 @@
       ],
       "relations": [
         {
+          "type": "diffused_to",
+          "target": "place/new-york-city",
+          "certainty": "scholarly",
+          "source": "https://www.metmuseum.org/art/collection/search/310864"
+        },
+        {
           "type": "created_by",
           "target": "org/bamana-numu"
         }
@@ -2704,7 +2710,7 @@
         }
       ],
       "status": "verified",
-      "updated": "2026-08-25",
+      "updated": "2026-12-01",
       "path": "entities/movements/bamana-sculpture.md"
     },
     "movement/bamum-art": {
@@ -9170,7 +9176,14 @@
           "target": "place/patan"
         }
       ],
-      "relations": [],
+      "relations": [
+        {
+          "type": "diffused_to",
+          "target": "place/new-york-city",
+          "certainty": "scholarly",
+          "source": "https://www.metmuseum.org/art/collection/search/74883"
+        }
+      ],
       "sources": [
         {
           "url": "https://www.metmuseum.org/essays/jain-manuscript-painting",
@@ -9222,7 +9235,7 @@
         }
       ],
       "status": "verified",
-      "updated": "2026-08-25",
+      "updated": "2026-12-01",
       "path": "entities/movements/jain-manuscript-painting.md"
     },
     "movement/jingyeong-sansuhwa": {
@@ -9390,7 +9403,14 @@
           "target": "place/nanjing"
         }
       ],
-      "relations": [],
+      "relations": [
+        {
+          "type": "diffused_to",
+          "target": "place/new-york-city",
+          "certainty": "scholarly",
+          "source": "https://www.metmuseum.org/art/collection/search/36130"
+        }
+      ],
       "sources": [
         {
           "url": "https://www.wikidata.org/wiki/Q5348995",
@@ -9454,7 +9474,7 @@
         }
       ],
       "status": "verified",
-      "updated": "2026-08-25",
+      "updated": "2026-12-01",
       "path": "entities/movements/jinling-eight-masters.md"
     },
     "movement/joseon-genre-painting": {
@@ -78359,6 +78379,13 @@
     },
     {
       "from": "movement/bamana-sculpture",
+      "type": "diffused_to",
+      "to": "place/new-york-city",
+      "certainty": "scholarly",
+      "source": "https://www.metmuseum.org/art/collection/search/310864"
+    },
+    {
+      "from": "movement/bamana-sculpture",
       "type": "created_by",
       "to": "org/bamana-numu",
       "certainty": null,
@@ -79497,6 +79524,13 @@
     },
     {
       "from": "movement/jain-manuscript-painting",
+      "type": "diffused_to",
+      "to": "place/new-york-city",
+      "certainty": "scholarly",
+      "source": "https://www.metmuseum.org/art/collection/search/74883"
+    },
+    {
+      "from": "movement/jain-manuscript-painting",
       "type": "originated_in",
       "to": "place/patan"
     },
@@ -79511,6 +79545,13 @@
       "from": "movement/jingyeong-sansuhwa",
       "type": "originated_in",
       "to": "place/hanseong"
+    },
+    {
+      "from": "movement/jinling-eight-masters",
+      "type": "diffused_to",
+      "to": "place/new-york-city",
+      "certainty": "scholarly",
+      "source": "https://www.metmuseum.org/art/collection/search/36130"
     },
     {
       "from": "movement/jinling-eight-masters",
@@ -96091,6 +96132,12 @@
       "derived": true
     },
     {
+      "from": "place/new-york-city",
+      "type": "received",
+      "to": "movement/bamana-sculpture",
+      "derived": true
+    },
+    {
       "from": "org/bamana-numu",
       "type": "created",
       "to": "movement/bamana-sculpture",
@@ -96775,9 +96822,21 @@
       "derived": true
     },
     {
+      "from": "place/new-york-city",
+      "type": "received",
+      "to": "movement/jain-manuscript-painting",
+      "derived": true
+    },
+    {
       "from": "movement/wu-school",
       "type": "influenced",
       "to": "movement/jingyeong-sansuhwa",
+      "derived": true
+    },
+    {
+      "from": "place/new-york-city",
+      "type": "received",
+      "to": "movement/jinling-eight-masters",
       "derived": true
     },
     {
