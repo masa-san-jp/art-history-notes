@@ -4806,6 +4806,12 @@
           "target": "event/documenta-5-1972",
           "certainty": "attested",
           "source": "https://www.documenta.de/en/retrospective/documenta_5"
+        },
+        {
+          "type": "influenced_by",
+          "target": "movement/dada",
+          "certainty": "scholarly",
+          "source": "https://www.tate.org.uk/art/art-terms/c/conceptual-art"
         }
       ],
       "sources": [
@@ -4836,10 +4842,15 @@
           "url": "https://www.documenta.de/en/retrospective/documenta_5",
           "kind": "institutional",
           "note": "documenta公式アーカイブ。1972年第5回documenta（カッセル）の出品作家一覧にLeWittが含まれることを記す"
+        },
+        {
+          "url": "https://www.tate.org.uk/art/art-terms/c/conceptual-art",
+          "kind": "institutional",
+          "note": "Tate「Conceptual art」の用語解説（2026-12-04取得）。マルセル・デュシャンを『conceptual artの重要な先駆者』とし、1917年のレディメイド《泉》を『最初のコンセプチュアル作品』と位置づける見方があると記す。運動は1960年代半ば〜1970年代半ばにヨーロッパ・北米・南米でほぼ同時に起きたとも記す"
         }
       ],
       "status": "draft",
-      "updated": "2026-09-15",
+      "updated": "2026-12-04",
       "path": "entities/movements/conceptual-art.md"
     },
     "movement/constructivism": {
@@ -78779,6 +78790,13 @@
     },
     {
       "from": "movement/conceptual-art",
+      "type": "influenced_by",
+      "to": "movement/dada",
+      "certainty": "scholarly",
+      "source": "https://www.tate.org.uk/art/art-terms/c/conceptual-art"
+    },
+    {
+      "from": "movement/conceptual-art",
       "type": "originated_in",
       "to": "place/new-york-city"
     },
@@ -96368,6 +96386,12 @@
     {
       "from": "event/documenta-5-1972",
       "type": "exhibited",
+      "to": "movement/conceptual-art",
+      "derived": true
+    },
+    {
+      "from": "movement/dada",
+      "type": "influenced",
       "to": "movement/conceptual-art",
       "derived": true
     },

@@ -1300,10 +1300,25 @@
             "destination_regions": [
               "europe-west"
             ]
+          },
+          {
+            "kind": "movement-relation",
+            "edges": [
+              {
+                "from": "movement/conceptual-art",
+                "type": "influenced_by",
+                "to": "movement/dada",
+                "certainty": "scholarly",
+                "source": "https://www.tate.org.uk/art/art-terms/c/conceptual-art"
+              }
+            ],
+            "destination_regions": [
+              "europe-west"
+            ]
           }
         ],
         "reasons": [
-          "1経路で起源region外へ到達"
+          "2経路で起源region外へ到達"
         ],
         "review": null
       },

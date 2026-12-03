@@ -33,6 +33,7 @@ space:
 relations:
   - {type: created_by, target: person/sol-lewitt}
   - {type: exhibited_at, target: event/documenta-5-1972, certainty: attested, source: "https://www.documenta.de/en/retrospective/documenta_5"}
+  - {type: influenced_by, target: movement/dada, certainty: scholarly, source: "https://www.tate.org.uk/art/art-terms/c/conceptual-art"}
 sources:
   - url: "https://www.wikidata.org/wiki/Q203209"
     kind: authority
@@ -50,8 +51,11 @@ sources:
   - url: "https://www.documenta.de/en/retrospective/documenta_5"
     kind: institutional
     note: "documenta公式アーカイブ。1972年第5回documenta（カッセル）の出品作家一覧にLeWittが含まれることを記す"
+  - url: "https://www.tate.org.uk/art/art-terms/c/conceptual-art"
+    kind: institutional
+    note: "Tate「Conceptual art」の用語解説（2026-12-04取得）。マルセル・デュシャンを『conceptual artの重要な先駆者』とし、1917年のレディメイド《泉》を『最初のコンセプチュアル作品』と位置づける見方があると記す。運動は1960年代半ば〜1970年代半ばにヨーロッパ・北米・南米でほぼ同時に起きたとも記す"
 status: draft
-updated: 2026-09-15
+updated: 2026-12-04
 ---
 
 # コンセプチュアル・アート / Conceptual Art
@@ -123,7 +127,20 @@ that makes the art」という一節は、アイデアそのものを機械に�
 `relations` に `exhibited_at` を追加し、americas-north起源からeurope-westへの活動の広がりを
 機械可読に記録した。
 
+## ダダとの関係
+
+Tateの用語解説（機関資料、2026-12-04取得）は、マルセル・デュシャンをコンセプチュアル・アートの
+「重要な先駆者（forefather）」とし、1917年のレディメイド《泉》が「最初のコンセプチュアルな作品」と
+されることがあると記す。この通説に基づき、[ダダ](dada.md)（起点チューリヒ、europe-west）から
+ニューヨーク（americas-north）起点のコンセプチュアル・アートへ`influenced_by`を`scholarly`で張った。
+動いたのは**物と作法**で、デュシャンの既製品を作品とする手法がレディメイドという形で先例になった
+という位置づけである（ダダのニューヨーク・グループにデュシャンが含まれることは[ダダ](dada.md)に記録済み）。
+ルウィットやコスースら当事者がデュシャンを自らの源として名指した原典（論考・書簡・インタビュー）には
+今回届いていないため、`attested`にはしていない。
+
 ## 未着手
+
+- ルウィット・コスース本人がデュシャンやダダに言及した原典（`attested`に上げるための一次資料）
 
 - Getty AAT が言う「北米・欧州・ラテンアメリカでの同時発生」の、ルウィット以外の担い手・地域
 - Henry Flynt の1961年講演そのものの一次資料（講演録・正確な日付）
