@@ -10781,9 +10781,9 @@
         "none_reason": null
       },
       "time": {
-        "start": "1509",
-        "end": "17XX",
-        "display": "ポルトガル人が1483年にコンゴ川河口に到達し、王ジョアン1世の子アフォンソ・ ムヴェンバ・ア・ンジンガ（在位1509-1543年）の治世にキリスト教が国教として確立した。 16〜17世紀を範囲とした"
+        "start": "1491",
+        "end": null,
+        "display": "メトロポリタン美術館のHeilbrunn Timelineは『コンゴ・キリスト教の興隆』を1491〜1600年とし、1491年にコンゴ王が洗礼を受けてジョアン1世となり、キリスト教が国教となったと記す。終期は出典で確認できていない"
       },
       "naming": {
         "self_identified": false,
@@ -10795,7 +10795,7 @@
       "claims": [
         {
           "field": "time",
-          "source": "https://en.wikipedia.org/wiki/Afonso_I_of_Kongo",
+          "source": "https://www.metmuseum.org/toah/ht/08/afc.html",
           "certainty": "scholarly"
         },
         {
@@ -10850,8 +10850,8 @@
           "note": "メトロポリタン美術館収蔵《十字架像》（コンゴ人、コンゴ王国）"
         }
       ],
-      "status": "draft",
-      "updated": "2026-09-16",
+      "status": "verified",
+      "updated": "2026-12-02",
       "path": "entities/movements/kongo-christian-art.md"
     },
     "movement/kowhaiwhai": {
@@ -13871,9 +13871,9 @@
         "none_reason": null
       },
       "time": {
-        "start": "178X",
-        "end": "19XX",
-        "display": "英語版Wikipediaは伝統の始まりを『18世紀後半』とする。ただし個々のンドプ像は、より 早い時代（例えば1650年頃・1710年頃・1740年頃在位の王）を遡って表すものもあり、像の制作年代と 表される王の在位年代は区別される。19世紀まで王の即位儀礼に伴い制作が続いたとされる"
+        "start": "17XX",
+        "end": null,
+        "display": "ブルックリン美術館は所蔵の王像を c.1760〜1780年の作とする（機関資料）。英語版Wikipediaは伝統の始まりを18世紀後半とする。メトロポリタン美術館には20世紀のクバのンドプ像がある。個々の像が表す王の在位年代（c.1650・c.1710・c.1740）は像の制作年より早い。伝統の始まりと終期は出典で確定できていない"
       },
       "naming": {
         "self_identified": true,
@@ -13885,17 +13885,17 @@
       "claims": [
         {
           "field": "time",
-          "source": "https://en.wikipedia.org/wiki/Ndop_(Kuba)",
+          "source": "https://www.brooklynmuseum.org/objects/4791",
           "certainty": "scholarly"
         },
         {
           "field": "originated_in",
-          "source": "https://en.wikipedia.org/wiki/Ndop_(Kuba)",
+          "source": "https://www.brooklynmuseum.org/objects/4791",
           "certainty": "scholarly"
         },
         {
           "field": "kind",
-          "source": "https://en.wikipedia.org/wiki/Ndop_(Kuba)",
+          "source": "https://www.brooklynmuseum.org/objects/4791",
           "certainty": "scholarly"
         }
       ],
@@ -13917,7 +13917,7 @@
           "type": "diffused_to",
           "target": "place/new-york-city",
           "certainty": "scholarly",
-          "source": "https://en.wikipedia.org/wiki/Ndop_(Kuba)"
+          "source": "https://www.brooklynmuseum.org/objects/4791"
         }
       ],
       "sources": [
@@ -13933,11 +13933,16 @@
         {
           "url": "https://www.brooklynmuseum.org/objects/4791",
           "kind": "institutional",
-          "note": "ブルックリン美術館の作品ページ。所蔵するンドプ像が表す可能性のある王（在位c.1650・ c.1710・c.1740年）を記す"
+          "note": "ブルックリン美術館の作品ページ（Wayback 2025版を2026-12-02に確認）。クバ（ブショング）の作者による王の肖像（ンドプ）を、王権の象徴かつ王と王朝を結ぶものとして王が発注したと記す。所蔵像はc.1760〜1780年、制作地ムシェンゲ（Nsheng、カサイ州）、王ムボ・ムボーシュ（在位c.1650）・ミシェ・ミシャーング・マムブル（c.1710）・コト・アネー（c.1740）のいずれかを表すとし、1909年に王コト・アペがベルギー領コンゴの大臣へ贈った経緯を記す。1961年収蔵"
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/314090",
+          "kind": "institutional",
+          "note": "メトロポリタン美術館所蔵《Figure: Seated Male (Ndop)》（Kuba peoples、20th century、コンゴ民主共和国、1979.528）。Met Open Access APIで確認（2026-12-02）。ウェブページ自体はアクセス制限のため直接開けていない"
         }
       ],
-      "status": "draft",
-      "updated": "2026-09-16",
+      "status": "verified",
+      "updated": "2026-12-02",
       "path": "entities/movements/ndop.md"
     },
     "movement/negritude": {
@@ -18792,9 +18797,9 @@
         "none_reason": null
       },
       "time": {
-        "start": "1653",
-        "end": "1750~",
-        "display": "1550〜70年代、スペイン・タラベラ・デ・ラ・レイナ出身の職人がプエブラへスズ釉技法を 伝え、現地の意匠と融合したとされる（起源）。ギルドとしての制度化は1652年にプエブラの陶工が 副王へ規約制定を求め、1653年に最初の規約（Ordenanzas）が発布されたことで確立した。1650〜 1750年が『黄金時代』とされる"
+        "start": "16XX",
+        "end": null,
+        "display": "17世紀に始まったとされる（Smarthistory）。プエブラの陶工ギルドの創設は1653年（Smarthistory・Metとも一致）。終期は出典で確認できていない"
       },
       "naming": {
         "self_identified": false,
@@ -18832,7 +18837,7 @@
           "type": "diffused_to",
           "target": "place/new-york-city",
           "certainty": "scholarly",
-          "source": "https://www.metmuseum.org/essays/talavera-de-puebla"
+          "source": "https://smarthistory.org/talavera-poblana/"
         }
       ],
       "sources": [
@@ -18843,16 +18848,16 @@
         {
           "url": "https://smarthistory.org/talavera-poblana/",
           "kind": "scholarly",
-          "note": "『Talavera poblana』の項。1550-70年代のスペイン職人伝来、1652-53年のギルド規約制定、 1650-1750年の黄金時代を記す"
+          "note": "『Talavera poblana』の項（Wayback 2025-12-17版を2026-12-02に確認）。17世紀に始まった錫釉陶器とし、1653年にスペイン出身の陶工アントニオ・デ・ベガ・イ・コルドバらがプエブラに陶工ギルドを設けたと記す（それ以前から作られていたとする研究者もいると併記）。タラベラはスペインのタラベラ・デ・ラ・レイナに、ポブラーナはプエブラに由来する名とする。c.1650〜1875年の作例としてMet所蔵のMaster Potter A作水盤（c.1650、径52.7cm）を挙げる"
         },
         {
           "url": "https://www.metmuseum.org/essays/talavera-de-puebla",
           "kind": "institutional",
-          "note": "メトロポリタン美術館Heilbrunn Timelineの『Talavera de Puebla』essay。17世紀初頭以降 プエブラがメキシコの陶器生産の中心地となり、マニラ・ガレオン船で運ばれた中国磁器の影響を 受けた青白の意匠が特徴と記す。同館所蔵の『Master Potter A』作の水盤（c.1650年）を挙げる"
+          "note": "メトロポリタン美術館Heilbrunn Timelineの『Talavera de Puebla』（Wayback 2025版を2026-12-02に確認）。技法は1653年のプエブラ陶工ギルド創設より前にタラベラ・デ・ラ・レイナの移民が伝えたという伝承があるとし、18世紀の青白の意匠はマニラ・ガレオン船経由の中国磁器の影響を反映すると記す"
         }
       ],
-      "status": "draft",
-      "updated": "2026-09-16",
+      "status": "verified",
+      "updated": "2026-12-02",
       "path": "entities/movements/talavera-poblana.md"
     },
     "movement/tanjore-painting": {
@@ -80258,7 +80263,7 @@
       "type": "diffused_to",
       "to": "place/new-york-city",
       "certainty": "scholarly",
-      "source": "https://en.wikipedia.org/wiki/Ndop_(Kuba)"
+      "source": "https://www.brooklynmuseum.org/objects/4791"
     },
     {
       "from": "movement/ndop",
@@ -81040,7 +81045,7 @@
       "type": "diffused_to",
       "to": "place/new-york-city",
       "certainty": "scholarly",
-      "source": "https://www.metmuseum.org/essays/talavera-de-puebla"
+      "source": "https://smarthistory.org/talavera-poblana/"
     },
     {
       "from": "movement/talavera-poblana",

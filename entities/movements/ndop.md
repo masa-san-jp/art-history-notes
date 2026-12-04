@@ -14,11 +14,9 @@ authority:
   jpsearch: null
   none_reason: null
 time:
-  start: "178X"
-  end: "19XX"
-  display: "英語版Wikipediaは伝統の始まりを『18世紀後半』とする。ただし個々のンドプ像は、より
-    早い時代（例えば1650年頃・1710年頃・1740年頃在位の王）を遡って表すものもあり、像の制作年代と
-    表される王の在位年代は区別される。19世紀まで王の即位儀礼に伴い制作が続いたとされる"
+  start: "17XX"
+  end: null
+  display: "ブルックリン美術館は所蔵の王像を c.1760〜1780年の作とする（機関資料）。英語版Wikipediaは伝統の始まりを18世紀後半とする。メトロポリタン美術館には20世紀のクバのンドプ像がある。個々の像が表す王の在位年代（c.1650・c.1710・c.1740）は像の制作年より早い。伝統の始まりと終期は出典で確定できていない"
 naming:
   self_identified: true
   named_by: null
@@ -26,15 +24,15 @@ naming:
   original_label: "ndop"
   note: "『ンドプ』はクバ王国の言語で当事者が用いる語であり、後代の外部研究者による命名ではない"
 claims:
-  - {field: time, source: "https://en.wikipedia.org/wiki/Ndop_(Kuba)", certainty: scholarly}
-  - {field: originated_in, source: "https://en.wikipedia.org/wiki/Ndop_(Kuba)", certainty: scholarly}
-  - {field: kind, source: "https://en.wikipedia.org/wiki/Ndop_(Kuba)", certainty: scholarly}
+  - {field: time, source: "https://www.brooklynmuseum.org/objects/4791", certainty: scholarly}
+  - {field: originated_in, source: "https://www.brooklynmuseum.org/objects/4791", certainty: scholarly}
+  - {field: kind, source: "https://www.brooklynmuseum.org/objects/4791", certainty: scholarly}
 evidence: []
 space:
   - {role: originated_in, target: place/mushenge}
 relations:
   - {type: diffused_to, target: place/london, certainty: scholarly, source: "https://en.wikipedia.org/wiki/Ndop_(Kuba)"}
-  - {type: diffused_to, target: place/new-york-city, certainty: scholarly, source: "https://en.wikipedia.org/wiki/Ndop_(Kuba)"}
+  - {type: diffused_to, target: place/new-york-city, certainty: scholarly, source: "https://www.brooklynmuseum.org/objects/4791"}
 sources:
   - url: "https://www.wikidata.org/wiki/Q17144276"
     kind: authority
@@ -47,10 +45,12 @@ sources:
       ブルックリン美術館）を代表例とする"
   - url: "https://www.brooklynmuseum.org/objects/4791"
     kind: institutional
-    note: "ブルックリン美術館の作品ページ。所蔵するンドプ像が表す可能性のある王（在位c.1650・
-      c.1710・c.1740年）を記す"
-status: draft
-updated: 2026-09-16
+    note: "ブルックリン美術館の作品ページ（Wayback 2025版を2026-12-02に確認）。クバ（ブショング）の作者による王の肖像（ンドプ）を、王権の象徴かつ王と王朝を結ぶものとして王が発注したと記す。所蔵像はc.1760〜1780年、制作地ムシェンゲ（Nsheng、カサイ州）、王ムボ・ムボーシュ（在位c.1650）・ミシェ・ミシャーング・マムブル（c.1710）・コト・アネー（c.1740）のいずれかを表すとし、1909年に王コト・アペがベルギー領コンゴの大臣へ贈った経緯を記す。1961年収蔵"
+  - url: "https://www.metmuseum.org/art/collection/search/314090"
+    kind: institutional
+    note: "メトロポリタン美術館所蔵《Figure: Seated Male (Ndop)》（Kuba peoples、20th century、コンゴ民主共和国、1979.528）。Met Open Access APIで確認（2026-12-02）。ウェブページ自体はアクセス制限のため直接開けていない"
+status: verified
+updated: 2026-12-02
 ---
 
 # ンドプ / Ndop
@@ -74,15 +74,20 @@ updated: 2026-09-16
 
 ## 時間
 
-伝統そのものの始まりは18世紀後半とされる。ただし個々の像が表す王の在位年代（例えば
-ミシェ・ミシャーング・マムブル王は1710年頃在位）は、像自体の制作年代（同王のンドプは
-1760-1780年制作、ブルックリン美術館蔵）より早いことが多く、両者は区別される。
+英語版Wikipedia（二次情報）は伝統の始まりを18世紀後半とする。ブルックリン美術館（機関資料）は、
+所蔵の王像を c.1760〜1780年の作とし、表す王の候補（c.1650・c.1710・c.1740年在位）より像の制作年は
+遅いとする。メトロポリタン美術館には20世紀のクバのンドプ像（Met Open Access API）がある。
+`start` は `17XX` とし、`end` は `null` とした。
+**未確認**: 伝統の始まりの年。
+**未確認**: 終期。20世紀の作例は確認できたが、制作が現在まで続くかは出典で確かめていない。
 
 ## ロンドン・ニューヨークでの収蔵
 
 ハンガリー人探検家エミール・トルデーが1907年、大英博物館の資金による探検でンドプ4体を収集し、
 現在大英博物館が所蔵する。ベルギーの大臣ジュール・レンキンが1909年に収集した1体は、現在
-ブルックリン美術館（ニューヨーク）が所蔵する。これに基づき`relations`へ`diffused_to`を
+ブルックリン美術館（ニューヨーク）が所蔵する。ブルックリン美術館の作品ページは、この像が1909年に王コト・アペから
+ベルギー領コンゴの大臣へ贈られ、1961年に同館が収蔵したと記す（制作地はムシェンゲ）。大英博物館の
+4体は英語版Wikipediaの記述のみで、大英博物館の記録は**未確認**。これに基づき`relations`へ`diffused_to`を
 `place/london`・`place/new-york-city`の双方に張り、africa-sub起源からeurope-west・
 americas-northへの接続を記録した。
 

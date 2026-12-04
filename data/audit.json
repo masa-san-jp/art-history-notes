@@ -3801,7 +3801,7 @@
                 "type": "diffused_to",
                 "to": "place/new-york-city",
                 "certainty": "scholarly",
-                "source": "https://en.wikipedia.org/wiki/Ndop_(Kuba)"
+                "source": "https://www.brooklynmuseum.org/objects/4791"
               }
             ],
             "destination_regions": [
@@ -5121,7 +5121,7 @@
                 "type": "diffused_to",
                 "to": "place/new-york-city",
                 "certainty": "scholarly",
-                "source": "https://www.metmuseum.org/essays/talavera-de-puebla"
+                "source": "https://smarthistory.org/talavera-poblana/"
               }
             ],
             "destination_regions": [

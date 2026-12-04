@@ -3907,7 +3907,7 @@
     },
     "movement/kongo-christian-art": {
       "completed": true,
-      "content_sha256": "2bc13487361ab8320e4c3f2e36b5c207b5d3bc72e74a0c91030473edd80c2f71",
+      "content_sha256": "1b0104e56057a4e1035c0d76511f2a3adb8b54ce2e41674569e79ba5a1601122",
       "history": [
         {
           "accepted": true,
@@ -3940,7 +3940,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "3f90e6318239a586d1c35a7cd3c98ae7815789c8",
       "tags": [
         {
           "evidence": "ヨーロッパの\n図像的原型と現地の美意識を融合させた真鍮製十字架像",
@@ -5085,7 +5085,7 @@
     },
     "movement/ndop": {
       "completed": true,
-      "content_sha256": "3b638eb529b4bb45360248b9eb092bb43450c80c2b72d6f23201d9ad66750f94",
+      "content_sha256": "73d3ea28d774df13f6196ec784868d6a5f7fff69d02221a4b0d1cb66e06c9fd4",
       "history": [
         {
           "accepted": true,
@@ -5106,7 +5106,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "3f90e6318239a586d1c35a7cd3c98ae7815789c8",
       "tags": [
         {
           "evidence": "理想化された特徴と王の霊性を体現する\n彫像",
@@ -5115,6 +5115,7 @@
           "source_refs": [
             "https://en.wikipedia.org/wiki/Ndop_(Kuba)",
             "https://www.brooklynmuseum.org/objects/4791",
+            "https://www.metmuseum.org/art/collection/search/314090",
             "https://www.wikidata.org/wiki/Q17144276"
           ]
         }
@@ -6486,7 +6487,7 @@
     },
     "movement/talavera-poblana": {
       "completed": true,
-      "content_sha256": "64eb8e71c5863a87a1f8ba5fc763c5b98cc69e3460377ac6ec6dca7d184913a6",
+      "content_sha256": "602301c38cea341c4af2dbecc492be33450ea418189fffd3a124621d3585cf74",
       "history": [
         {
           "accepted": true,
@@ -6498,7 +6499,7 @@
           "accepted": true,
           "attempt": 1,
           "element_id": "movement.talavera-poblana.evidence.1",
-          "value_sha256": "e61459a6030c560eb54337604fcd618d55ca91975cc49d3f135611d5a830ae7e"
+          "value_sha256": "3b95877d0d49e06a1b0f805ae39a6429a9b8fba74fd508ddd05a019ffd4b6727"
         },
         {
           "accepted": true,
@@ -6507,10 +6508,10 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "3f90e6318239a586d1c35a7cd3c98ae7815789c8",
       "tags": [
         {
-          "evidence": "ろくろと\nスズ釉技法を伝え",
+          "evidence": "ろくろなどの新しい窯業技術と錫釉の知識をプエブラへ持ち込んだ",
           "operation_id": "mold",
           "source_locator": "entities/movements/talavera-poblana.md#定義と範囲",
           "source_refs": [
