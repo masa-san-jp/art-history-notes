@@ -702,7 +702,7 @@
     },
     "movement/bagan-art": {
       "completed": true,
-      "content_sha256": "18d6da223b53756b537ee17fb9f48f70acd228cb553b07ac6f21144e542b7d75",
+      "content_sha256": "cd5a710dde998d001bc413d76e23b57174a016bf6190243bcc367294a04a5d44",
       "history": [
         {
           "accepted": true,
@@ -711,7 +711,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "3f90e6318239a586d1c35a7cd3c98ae7815789c8",
       "tags": []
     },
     "movement/baghdad-modern-art-group": {
@@ -1167,7 +1167,7 @@
     },
     "movement/baroque": {
       "completed": true,
-      "content_sha256": "0aea244da14a88cc68c005fcf82be97e482dcec0d94a497c65403c0a1c7b8c65",
+      "content_sha256": "cdb9fdfa964d4cb6672312321a00e7fcf023d26359b94167a668f05148493293",
       "history": [
         {
           "accepted": true,
@@ -1195,6 +1195,7 @@
           "operation_id": "integrate",
           "source_locator": "entities/movements/baroque.md#lead",
           "source_refs": [
+            "https://en.wikipedia.org/wiki/Baroque",
             "https://www.getty.edu/vow/AATFullDisplay?find=&logic=AND&note=&english=Y&subjectid=300021147",
             "https://www.metmuseum.org/ko/essays/baroque-rome",
             "https://www.wikidata.org/wiki/Q37853"
@@ -1660,7 +1661,7 @@
     },
     "movement/conceptual-art": {
       "completed": true,
-      "content_sha256": "2b842bb00551e61467d549823c8bb7f6a50f714f28515c6ec229504fdfb7569f",
+      "content_sha256": "7a38d5261cadca56dda1bbf47c1ffe7e28b2b028a72fbf51013d495b55334ef8",
       "history": [
         {
           "accepted": true,
@@ -1681,7 +1682,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "3f90e6318239a586d1c35a7cd3c98ae7815789c8",
       "tags": [
         {
           "evidence": "idea or concept is the most important aspect of the work.",
@@ -1693,6 +1694,7 @@
             "https://www.documenta.de/en/retrospective/documenta_5",
             "https://www.getty.edu/vow/AATFullDisplay?find=&logic=AND&note=&english=Y&subjectid=300264827",
             "https://www.kim-cohen.com/Assets/CourseAssets/Texts/LeWitt_Paragraphs%20(1967).pdf",
+            "https://www.tate.org.uk/art/art-terms/c/conceptual-art",
             "https://www.wikidata.org/wiki/Q203209"
           ]
         }
@@ -1748,7 +1750,7 @@
     },
     "movement/cubism": {
       "completed": true,
-      "content_sha256": "8600a1c67473ef9d8694935202baf9f14020ca54b6b2b34281725917e66e9f01",
+      "content_sha256": "f97a8a2774469205614e475ee69ebd87d73b038243de63ea70290587a7099a7c",
       "history": [
         {
           "accepted": true,
@@ -1793,6 +1795,7 @@
             "https://en.wikipedia.org/wiki/Houses_at_l%27Estaque",
             "https://en.wikipedia.org/wiki/Louis_Vauxcelles",
             "https://en.wikipedia.org/wiki/Proto-Cubism",
+            "https://en.wikipedia.org/wiki/Sergei_Shchukin",
             "https://wist.info/picasso-pablo/3147/",
             "https://www.getty.edu/vow/AATFullDisplay?find=&logic=AND&note=&english=Y&subjectid=300021495",
             "https://www.metmuseum.org/fr/essays/paul-cezanne-1839-1906",
@@ -1816,6 +1819,7 @@
             "https://en.wikipedia.org/wiki/Houses_at_l%27Estaque",
             "https://en.wikipedia.org/wiki/Louis_Vauxcelles",
             "https://en.wikipedia.org/wiki/Proto-Cubism",
+            "https://en.wikipedia.org/wiki/Sergei_Shchukin",
             "https://wist.info/picasso-pablo/3147/",
             "https://www.getty.edu/vow/AATFullDisplay?find=&logic=AND&note=&english=Y&subjectid=300021495",
             "https://www.metmuseum.org/fr/essays/paul-cezanne-1839-1906",
@@ -2004,7 +2008,7 @@
     },
     "movement/de-stijl": {
       "completed": true,
-      "content_sha256": "529eab59f7022f03c0269386a97414699adead0a5017a3abee91424c25369fbd",
+      "content_sha256": "b3cdfbc2ba3f2a4ad3a763f3079faef125b0ca2808b797add9fbe0e1424c4c1e",
       "history": [
         {
           "accepted": true,
@@ -2049,7 +2053,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "56d6e829597adbd087b8663537176922dcc61bbc",
       "tags": [
         {
           "evidence": "直線、矩形の面、\n原色を中心とする抽象を推進した",
@@ -2058,6 +2062,8 @@
           "source_refs": [
             "https://assets.moma.org/documents/moma_catalogue_2748_300086869.pdf",
             "https://commons.wikimedia.org/wiki/File:Stijl_vol_03_nr_01_p_003.jpg",
+            "https://en.wikipedia.org/wiki/Constructivism_(art)",
+            "https://en.wikipedia.org/wiki/El_Lissitzky",
             "https://sammlung.staedelmuseum.de/en/person/de-stijl",
             "https://www.getty.edu/vow/AATFullDisplay?find=&logic=AND&note=&english=Y&subjectid=300021259",
             "https://www.lakenhal.nl/en/story/de-stijl",
@@ -2073,6 +2079,8 @@
           "source_refs": [
             "https://assets.moma.org/documents/moma_catalogue_2748_300086869.pdf",
             "https://commons.wikimedia.org/wiki/File:Stijl_vol_03_nr_01_p_003.jpg",
+            "https://en.wikipedia.org/wiki/Constructivism_(art)",
+            "https://en.wikipedia.org/wiki/El_Lissitzky",
             "https://sammlung.staedelmuseum.de/en/person/de-stijl",
             "https://www.getty.edu/vow/AATFullDisplay?find=&logic=AND&note=&english=Y&subjectid=300021259",
             "https://www.lakenhal.nl/en/story/de-stijl",
@@ -2088,6 +2096,8 @@
           "source_refs": [
             "https://assets.moma.org/documents/moma_catalogue_2748_300086869.pdf",
             "https://commons.wikimedia.org/wiki/File:Stijl_vol_03_nr_01_p_003.jpg",
+            "https://en.wikipedia.org/wiki/Constructivism_(art)",
+            "https://en.wikipedia.org/wiki/El_Lissitzky",
             "https://sammlung.staedelmuseum.de/en/person/de-stijl",
             "https://www.getty.edu/vow/AATFullDisplay?find=&logic=AND&note=&english=Y&subjectid=300021259",
             "https://www.lakenhal.nl/en/story/de-stijl",
@@ -2493,7 +2503,7 @@
     },
     "movement/futurism": {
       "completed": true,
-      "content_sha256": "7c6de1b3002f08994c959982c2c8657922e39564844a4ad48c42ba0a07aadb99",
+      "content_sha256": "139638c00f1992fba43048bd30059ec2763f475d7a42a3b83dc504ad9096c836",
       "history": [
         {
           "accepted": true,
@@ -2706,7 +2716,7 @@
     },
     "movement/harlem-renaissance": {
       "completed": true,
-      "content_sha256": "838f5f5993821ef80a5e96ad92766c222016d5267abb37070f39482c486c4a61",
+      "content_sha256": "522adae058efb358f9a721d4a41424a8d8b9c5c2465c1a8ff3488d71b9d42003",
       "history": [
         {
           "accepted": true,
@@ -5203,7 +5213,7 @@
     },
     "movement/newar-art": {
       "completed": true,
-      "content_sha256": "2a21753ef5ead99edebcbeb4bd9fcf9122509c97bb563fd801a16e0a6fa17e01",
+      "content_sha256": "6fd3ca1875a5f9213074a618d436568d4692daa6730f40b3d9f359f7c00d2768",
       "history": [
         {
           "accepted": true,
@@ -5212,7 +5222,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "3f90e6318239a586d1c35a7cd3c98ae7815789c8",
       "tags": []
     },
     "movement/ngati-tarawhai-whakairo": {
@@ -5482,7 +5492,7 @@
     },
     "movement/pala-art": {
       "completed": true,
-      "content_sha256": "e27f02b4254d07bc9a80ac0d5437b53e878496e41cf94061898911e9ef981c80",
+      "content_sha256": "0871168ee5a5df231c5260f9f7c5fa36a88ae8c076ad8d40fe6751947ce250e8",
       "history": [
         {
           "accepted": true,
@@ -5503,7 +5513,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "3f90e6318239a586d1c35a7cd3c98ae7815789c8",
       "tags": [
         {
           "evidence": "蝋型鋳造による八金属合金の小型\nブロンズ像",
@@ -5511,6 +5521,7 @@
           "source_locator": "entities/movements/pala-art.md#定義と範囲",
           "source_refs": [
             "https://mapacademy.io/article/pala-bronze-sculptures/",
+            "https://rubinmuseum.org/projecthimalayanart/glossary/pala-dynasty/",
             "https://www.metmuseum.org/art/collection/search/38934",
             "https://www.wikidata.org/wiki/Q216243"
           ]
@@ -6330,7 +6341,7 @@
     },
     "movement/surrealism": {
       "completed": true,
-      "content_sha256": "74976d148213aa6b55a6471a57738b8a25c9e343988d23119853b770c6ba9432",
+      "content_sha256": "04a0b0dad300e1951516ebfe1969612086ea11edcba48e160233becf6d85c124",
       "history": [
         {
           "accepted": true,
@@ -6366,6 +6377,7 @@
             "https://www.getty.edu/vow/AATFullDisplay?find=&logic=AND&note=&english=Y&subjectid=300021512",
             "https://www.moma.org/collection/works/38201",
             "https://www.museothyssen.org/en/collection/artists/ernst-max",
+            "https://www.tate.org.uk/whats-on/tate-modern/surrealism-beyond-borders",
             "https://www.wikidata.org/wiki/Q39427"
           ]
         }
