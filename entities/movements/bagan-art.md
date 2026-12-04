@@ -33,6 +33,7 @@ evidence: []
 space:
   - {role: originated_in, target: place/bagan}
 relations:
+  - {type: influenced_by, target: movement/pala-art, certainty: scholarly, source: "https://en.wikipedia.org/wiki/Pala_Empire"}
   - {type: diffused_to, target: place/new-york-city, certainty: scholarly, source: "https://www.metmuseum.org/art/collection/search/39188"}
 sources:
   - url: "https://www.wikidata.org/wiki/Q29317"
@@ -46,6 +47,9 @@ sources:
     note: "UNESCO世界遺産センターのバガン登録ページ（2019年登録）。仏教美術・建築の卓越した
       集積とし、塔・寺院・僧院・巡礼地・壁画・彫刻を含む8つの構成資産・3,595件の記録された
       建造物を記す"
+  - url: "https://en.wikipedia.org/wiki/Pala_Empire"
+    kind: reference
+    note: "『Pala Empire』の項（2026-11-30 取得、版1380700178）。「ベンガルとビハールのパーラ朝期の美術は、ネパール・ビルマ・スリランカ・ジャワの美術に影響した」と記し、典拠にStella Kramrisch『Exploring India's Sacred Art』（1994）を挙げる。二次情報"
   - url: "https://www.metmuseum.org/art/collection/search/39188"
     kind: institutional
     note: "メトロポリタン美術館収蔵《立像仏》（ビルマ、パガン期）"
@@ -54,7 +58,7 @@ sources:
     note: "メトロポリタン美術館収蔵《蓮華座の坐仏》（ビルマ、パガン期、11世紀末、銀・銅象嵌の
       ブロンズ）"
 status: draft
-updated: 2026-09-16
+updated: 2026-11-30
 ---
 
 # バガン美術 / Bagan Art
@@ -80,9 +84,19 @@ Smithsonian Magazineの記事はこう記す（二次情報）。バガンは9�
 `diffused_to place/new-york-city`を張り、asia-southeast起源からamericas-northへの接続を
 記録した。
 
+## パーラ朝美術との関係
+
+Wikipedia「Pala Empire」の項は、パーラ朝期のベンガル・ビハールの美術がネパール・ビルマ・
+スリランカ・ジャワの美術に影響したと記す。典拠はStella Kramrisch『Exploring India's Sacred Art』
+（1994）とされる（二次情報。Kramrisch本文は未確認）。これに基づき`relations`へ
+`influenced_by movement/pala-art`を張った（certainty: scholarly）。バガンはパーラ朝の
+仏教中心地（ナーランダーなど）と同時期の11〜13世紀に当たる。
+
 ## 未着手
 
 - 王アノーヤター、チャンシッターを person エンティティとして立てるかどうか
 - 代表的な寺院（アーナンダ寺院など）を work エンティティとして立てるかどうか
 - インド・ヒンドゥー寺院からの影響を`relations`の`influenced_by`で明示するかどうか（今回は
   本文の記述にとどめた）
+- 下記のパーラ朝美術からの影響について、バガンの具体的な遺構・作品との対応（寺院の平面、
+  青銅像の造形など）は確認していない

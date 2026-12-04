@@ -27,7 +27,8 @@ claims:
   - {field: kind, source: "https://www.comuseum.com/painting/schools/eight-masters-of-nanjing/", certainty: scholarly}
 space:
   - {role: originated_in, target: place/nanjing}
-relations: []
+relations:
+  - {type: diffused_to, target: place/new-york-city, certainty: scholarly, source: "https://www.metmuseum.org/art/collection/search/36130"}
 sources:
   - url: "https://www.wikidata.org/wiki/Q5348995"
     kind: authority
@@ -63,7 +64,7 @@ images:
     license: cc0
     note: "龔賢《山水樹木図冊（Landscapes and trees）》1679年頃、メトロポリタン美術館蔵（isPublicDomain: true）"
 status: verified
-updated: 2026-08-25
+updated: 2026-12-01
 ---
 
 # 金陵八家 / Eight Masters of Jinling
@@ -224,6 +225,16 @@ Wikipedia、二次情報）: 龔賢 ca. 1618–1689／樊圻 1615または1616�
 **未確認**: 金陵（南京）の中でも、8人が具体的にどの地区・区画で活動したか（例えば龔賢が晩年に
 隠棲した清涼山のような個別の地点）は、集団全体としての空間情報としては当たっていない。
 
+### 域外での受容地点——ニューヨーク
+
+動いたのは**物**である。メトロポリタン美術館は龔賢《十二月山水図冊（Landscapes of the Twelve Months）》
+（1685年頃、1980.426.1a–l、ダグラス・ディロン寄贈、1980年）を収蔵し、作者を「Gong Xian」、
+文化を「China」と記録している（[Met 36130](https://www.metmuseum.org/art/collection/search/36130)、
+取得元: Met Open Access API、2026-12-01、isPublicDomain: true）。
+`diffused_to place/new-york-city` は**金陵八家の主要画家の作例が域外（americas-north）の美術館に
+入っている収蔵地点**を記録するにとどめ、ニューヨークの美術運動への影響は主張しない。
+
+**未確認**: 作例が中国からニューヨークへ渡った経路・年代。Met の記録は寄贈の年（1980年）までしか示さない。
 ## 未着手
 
 - `naming.note`に記した3通りの名簿（王弘撰の記録・上元県志の記録・張庚の記録）そのものの原典

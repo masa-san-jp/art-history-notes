@@ -41,6 +41,7 @@ evidence:
 space:
   - {role: originated_in, target: place/segou}
 relations:
+  - {type: diffused_to, target: place/new-york-city, certainty: scholarly, source: "https://www.metmuseum.org/art/collection/search/310864"}
   - {type: created_by, target: org/bamana-numu}
 sources:
   - url: "https://www.getty.edu/vow/AATFullDisplay?find=&logic=AND&note=&english=Y&subjectid=300015848"
@@ -71,7 +72,7 @@ sources:
   - url: "https://www.metmuseum.org/toah/hd/bamb/hd_bamb.htm"
     kind: institutional
 status: verified
-updated: 2026-08-25
+updated: 2026-12-01
 ---
 
 # バマナ彫刻 / Bamana sculpture
@@ -186,6 +187,17 @@ Sculpture from the Western Sudan』が「バンバラ美術について組まれ
 州より広い粒度で記載しており、これが実態に近い。セグーを代表に置いたのは王都という政治的中心と
 様式名の両方で名指しされるためだが、**本来は複数起源として扱うべき可能性がある**。
 
+### 域外での受容地点——ニューヨーク
+
+動いたのは**物**である。メトロポリタン美術館はバマナのチワラ頭飾り（Ci wara headdress、
+1978.412.435）をマイケル・C・ロックフェラー記念コレクション（ネルソン・A・ロックフェラー寄贈、1964年）の一点として
+収蔵し、文化を「Bamana peoples」と記録している（[Met 310864](https://www.metmuseum.org/art/collection/search/310864)、
+取得元: Met Open Access API、2026-12-01）。同館には 2010.322 など別の寄贈品もある。
+`diffused_to place/new-york-city` は**この作例が域外（americas-north）の美術館コレクションに入っている
+という収蔵地点**を記録するにとどめ、ニューヨークの美術運動への影響は主張しない。
+
+**未確認**: 作例がマリからニューヨークへ渡った経路・年代（収集者、取引、入手年）。Met の記録は
+寄贈の年（1964年）までしか示さない。
 ## 未着手
 
 - ゴールドウォーター『Bambara Sculpture from the Western Sudan』（Museum of Primitive Art、

@@ -27,12 +27,16 @@ claims:
   - {field: kind, source: "https://rubinmuseum.org/projecthimalayanart/glossary/newar/", certainty: scholarly}
 space:
   - {role: originated_in, target: place/kathmandu}
-relations: []
+relations:
+  - {type: influenced_by, target: movement/pala-art, certainty: scholarly, source: "https://rubinmuseum.org/projecthimalayanart/glossary/pala-dynasty/"}
 sources:
   - url: "https://rubinmuseum.org/projecthimalayanart/glossary/newar/"
     kind: institutional
   - url: "https://rubinmuseum.org/projecthimalayanart/essays/jivaramas-sketchbook/"
     kind: institutional
+  - url: "https://rubinmuseum.org/projecthimalayanart/glossary/pala-dynasty/"
+    kind: institutional
+    note: "ルービン美術館 Project Himalayan Art 用語集「Pala Dynasty」。2026-11-30 取得"
   - url: "https://www.getty.edu/vow/AATFullDisplay?find=&logic=AND&note=&english=Y&subjectid=300018822"
     kind: authority
   - url: "https://www.wikidata.org/wiki/Q7148832"
@@ -40,7 +44,7 @@ sources:
   - url: "https://www.wikidata.org/wiki/Q1217053"
     kind: authority
 status: verified
-updated: 2026-08-25
+updated: 2026-11-30
 ---
 
 # ネワール美術 / Newar art
@@ -111,6 +115,13 @@ since the Licchavi period.」（ネワールはネパール・カトマンズ盆
 メンラ・トンドゥプがネパール様式の壁画制作の場で学んだという同派本文の記述と、ジーヴァラーマが
 チベットで働いていた時期は、同じ現象を絵師の側と流派の側から見たものである可能性がある——
 ただし**両者を直接結ぶ記述には当たっていない**（**未確認**）。
+
+### 入ってきた側の記録——パーラ朝美術
+
+ルービン美術館の用語集「Pala Dynasty」は、パーラ朝（北東インド、8〜12世紀）の彫刻・絵画・彩色写本・遺跡が「12〜13世紀のネワールとチベットの美術生産を触発した（inspired）」と記す
+（[rubinmuseum.org](https://rubinmuseum.org/projecthimalayanart/glossary/pala-dynasty/)、2026-11-30 取得）。
+これに基づき`relations`へ`influenced_by movement/pala-art`を張った（certainty: scholarly）。
+**未確認**: 触発された具体的な作品・工人の対応は、この用語集の記述にない。
 
 ## 未着手
 

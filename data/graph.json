@@ -2238,6 +2238,12 @@
       ],
       "relations": [
         {
+          "type": "influenced_by",
+          "target": "movement/pala-art",
+          "certainty": "scholarly",
+          "source": "https://en.wikipedia.org/wiki/Pala_Empire"
+        },
+        {
           "type": "diffused_to",
           "target": "place/new-york-city",
           "certainty": "scholarly",
@@ -2260,6 +2266,11 @@
           "note": "UNESCO世界遺産センターのバガン登録ページ（2019年登録）。仏教美術・建築の卓越した 集積とし、塔・寺院・僧院・巡礼地・壁画・彫刻を含む8つの構成資産・3,595件の記録された 建造物を記す"
         },
         {
+          "url": "https://en.wikipedia.org/wiki/Pala_Empire",
+          "kind": "reference",
+          "note": "『Pala Empire』の項（2026-11-30 取得、版1380700178）。「ベンガルとビハールのパーラ朝期の美術は、ネパール・ビルマ・スリランカ・ジャワの美術に影響した」と記し、典拠にStella Kramrisch『Exploring India's Sacred Art』（1994）を挙げる。二次情報"
+        },
+        {
           "url": "https://www.metmuseum.org/art/collection/search/39188",
           "kind": "institutional",
           "note": "メトロポリタン美術館収蔵《立像仏》（ビルマ、パガン期）"
@@ -2271,7 +2282,7 @@
         }
       ],
       "status": "draft",
-      "updated": "2026-09-16",
+      "updated": "2026-11-30",
       "path": "entities/movements/bagan-art.md"
     },
     "movement/baghdad-modern-art-group": {
@@ -2633,6 +2644,12 @@
       ],
       "relations": [
         {
+          "type": "diffused_to",
+          "target": "place/new-york-city",
+          "certainty": "scholarly",
+          "source": "https://www.metmuseum.org/art/collection/search/310864"
+        },
+        {
           "type": "created_by",
           "target": "org/bamana-numu"
         }
@@ -2693,7 +2710,7 @@
         }
       ],
       "status": "verified",
-      "updated": "2026-08-25",
+      "updated": "2026-12-01",
       "path": "entities/movements/bamana-sculpture.md"
     },
     "movement/bamum-art": {
@@ -3165,7 +3182,20 @@
           "target": "place/rome"
         }
       ],
-      "relations": [],
+      "relations": [
+        {
+          "type": "diffused_to",
+          "target": "place/mexico-city",
+          "certainty": "scholarly",
+          "source": "https://en.wikipedia.org/wiki/Baroque"
+        },
+        {
+          "type": "diffused_to",
+          "target": "place/lima",
+          "certainty": "scholarly",
+          "source": "https://en.wikipedia.org/wiki/Baroque"
+        }
+      ],
       "sources": [
         {
           "url": "https://www.wikidata.org/wiki/Q37853",
@@ -3178,10 +3208,15 @@
         {
           "url": "https://www.metmuseum.org/ko/essays/baroque-rome",
           "kind": "institutional"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Baroque",
+          "kind": "reference",
+          "note": "『Baroque』の項（2026-11-28取得、MediaWiki API）。「Baroque in the Spanish and Portuguese Colonial Americas」の節で、バロックが新大陸へ移り、メキシコ・ペルーが主要な中心であること、メキシコ市のラ・プロフェサ教会、リマ、クスコのイエズス会教会・サン・フランシスコ聖堂などを例に挙げる。二次情報"
         }
       ],
       "status": "verified",
-      "updated": "2026-08-25",
+      "updated": "2026-11-28",
       "path": "entities/movements/baroque.md"
     },
     "movement/barroco-mineiro": {
@@ -4771,6 +4806,12 @@
           "target": "event/documenta-5-1972",
           "certainty": "attested",
           "source": "https://www.documenta.de/en/retrospective/documenta_5"
+        },
+        {
+          "type": "influenced_by",
+          "target": "movement/dada",
+          "certainty": "scholarly",
+          "source": "https://www.tate.org.uk/art/art-terms/c/conceptual-art"
         }
       ],
       "sources": [
@@ -4801,10 +4842,15 @@
           "url": "https://www.documenta.de/en/retrospective/documenta_5",
           "kind": "institutional",
           "note": "documenta公式アーカイブ。1972年第5回documenta（カッセル）の出品作家一覧にLeWittが含まれることを記す"
+        },
+        {
+          "url": "https://www.tate.org.uk/art/art-terms/c/conceptual-art",
+          "kind": "institutional",
+          "note": "Tate「Conceptual art」の用語解説（2026-12-04取得）。マルセル・デュシャンを『conceptual artの重要な先駆者』とし、1917年のレディメイド《泉》を『最初のコンセプチュアル作品』と位置づける見方があると記す。運動は1960年代半ば〜1970年代半ばにヨーロッパ・北米・南米でほぼ同時に起きたとも記す"
         }
       ],
       "status": "draft",
-      "updated": "2026-09-15",
+      "updated": "2026-12-04",
       "path": "entities/movements/conceptual-art.md"
     },
     "movement/constructivism": {
@@ -5021,6 +5067,12 @@
           "target": "movement/post-impressionism",
           "certainty": "scholarly",
           "source": "https://www.metmuseum.org/fr/essays/paul-cezanne-1839-1906"
+        },
+        {
+          "type": "diffused_to",
+          "target": "place/moscow",
+          "certainty": "scholarly",
+          "source": "https://en.wikipedia.org/wiki/Sergei_Shchukin"
         }
       ],
       "sources": [
@@ -5087,10 +5139,15 @@
         {
           "url": "https://www.tate.org.uk/art/art-terms/p/post-impressionism",
           "kind": "institutional"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sergei_Shchukin",
+          "kind": "reference",
+          "note": "『Sergei Shchukin』の項（2026-11-28取得、MediaWiki API）。モスクワの収集家シチューキンのコレクションに、ピカソの初期キュビスム作品を含む約50点が入っていたこと、1909年から日曜に邸宅を公開しフランス前衛絵画をモスクワの人々に紹介したことを記す。二次情報"
         }
       ],
       "status": "verified",
-      "updated": "2026-08-25",
+      "updated": "2026-11-28",
       "path": "entities/movements/cubism.md"
     },
     "movement/cubo-futurism": {
@@ -6703,6 +6760,12 @@
           "target": "movement/italian-divisionism",
           "certainty": "scholarly",
           "source": "https://www.nationalgallery.org.uk/about-us/press-and-media/press-releases-archive/radical-light-italy-s-divisionist-painters-1891-1910"
+        },
+        {
+          "type": "diffused_to",
+          "target": "place/moscow",
+          "certainty": "scholarly",
+          "source": "https://en.wikipedia.org/wiki/Russian_Futurism"
         }
       ],
       "images": [
@@ -6793,10 +6856,15 @@
         {
           "url": "https://www.nationalgallery.org.uk/about-us/press-and-media/press-releases-archive/radical-light-italy-s-divisionist-painters-1891-1910",
           "kind": "institutional"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Russian_Futurism",
+          "kind": "reference",
+          "note": "『Russian Futurism』の項（2026-11-28取得、MediaWiki API）。マリネッティが1914年に布教のためロシアを訪れ、大半のロシア未来派から妨げられた（obstructed）と記す。同日取得の『Futurism』の項は、1914年のロシア講演旅行に言及する。二次情報"
         }
       ],
       "status": "verified",
-      "updated": "2026-08-25",
+      "updated": "2026-11-28",
       "path": "entities/movements/futurism.md"
     },
     "movement/golden-horde-art": {
@@ -9119,7 +9187,14 @@
           "target": "place/patan"
         }
       ],
-      "relations": [],
+      "relations": [
+        {
+          "type": "diffused_to",
+          "target": "place/new-york-city",
+          "certainty": "scholarly",
+          "source": "https://www.metmuseum.org/art/collection/search/74883"
+        }
+      ],
       "sources": [
         {
           "url": "https://www.metmuseum.org/essays/jain-manuscript-painting",
@@ -9171,7 +9246,7 @@
         }
       ],
       "status": "verified",
-      "updated": "2026-08-25",
+      "updated": "2026-12-01",
       "path": "entities/movements/jain-manuscript-painting.md"
     },
     "movement/jingyeong-sansuhwa": {
@@ -9339,7 +9414,14 @@
           "target": "place/nanjing"
         }
       ],
-      "relations": [],
+      "relations": [
+        {
+          "type": "diffused_to",
+          "target": "place/new-york-city",
+          "certainty": "scholarly",
+          "source": "https://www.metmuseum.org/art/collection/search/36130"
+        }
+      ],
       "sources": [
         {
           "url": "https://www.wikidata.org/wiki/Q5348995",
@@ -9403,7 +9485,7 @@
         }
       ],
       "status": "verified",
-      "updated": "2026-08-25",
+      "updated": "2026-12-01",
       "path": "entities/movements/jinling-eight-masters.md"
     },
     "movement/joseon-genre-painting": {
@@ -10936,7 +11018,14 @@
           "target": "place/luang-prabang"
         }
       ],
-      "relations": [],
+      "relations": [
+        {
+          "type": "influenced_by",
+          "target": "movement/khmer-art",
+          "certainty": "scholarly",
+          "source": "https://en.wikipedia.org/wiki/Phra_Bang"
+        }
+      ],
       "sources": [
         {
           "url": "https://www.wikidata.org/wiki/Q853477",
@@ -10947,10 +11036,15 @@
           "url": "https://en.wikipedia.org/wiki/Lan_Xang",
           "kind": "reference",
           "note": "『Lan Xang』の項。1353年、ファー・グムによる建国とする。王ウィスン （在位1500-1520年）が『畏怖払拭』印を結ぶ仏立像プラバーンを王国の護持仏に定め、 仏教説話（ジャータカ）・ラーマーヤナ（プララック・プララム）・三蔵のパーリ語から ラオ語への翻訳など古典文学が編まれたと記す。ワット・ウィスン（1513年、現存最古の 継続使用される上座部寺院）、王セーターティラート（在位1548-1571年）代のワット・ シエントーン（ルアンパバーン）・タート・ルアン（ヴィエンチャン、大規模改修）を 代表的建造物として挙げる"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Phra_Bang",
+          "kind": "reference",
+          "note": "『Phra Bang』の項（2026-11-27取得、MediaWiki API）。像の特徴は後代のクメール起源を示唆すると 記し、1359年にクメール王が娘婿ファー・グムへ贈り、上座部仏教と王権の正統性の拠り所に なったと記す。同項の伝承（セイロン鋳造）は、Lan Xang の項が引くLorrillardにより、16世紀パーリ語 文献に由来し同時代記録ではないとされる"
         }
       ],
       "status": "draft",
-      "updated": "2026-09-16",
+      "updated": "2026-11-27",
       "path": "entities/movements/lan-xang-art.md"
     },
     "movement/lapita-pottery": {
@@ -11544,7 +11638,14 @@
           "target": "place/malacca"
         }
       ],
-      "relations": [],
+      "relations": [
+        {
+          "type": "influenced_by",
+          "target": "movement/srivijaya-art",
+          "certainty": "hypothesis",
+          "source": "https://en.wikipedia.org/wiki/Malacca_Sultanate"
+        }
+      ],
       "sources": [
         {
           "url": "https://www.wikidata.org/wiki/Q46652",
@@ -11558,7 +11659,7 @@
         }
       ],
       "status": "draft",
-      "updated": "2026-09-16",
+      "updated": "2026-11-27",
       "path": "entities/movements/malacca-sultanate-art.md"
     },
     "movement/mamluk-art": {
@@ -12345,7 +12446,14 @@
           "target": "place/dharmasraya"
         }
       ],
-      "relations": [],
+      "relations": [
+        {
+          "type": "influenced_by",
+          "target": "movement/srivijaya-art",
+          "certainty": "hypothesis",
+          "source": "https://en.wikipedia.org/wiki/Melayu_Kingdom"
+        }
+      ],
       "sources": [
         {
           "url": "https://www.wikidata.org/wiki/Q3112053",
@@ -12359,7 +12467,7 @@
         }
       ],
       "status": "draft",
-      "updated": "2026-09-17",
+      "updated": "2026-11-27",
       "path": "entities/movements/melayu-mauli-buddhist-art.md"
     },
     "movement/menri-school": {
@@ -14336,7 +14444,14 @@
           "target": "place/kathmandu"
         }
       ],
-      "relations": [],
+      "relations": [
+        {
+          "type": "influenced_by",
+          "target": "movement/pala-art",
+          "certainty": "scholarly",
+          "source": "https://rubinmuseum.org/projecthimalayanart/glossary/pala-dynasty/"
+        }
+      ],
       "sources": [
         {
           "url": "https://rubinmuseum.org/projecthimalayanart/glossary/newar/",
@@ -14345,6 +14460,11 @@
         {
           "url": "https://rubinmuseum.org/projecthimalayanart/essays/jivaramas-sketchbook/",
           "kind": "institutional"
+        },
+        {
+          "url": "https://rubinmuseum.org/projecthimalayanart/glossary/pala-dynasty/",
+          "kind": "institutional",
+          "note": "ルービン美術館 Project Himalayan Art 用語集「Pala Dynasty」。2026-11-30 取得"
         },
         {
           "url": "https://www.getty.edu/vow/AATFullDisplay?find=&logic=AND&note=&english=Y&subjectid=300018822",
@@ -14360,7 +14480,7 @@
         }
       ],
       "status": "verified",
-      "updated": "2026-08-25",
+      "updated": "2026-11-30",
       "path": "entities/movements/newar-art.md"
     },
     "movement/ngati-tarawhai-whakairo": {
@@ -15329,13 +15449,18 @@
           "note": "『Pala Bronze Sculptures』の項。ビハール・西ベンガル（現バングラデシュ含む）で 8〜12世紀に栄えた様式とし、蝋型鋳造による八金属合金のブロンズ像（仏・観音・ターラー等）が 個人礼拝用に小型・可搬に作られたと記す"
         },
         {
+          "url": "https://rubinmuseum.org/projecthimalayanart/glossary/pala-dynasty/",
+          "kind": "institutional",
+          "note": "ルービン美術館 Project Himalayan Art 用語集「Pala Dynasty」（2026-11-30 取得）。パーラ朝を北東インドで8〜12世紀に統治しナーランダー・ヴィクラマシーラー・オダンタプリーを庇護したとし、その美術が12〜13世紀のネワールとチベットの美術生産を触発したと記す"
+        },
+        {
           "url": "https://www.metmuseum.org/art/collection/search/38934",
           "kind": "institutional",
           "note": "メトロポリタン美術館収蔵《ターラー》（インド、ビハール州、パーラ期、12世紀、 銀象嵌ブロンズ）"
         }
       ],
       "status": "draft",
-      "updated": "2026-09-16",
+      "updated": "2026-11-30",
       "path": "entities/movements/pala-art.md"
     },
     "movement/papunya-tula": {
@@ -78232,6 +78357,13 @@
     },
     {
       "from": "movement/bagan-art",
+      "type": "influenced_by",
+      "to": "movement/pala-art",
+      "certainty": "scholarly",
+      "source": "https://en.wikipedia.org/wiki/Pala_Empire"
+    },
+    {
+      "from": "movement/bagan-art",
       "type": "diffused_to",
       "to": "place/new-york-city",
       "certainty": "scholarly",
@@ -78286,6 +78418,13 @@
       "from": "movement/baghdad-school-of-illustration",
       "type": "originated_in",
       "to": "place/baghdad"
+    },
+    {
+      "from": "movement/bamana-sculpture",
+      "type": "diffused_to",
+      "to": "place/new-york-city",
+      "certainty": "scholarly",
+      "source": "https://www.metmuseum.org/art/collection/search/310864"
     },
     {
       "from": "movement/bamana-sculpture",
@@ -78360,6 +78499,20 @@
       "from": "movement/bark-painting",
       "type": "originated_in",
       "to": "place/arnhem-land"
+    },
+    {
+      "from": "movement/baroque",
+      "type": "diffused_to",
+      "to": "place/mexico-city",
+      "certainty": "scholarly",
+      "source": "https://en.wikipedia.org/wiki/Baroque"
+    },
+    {
+      "from": "movement/baroque",
+      "type": "diffused_to",
+      "to": "place/lima",
+      "certainty": "scholarly",
+      "source": "https://en.wikipedia.org/wiki/Baroque"
     },
     {
       "from": "movement/baroque",
@@ -78668,6 +78821,13 @@
     },
     {
       "from": "movement/conceptual-art",
+      "type": "influenced_by",
+      "to": "movement/dada",
+      "certainty": "scholarly",
+      "source": "https://www.tate.org.uk/art/art-terms/c/conceptual-art"
+    },
+    {
+      "from": "movement/conceptual-art",
       "type": "originated_in",
       "to": "place/new-york-city"
     },
@@ -78717,6 +78877,13 @@
       "to": "movement/post-impressionism",
       "certainty": "scholarly",
       "source": "https://www.metmuseum.org/fr/essays/paul-cezanne-1839-1906"
+    },
+    {
+      "from": "movement/cubism",
+      "type": "diffused_to",
+      "to": "place/moscow",
+      "certainty": "scholarly",
+      "source": "https://en.wikipedia.org/wiki/Sergei_Shchukin"
     },
     {
       "from": "movement/cubism",
@@ -79027,6 +79194,13 @@
       "to": "movement/italian-divisionism",
       "certainty": "scholarly",
       "source": "https://www.nationalgallery.org.uk/about-us/press-and-media/press-releases-archive/radical-light-italy-s-divisionist-painters-1891-1910"
+    },
+    {
+      "from": "movement/futurism",
+      "type": "diffused_to",
+      "to": "place/moscow",
+      "certainty": "scholarly",
+      "source": "https://en.wikipedia.org/wiki/Russian_Futurism"
     },
     {
       "from": "movement/futurism",
@@ -79399,6 +79573,13 @@
     },
     {
       "from": "movement/jain-manuscript-painting",
+      "type": "diffused_to",
+      "to": "place/new-york-city",
+      "certainty": "scholarly",
+      "source": "https://www.metmuseum.org/art/collection/search/74883"
+    },
+    {
+      "from": "movement/jain-manuscript-painting",
       "type": "originated_in",
       "to": "place/patan"
     },
@@ -79413,6 +79594,13 @@
       "from": "movement/jingyeong-sansuhwa",
       "type": "originated_in",
       "to": "place/hanseong"
+    },
+    {
+      "from": "movement/jinling-eight-masters",
+      "type": "diffused_to",
+      "to": "place/new-york-city",
+      "certainty": "scholarly",
+      "source": "https://www.metmuseum.org/art/collection/search/36130"
     },
     {
       "from": "movement/jinling-eight-masters",
@@ -79623,6 +79811,13 @@
     },
     {
       "from": "movement/lan-xang-art",
+      "type": "influenced_by",
+      "to": "movement/khmer-art",
+      "certainty": "scholarly",
+      "source": "https://en.wikipedia.org/wiki/Phra_Bang"
+    },
+    {
+      "from": "movement/lan-xang-art",
       "type": "originated_in",
       "to": "place/luang-prabang"
     },
@@ -79683,6 +79878,13 @@
       "from": "movement/makonde-carving",
       "type": "active_in",
       "to": "place/dar-es-salaam"
+    },
+    {
+      "from": "movement/malacca-sultanate-art",
+      "type": "influenced_by",
+      "to": "movement/srivijaya-art",
+      "certainty": "hypothesis",
+      "source": "https://en.wikipedia.org/wiki/Malacca_Sultanate"
     },
     {
       "from": "movement/malacca-sultanate-art",
@@ -79793,6 +79995,13 @@
       "from": "movement/mavo",
       "type": "originated_in",
       "to": "place/tokyo"
+    },
+    {
+      "from": "movement/melayu-mauli-buddhist-art",
+      "type": "influenced_by",
+      "to": "movement/srivijaya-art",
+      "certainty": "hypothesis",
+      "source": "https://en.wikipedia.org/wiki/Melayu_Kingdom"
     },
     {
       "from": "movement/melayu-mauli-buddhist-art",
@@ -80171,6 +80380,13 @@
       "from": "movement/neoconcretismo",
       "type": "originated_in",
       "to": "place/rio-de-janeiro"
+    },
+    {
+      "from": "movement/newar-art",
+      "type": "influenced_by",
+      "to": "movement/pala-art",
+      "certainty": "scholarly",
+      "source": "https://rubinmuseum.org/projecthimalayanart/glossary/pala-dynasty/"
     },
     {
       "from": "movement/newar-art",
@@ -95944,6 +96160,12 @@
       "derived": true
     },
     {
+      "from": "movement/pala-art",
+      "type": "influenced",
+      "to": "movement/bagan-art",
+      "derived": true
+    },
+    {
       "from": "place/new-york-city",
       "type": "received",
       "to": "movement/bagan-art",
@@ -95977,6 +96199,12 @@
       "from": "movement/byzantine-art",
       "type": "influenced",
       "to": "movement/baghdad-school-of-illustration",
+      "derived": true
+    },
+    {
+      "from": "place/new-york-city",
+      "type": "received",
+      "to": "movement/bamana-sculpture",
       "derived": true
     },
     {
@@ -96019,6 +96247,18 @@
       "from": "place/new-york-city",
       "type": "received",
       "to": "movement/bark-painting",
+      "derived": true
+    },
+    {
+      "from": "place/mexico-city",
+      "type": "received",
+      "to": "movement/baroque",
+      "derived": true
+    },
+    {
+      "from": "place/lima",
+      "type": "received",
+      "to": "movement/baroque",
       "derived": true
     },
     {
@@ -96202,6 +96442,12 @@
       "derived": true
     },
     {
+      "from": "movement/dada",
+      "type": "influenced",
+      "to": "movement/conceptual-art",
+      "derived": true
+    },
+    {
       "from": "movement/cubism",
       "type": "influenced",
       "to": "movement/constructivism",
@@ -96234,6 +96480,12 @@
     {
       "from": "movement/post-impressionism",
       "type": "influenced",
+      "to": "movement/cubism",
+      "derived": true
+    },
+    {
+      "from": "place/moscow",
+      "type": "received",
       "to": "movement/cubism",
       "derived": true
     },
@@ -96414,6 +96666,12 @@
     {
       "from": "movement/italian-divisionism",
       "type": "influenced",
+      "to": "movement/futurism",
+      "derived": true
+    },
+    {
+      "from": "place/moscow",
+      "type": "received",
       "to": "movement/futurism",
       "derived": true
     },
@@ -96640,9 +96898,21 @@
       "derived": true
     },
     {
+      "from": "place/new-york-city",
+      "type": "received",
+      "to": "movement/jain-manuscript-painting",
+      "derived": true
+    },
+    {
       "from": "movement/wu-school",
       "type": "influenced",
       "to": "movement/jingyeong-sansuhwa",
+      "derived": true
+    },
+    {
+      "from": "place/new-york-city",
+      "type": "received",
+      "to": "movement/jinling-eight-masters",
       "derived": true
     },
     {
@@ -96742,6 +97012,12 @@
       "derived": true
     },
     {
+      "from": "movement/khmer-art",
+      "type": "influenced",
+      "to": "movement/lan-xang-art",
+      "derived": true
+    },
+    {
       "from": "place/tonga",
       "type": "received",
       "to": "movement/lapita-pottery",
@@ -96763,6 +97039,12 @@
       "from": "person/mohamed-peera",
       "type": "patronized",
       "to": "movement/makonde-carving",
+      "derived": true
+    },
+    {
+      "from": "movement/srivijaya-art",
+      "type": "influenced",
+      "to": "movement/malacca-sultanate-art",
       "derived": true
     },
     {
@@ -96823,6 +97105,12 @@
       "from": "movement/constructivism",
       "type": "influenced",
       "to": "movement/mavo",
+      "derived": true
+    },
+    {
+      "from": "movement/srivijaya-art",
+      "type": "influenced",
+      "to": "movement/melayu-mauli-buddhist-art",
       "derived": true
     },
     {
@@ -97057,6 +97345,12 @@
       "from": "movement/suprematism",
       "type": "answered_by",
       "to": "movement/neoconcretismo",
+      "derived": true
+    },
+    {
+      "from": "movement/pala-art",
+      "type": "influenced",
+      "to": "movement/newar-art",
       "derived": true
     },
     {
