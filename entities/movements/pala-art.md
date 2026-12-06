@@ -27,11 +27,10 @@ naming:
     この名で自らの様式を運動として名乗った記録は無い"
 claims:
   - {field: time, source: "https://mapacademy.io/article/pala-bronze-sculptures/", certainty: scholarly}
-  - {field: originated_in, source: "https://mapacademy.io/article/pala-bronze-sculptures/", certainty: scholarly}
+  - {field: origin_unknown, source: "https://mapacademy.io/article/pala-bronze-sculptures/", certainty: scholarly}
   - {field: kind, source: "https://mapacademy.io/article/pala-bronze-sculptures/", certainty: scholarly}
 evidence: []
-space:
-  - {role: originated_in, target: place/nalanda}
+space: []
 relations:
   - {type: diffused_to, target: place/new-york-city, certainty: scholarly, source: "https://www.metmuseum.org/art/collection/search/38934"}
 sources:
@@ -40,8 +39,9 @@ sources:
     note: "ナーランダー・マハーヴィハーラの項目"
   - url: "https://mapacademy.io/article/pala-bronze-sculptures/"
     kind: scholarly
-    note: "『Pala Bronze Sculptures』の項。ビハール・西ベンガル（現バングラデシュ含む）で
-      8〜12世紀に栄えた様式とし、蝋型鋳造による八金属合金のブロンズ像（仏・観音・ターラー等）が
+    note: "『Pala Bronze Sculptures』の項（Wayback 2025-12-15版〈web.archive.org/web/20251215115933/〉を2026-12-07に確認。現行ページは自動取得に403を返す）。パーラ朝統治下の現在の東インドで
+      8〜12世紀に鋳造されたとし、パーラ朝の版図をビハール・西ベンガル・現バングラデシュの一部とし、発掘の主要地にナーランダー・クルキハール・パハルプルを挙げる。単一の発祥地は記さない。
+      ビハール・西ベンガル（現バングラデシュ含む）で8〜12世紀に栄えた造形とし、蝋型鋳造による八金属合金のブロンズ像（仏・観音・ターラー等）が
       個人礼拝用に小型・可搬に作られたと記す"
   - url: "https://rubinmuseum.org/projecthimalayanart/glossary/pala-dynasty/"
     kind: institutional
@@ -50,8 +50,8 @@ sources:
     kind: institutional
     note: "メトロポリタン美術館収蔵《ターラー》（インド、ビハール州、パーラ期、12世紀、
       銀象嵌ブロンズ）"
-status: draft
-updated: 2026-11-30
+status: verified
+updated: 2026-12-07
 ---
 
 # パーラ美術 / Pala Art
@@ -59,19 +59,22 @@ updated: 2026-11-30
 ## 定義と範囲
 
 MAP Academyの記事「[Pala Bronze Sculptures](https://mapacademy.io/article/pala-bronze-sculptures/)」
-（学術資料）はこう記す（二次情報）。パーラ美術は、現在のビハール州・西ベンガル州（現
-バングラデシュを含む）で8世紀から12世紀まで栄えた様式で、王朝名パーラに由来する。ブロンズ
-彫刻と貝葉写本の彩色画を主な媒体とし、仏陀や諸尊を表す。蝋型鋳造による八金属合金の小型
-ブロンズ像は、個人の礼拝のため持ち運べるよう作られたとされる。
+（学術資料、Wayback 2025-12-15版を2026-12-07に確認）はこう記す（二次情報）。パーラ朝統治下の
+現在の東インドで、8〜12世紀に仏教・ヒンドゥー教の尊格を表すブロンズ像が鋳造された。技法・図像は
+グプタ朝期の継続としながら、より細身で装飾的、研磨された形を新たに生んだ。像は石彫より小さく、
+礼拝のため家へ持ち帰る用途が推測されている。蝋型鋳造で作られ、合金は八金属（ashta-dhatu）と呼ばれる。
+一部の像にはパーラ朝の王デーヴァパーラの名を刻む銘がある。パーラ朝の版図はビハール・西ベンガル・
+現バングラデシュの一部にまたがり、発掘の主要地はナーランダー、クルキハール、パハルプルである。
+同記事は同じ造形が東南アジア（タイ、ジャワ）やネパール・チベットにも及んだと記す。
 
-[ナーランダー](../places/nalanda.md)をはじめ、ヴィクラマシーラー、オダンタプリーなどの
-僧院大学が、チベット・中国・東南アジアから学僧を集める仏教学の一大中心地となった。パーラ朝の
-庇護下で、グプタ朝の彫刻の伝統が新たな高みに達し、「パーラ派彫刻」と呼ばれるようになった。
+ルービン美術館の用語集（機関資料、2026-11-30取得）は、パーラ朝が8〜12世紀に北東インドを統治し、
+[ナーランダー](../places/nalanda.md)・ヴィクラマシーラー・オダンタプリーの仏教僧院大学を庇護したと記す。
 
 ## kind の判定
 
-`period-style`とした。単一の血縁・工房ではなく、パーラ朝という政体の存続期間を通じて、
-複数世代の鋳物師・写本画家が仏教尊格の像・彩色画を制作し続けた点を、
+`period-style`とした。MAP Academyは像をパーラ朝の治世（8〜12世紀）に鋳造されたものとし、
+一部の像にはパーラ朝の王の名を刻む銘があると記す。単一の血縁・工房の継承ではなく、パーラ朝という
+政体の存続期間を通じて、担い手が交代しながら像が作られ続けた点を、
 [シュリーヴィジャヤ美術](srivijaya-art.md)・[チョーラ朝ブロンズ](chola-bronzes.md)と
 同型の構造と見た。
 
@@ -90,9 +93,12 @@ MAP Academyの記事「[Pala Bronze Sculptures](https://mapacademy.io/article/pa
 同じ向きで記録した（出典はKramrischを引くWikipediaで二次情報）。**未確認**: チベット側の
 movementはまだ本KBにパーラ朝への関係を持たない（メンリ派は成立が14世紀以降でネワール経由）。
 
+## 空間
+
+`originated_in`は置かない（`origin_unknown`）。MAP Academy（Wayback 2025-12-15版を2026-12-07に確認）は、パーラ朝の版図をビハール・西ベンガル・現バングラデシュの一部とし、発掘の主要地としてナーランダー、クルキハール、パハルプルを並べる。ルービン美術館の用語集（2026-11-30取得）はパーラ朝をインド北東部の統治者とし、ナーランダー・ヴィクラマシーラー・オダンタプリーの庇護者とする。どちらも造形の発祥地を1か所に特定していない。ナーランダーは発掘・庇護の拠点の1つで、発祥地ではない。
+
 ## 未着手
 
 - 代表的な仏像・写本を work エンティティとして立てるかどうか
 - パーラ朝歴代の王を person エンティティとして立てるかどうか
-- 時間・空間の項目はMAP Academyの1資料に依拠しており、ナーランダーを`originated_in`の代表点と
-  する妥当性（実体はビハール・ベンガル全域）は確かめていないため、draftのままとした
+- 造形の発祥地を1か所に特定できる資料は見つけていない。ビハール・ベンガルのどこで最初に成立したかは**未確認**

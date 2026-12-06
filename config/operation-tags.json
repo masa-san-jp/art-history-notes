@@ -5493,7 +5493,7 @@
     },
     "movement/pala-art": {
       "completed": true,
-      "content_sha256": "0871168ee5a5df231c5260f9f7c5fa36a88ae8c076ad8d40fe6751947ce250e8",
+      "content_sha256": "6a2256f50561cb3191c3ff5414892237e57be25026204f11f65adc941dbb5426",
       "history": [
         {
           "accepted": true,
@@ -5505,7 +5505,7 @@
           "accepted": true,
           "attempt": 1,
           "element_id": "movement.pala-art.evidence.1",
-          "value_sha256": "3ac975758f79df9fd0f5fb3123a4e47c3c13c7b74ef3dfc4c2cfbf3396f9f5f0"
+          "value_sha256": "69d41bf0a830c88621a32b28bb0d4844ca61bdaff8b73bd1f0b8ccdb66597b9a"
         },
         {
           "accepted": true,
@@ -5514,10 +5514,10 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "3f90e6318239a586d1c35a7cd3c98ae7815789c8",
+      "source_commit": "aecc554e9e4e0fdc87c17b6831198a307dca1f2c",
       "tags": [
         {
-          "evidence": "蝋型鋳造による八金属合金の小型\nブロンズ像",
+          "evidence": "蝋型鋳造で作られ、合金は八金属（ashta-dhatu）と呼ばれる",
           "operation_id": "mold",
           "source_locator": "entities/movements/pala-art.md#定義と範囲",
           "source_refs": [
