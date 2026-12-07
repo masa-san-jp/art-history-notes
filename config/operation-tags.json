@@ -3770,7 +3770,7 @@
     },
     "movement/khmer-art": {
       "completed": true,
-      "content_sha256": "f6036c8d07829ba6adb714bccdb2435a435df867a7c80e67504f6f90da234418",
+      "content_sha256": "5720005f750889b0832d7059f1e861f6366dbbc0f1a2001bf8949e990a8ff64e",
       "history": [
         {
           "accepted": true,
@@ -3779,7 +3779,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "aecc554e9e4e0fdc87c17b6831198a307dca1f2c",
       "tags": []
     },
     "movement/khyenri-school": {
@@ -6220,7 +6220,7 @@
     },
     "movement/sukhothai-art": {
       "completed": true,
-      "content_sha256": "1ff8728f82ea3e7c0927ee2a495baae5ff2293fc2b389f1fcf480ba55c4e33c1",
+      "content_sha256": "122949cbc4ce85ba661fa6e4de7521672b1144d635fc494102a17a2aedbd855d",
       "history": [
         {
           "accepted": true,
@@ -6229,7 +6229,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "aecc554e9e4e0fdc87c17b6831198a307dca1f2c",
       "tags": []
     },
     "movement/suprematism": {
