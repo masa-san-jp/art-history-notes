@@ -18629,7 +18629,7 @@
         },
         {
           "field": "originated_in",
-          "source": "https://en.wikipedia.org/wiki/Suzani_(textile)",
+          "source": "https://clevelandart.org/art/1940.598",
           "certainty": "scholarly"
         },
         {
@@ -18667,10 +18667,20 @@
           "url": "https://www.metmuseum.org/art/collection/search/698681",
           "kind": "institutional",
           "note": "メトロポリタン美術館収蔵のスザニ。同館は花嫁の持参品としての位置づけ、専門の下絵師 （kalamkesh）が図案を描き、花嫁の女性親族が刺繍する分業制作の過程を記す。同館のブハラ・ ウズベキスタン産スザニのコレクションは16〜20世紀に及ぶと記す"
+        },
+        {
+          "url": "https://clevelandart.org/art/1940.598",
+          "kind": "institutional",
+          "note": "クリーブランド美術館（CC0公開API）の『Suzani: Divan Cover』（1940.598）。年代は1700s、文化・産地は『Uzbekistan, Bukhara』とする。2026-12-09にopenaccess-api.clevelandart.orgで取得"
+        },
+        {
+          "url": "https://clevelandart.org/art/2016.89",
+          "kind": "institutional",
+          "note": "同館『Suzani with floral sprays』（2016.89、1800〜1850年、シャフリサブス）。解説は、スザニがペルシア語・タジク語で針を意味するsuzanに由来し、母と娘が刺繍して婚礼の場で飾った嫁入り道具だったと記す。2026-12-09にopenaccess-api.clevelandart.orgで取得"
         }
       ],
       "status": "draft",
-      "updated": "2026-09-16",
+      "updated": "2026-12-09",
       "path": "entities/movements/suzani.md"
     },
     "movement/symbolism": {

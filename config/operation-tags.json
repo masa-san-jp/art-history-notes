@@ -6386,7 +6386,7 @@
     },
     "movement/suzani": {
       "completed": true,
-      "content_sha256": "9bd7eb3309ee1dcc56fad58f09fdfa52383c9a9010a7b54844a4a24e43d65679",
+      "content_sha256": "9a381517c4b406901239be665b381502b7ed77d5c3e4a3e7a7dae3a7801da88a",
       "history": [
         {
           "accepted": true,
@@ -6419,13 +6419,15 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "aecc554e9e4e0fdc87c17b6831198a307dca1f2c",
       "tags": [
         {
           "evidence": "embroidered and decorative tribal textile",
           "operation_id": "ornament",
           "source_locator": "entities/movements/suzani.md#定義と範囲",
           "source_refs": [
+            "https://clevelandart.org/art/1940.598",
+            "https://clevelandart.org/art/2016.89",
             "https://en.wikipedia.org/wiki/Suzani_(textile)",
             "https://www.metmuseum.org/art/collection/search/698681",
             "https://www.wikidata.org/wiki/Q1432446"
@@ -6436,6 +6438,8 @@
           "operation_id": "construct",
           "source_locator": "entities/movements/suzani.md#定義と範囲",
           "source_refs": [
+            "https://clevelandart.org/art/1940.598",
+            "https://clevelandart.org/art/2016.89",
             "https://en.wikipedia.org/wiki/Suzani_(textile)",
             "https://www.metmuseum.org/art/collection/search/698681",
             "https://www.wikidata.org/wiki/Q1432446"
