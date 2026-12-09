@@ -15422,7 +15422,7 @@
           "certainty": "scholarly"
         },
         {
-          "field": "originated_in",
+          "field": "origin_unknown",
           "source": "https://mapacademy.io/article/pala-bronze-sculptures/",
           "certainty": "scholarly"
         },
@@ -15433,12 +15433,7 @@
         }
       ],
       "evidence": [],
-      "space": [
-        {
-          "role": "originated_in",
-          "target": "place/nalanda"
-        }
-      ],
+      "space": [],
       "relations": [
         {
           "type": "diffused_to",
@@ -15456,7 +15451,7 @@
         {
           "url": "https://mapacademy.io/article/pala-bronze-sculptures/",
           "kind": "scholarly",
-          "note": "『Pala Bronze Sculptures』の項。ビハール・西ベンガル（現バングラデシュ含む）で 8〜12世紀に栄えた様式とし、蝋型鋳造による八金属合金のブロンズ像（仏・観音・ターラー等）が 個人礼拝用に小型・可搬に作られたと記す"
+          "note": "『Pala Bronze Sculptures』の項（Wayback 2025-12-15版〈web.archive.org/web/20251215115933/〉を2026-12-07に確認。現行ページは自動取得に403を返す）。パーラ朝統治下の現在の東インドで 8〜12世紀に鋳造されたとし、パーラ朝の版図をビハール・西ベンガル・現バングラデシュの一部とし、発掘の主要地にナーランダー・クルキハール・パハルプルを挙げる。単一の発祥地は記さない。 ビハール・西ベンガル（現バングラデシュ含む）で8〜12世紀に栄えた造形とし、蝋型鋳造による八金属合金のブロンズ像（仏・観音・ターラー等）が 個人礼拝用に小型・可搬に作られたと記す"
         },
         {
           "url": "https://rubinmuseum.org/projecthimalayanart/glossary/pala-dynasty/",
@@ -15469,8 +15464,8 @@
           "note": "メトロポリタン美術館収蔵《ターラー》（インド、ビハール州、パーラ期、12世紀、 銀象嵌ブロンズ）"
         }
       ],
-      "status": "draft",
-      "updated": "2026-11-30",
+      "status": "verified",
+      "updated": "2026-12-07",
       "path": "entities/movements/pala-art.md"
     },
     "movement/papunya-tula": {
@@ -17094,8 +17089,8 @@
         },
         {
           "field": "originated_in",
-          "source": "https://tesoros.nmhistorymuseum.org/tesoros-lightbox/more-text-laguna-santero.html",
-          "certainty": "hypothesis"
+          "source": "https://tesoros.nmhistorymuseum.org/heritage-more-text.html",
+          "certainty": "scholarly"
         },
         {
           "field": "kind",
@@ -17107,7 +17102,7 @@
       "space": [
         {
           "role": "originated_in",
-          "target": "place/santa-fe"
+          "target": "place/new-mexico"
         }
       ],
       "relations": [
@@ -17140,8 +17135,8 @@
           "note": "『Santos』の項。レタブロ（板絵）とブルト（彫像）の技法区分を記す"
         }
       ],
-      "status": "draft",
-      "updated": "2026-11-17",
+      "status": "verified",
+      "updated": "2026-12-07",
       "path": "entities/movements/santero.md"
     },
     "movement/serbian-baroque-painting": {
@@ -42080,6 +42075,44 @@
       "status": "stub",
       "updated": "2026-08-13",
       "path": "entities/places/netherlands.md"
+    },
+    "place/new-mexico": {
+      "id": "place/new-mexico",
+      "uri": "urn:ahn:place/new-mexico",
+      "type": "place",
+      "label_ja": "ニューメキシコ",
+      "label_en": "New Mexico",
+      "authority": {
+        "wikidata": "Q1522",
+        "aat": null,
+        "ulan": null,
+        "tgn": null,
+        "ndl": null,
+        "jpsearch": null,
+        "none_reason": null
+      },
+      "time": {
+        "start": null,
+        "end": null,
+        "display": null
+      },
+      "region": "americas-north",
+      "coordinates": [
+        34,
+        -106
+      ],
+      "space": [],
+      "relations": [],
+      "sources": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q1522",
+          "kind": "authority",
+          "note": "座標はWikidata P625（2026-12-07取得、precision 1＝州全体の代表点）"
+        }
+      ],
+      "status": "stub",
+      "updated": "2026-12-07",
+      "path": "entities/places/new-mexico.md"
     },
     "place/new-york-city": {
       "id": "place/new-york-city",
@@ -80526,11 +80559,6 @@
       "source": "https://www.metmuseum.org/art/collection/search/38934"
     },
     {
-      "from": "movement/pala-art",
-      "type": "originated_in",
-      "to": "place/nalanda"
-    },
-    {
       "from": "movement/papunya-tula",
       "type": "diffused_to",
       "to": "place/new-york-city",
@@ -80800,7 +80828,7 @@
     {
       "from": "movement/santero",
       "type": "originated_in",
-      "to": "place/santa-fe"
+      "to": "place/new-mexico"
     },
     {
       "from": "movement/serbian-baroque-painting",
