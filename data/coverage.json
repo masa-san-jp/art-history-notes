@@ -6,9 +6,9 @@
   "movement_total": 181,
   "movement_stub_excluded": 0,
   "by_status": {
-    "draft": 49,
+    "draft": 44,
     "stub": 0,
-    "verified": 132
+    "verified": 137
   },
   "grid": {
     "americas-north": {
@@ -21,7 +21,8 @@
     },
     "origin-unknown": {
       "21": 1,
-      "11": 1
+      "11": 1,
+      "8": 1
     },
     "africa-sub": {
       "15": 2,
@@ -115,7 +116,6 @@
       "13": 1,
       "19": 1,
       "unknown": 1,
-      "8": 1,
       "14": 1
     },
     "europe-east": {
@@ -167,7 +167,7 @@
     "mena": 12,
     "africa-sub": 18,
     "asia-central": 8,
-    "asia-south": 18,
+    "asia-south": 17,
     "asia-southeast": 17,
     "asia-east-china": 9,
     "asia-east-korea": 5,
@@ -177,7 +177,8 @@
   },
   "origin_unknown": [
     "movement/ai-bigeiken",
-    "movement/literati-painting"
+    "movement/literati-painting",
+    "movement/pala-art"
   ],
   "origin_multiple": [
     {
@@ -192,7 +193,7 @@
   "no_known_grouping": [],
   "progress": {
     "movement_total": "181/100（stub 0件は不算入）",
-    "non_west_ratio": "0.71/0.5",
+    "non_west_ratio": "0.70/0.5",
     "per_bucket_min": "13/13 バケットが 3件以上",
     "pre_1800_ratio": "0.60/0.3",
     "isolated_ratio": "0.00（上限 0.1）"

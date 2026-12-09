@@ -32,11 +32,11 @@ naming:
     後代の研究者が名指した例が多く、個人名の特定できない担い手が多数を占める"
 claims:
   - {field: time, source: "https://tesoros.nmhistorymuseum.org/heritage-more-text.html", certainty: scholarly}
-  - {field: originated_in, source: "https://tesoros.nmhistorymuseum.org/tesoros-lightbox/more-text-laguna-santero.html", certainty: hypothesis}
+  - {field: originated_in, source: "https://tesoros.nmhistorymuseum.org/heritage-more-text.html", certainty: scholarly}
   - {field: kind, source: "https://tesoros.nmhistorymuseum.org/heritage-more-text.html", certainty: scholarly}
 evidence: []
 space:
-  - {role: originated_in, target: place/santa-fe}
+  - {role: originated_in, target: place/new-mexico}
 relations:
   - {type: influenced_by, target: movement/baroque, certainty: scholarly, source: "https://tesoros.nmhistorymuseum.org/heritage-more-text.html"}
 sources:
@@ -58,8 +58,8 @@ sources:
   - url: "https://en.wikipedia.org/wiki/Santos_(art)"
     kind: reference
     note: "『Santos』の項。レタブロ（板絵）とブルト（彫像）の技法区分を記す"
-status: draft
-updated: 2026-11-17
+status: verified
+updated: 2026-12-07
 ---
 
 # サンテロ / Santero
@@ -99,11 +99,12 @@ updated: 2026-11-17
 
 ## 空間
 
-`originated_in`はサンタフェ（[place/santa-fe](../places/santa-fe.md)）。スペイン領・メキシコ領
-ニューメキシコの行政中心地。ただし、伝統の発生地をサンタフェと明記した資料は見つけられていない。
-同館の解説は第一世代を「ニューメキシコ」、古典期を「北部ニューメキシコの村々」とし、サンタフェは
-ラグーナ・サンテロの帰属作（サン・ミゲル）の所在地と1920年代の復興の地として現れるだけである。
-そのため certainty は `hypothesis` とした。
+`originated_in`はニューメキシコ（[place/new-mexico](../places/new-mexico.md)）。ニューメキシコ歴史博物館の
+解説『Four Centuries of a Tradition』（機関資料、2026-12-07再取得）は、再植民後に約1750〜1790年に活動した
+第一世代のサンテロを「南部ヌエバ・エスパーニャから移住した」者とし、1800年までに北部ニューメキシコの
+村々で「古典期」が始まったと記す。州より細かい発生地は同解説に書かれておらず、[サンタフェ](../places/santa-fe.md)はラグーナ・
+サンテロの帰属作（サン・ミゲル）の所在地と1920年代の復興の地として現れるだけである。そのため
+発生地は州の単位にとどめた。**未確認**: 第一世代が最初に活動した町。
 
 ## 空間的接続の判定
 

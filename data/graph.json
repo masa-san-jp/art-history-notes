@@ -2201,9 +2201,9 @@
         "none_reason": null
       },
       "time": {
-        "start": "1044",
-        "end": "1297",
-        "display": "王アノーヤター（1044年に最初のビルマ王国を形成）から、建設の最盛期（1057-1287年） を経て、1297年頃のパガン王国の実質的な終焉までを範囲とした"
+        "start": "10XX",
+        "end": "12XX",
+        "display": "UNESCO世界遺産センター「Bagan」（2026-01-07保存のWayback版を2026-12-06に取得）は、バガン文明の 頂点を『11〜13世紀』とし、寺院建設は13世紀に頂点に達したと記す。start・endはこの11〜13世紀を 10XX・12XXで置いた（本KBの世紀表記では11世紀＝10XX）。Smithsonian Magazine（二次情報）は王アノー ヤターが1044年に最初のビルマ王国を形成し、1057-1287年に建設が集中したと記すが、1297年頃の終焉を 含め、年単位の区切りはUNESCOでは確かめていない"
       },
       "naming": {
         "self_identified": false,
@@ -2215,12 +2215,12 @@
       "claims": [
         {
           "field": "time",
-          "source": "https://www.smithsonianmag.com/travel/the-architectural-wonders-of-bagan-11363805/",
+          "source": "https://whc.unesco.org/en/list/1588/",
           "certainty": "scholarly"
         },
         {
           "field": "originated_in",
-          "source": "https://www.smithsonianmag.com/travel/the-architectural-wonders-of-bagan-11363805/",
+          "source": "https://whc.unesco.org/en/list/1588/",
           "certainty": "scholarly"
         },
         {
@@ -2240,7 +2240,7 @@
         {
           "type": "influenced_by",
           "target": "movement/pala-art",
-          "certainty": "scholarly",
+          "certainty": "hypothesis",
           "source": "https://en.wikipedia.org/wiki/Pala_Empire"
         },
         {
@@ -2263,7 +2263,7 @@
         {
           "url": "https://whc.unesco.org/en/list/1588/",
           "kind": "institutional",
-          "note": "UNESCO世界遺産センターのバガン登録ページ（2019年登録）。仏教美術・建築の卓越した 集積とし、塔・寺院・僧院・巡礼地・壁画・彫刻を含む8つの構成資産・3,595件の記録された 建造物を記す"
+          "note": "UNESCO世界遺産センターのバガン登録ページ（2026-12-06取得、直接取得ではなくweb.archive.org/web/20260107112853/経由）。ミャンマー中央平原、イラワジ川の湾曲部にある仏教美術・建築の卓越した集積とし、塔・寺院・僧院・巡礼地・遺跡・壁画・彫刻を含むと記す。バガン文明の頂点を11〜13世紀、当時のバガンを地域帝国の都とし、寺院建設は13世紀に頂点に達したと記す。構成資産数は要約欄で『7』、別欄で『8』と記されており、不一致"
         },
         {
           "url": "https://en.wikipedia.org/wiki/Pala_Empire",
@@ -2281,8 +2281,8 @@
           "note": "メトロポリタン美術館収蔵《蓮華座の坐仏》（ビルマ、パガン期、11世紀末、銀・銅象嵌の ブロンズ）"
         }
       ],
-      "status": "draft",
-      "updated": "2026-11-30",
+      "status": "verified",
+      "updated": "2026-12-06",
       "path": "entities/movements/bagan-art.md"
     },
     "movement/baghdad-modern-art-group": {
@@ -8687,9 +8687,9 @@
         "none_reason": null
       },
       "time": {
-        "start": "1425~",
-        "end": "1532",
-        "display": "インカ帝国の存続期間（c.1425-1532年）を範囲とした。皇帝パチャクティの治世 （15世紀）に太陽信仰と帝国が拡大したとされ、1532年のスペインによる征服開始を終期とした"
+        "start": "1400~",
+        "end": "1533",
+        "display": "メトロポリタン美術館はインカの作例（チュニカ、人像）を『1400–1535年』『1400–1533年』と年代づけ、UNESCO「Qhapaq Ñan」はインカ道路網がタワンティンスウユ（インカ帝国）の統合期の15世紀に最大規模に達したと記す。start・endはメトロポリタンの年代幅に合わせて1400年頃・1533年とした。世界史百科事典（二次情報）のc.1425-1532年とは異なる。帝国の成立・終焉の年は機関資料では確かめていない"
       },
       "naming": {
         "self_identified": false,
@@ -8701,17 +8701,17 @@
       "claims": [
         {
           "field": "time",
-          "source": "https://www.worldhistory.org/Inca_Art/",
+          "source": "https://www.metmuseum.org/art/collection/search/751901",
           "certainty": "scholarly"
         },
         {
           "field": "originated_in",
-          "source": "https://www.metmuseum.org/essays/ancient-andean-metalworking",
-          "certainty": "scholarly"
+          "source": "https://whc.unesco.org/en/list/1459/",
+          "certainty": "hypothesis"
         },
         {
           "field": "kind",
-          "source": "https://www.worldhistory.org/Inca_Art/",
+          "source": "https://whc.unesco.org/en/list/1459/",
           "certainty": "scholarly"
         }
       ],
@@ -8743,7 +8743,12 @@
         {
           "url": "https://www.metmuseum.org/essays/ancient-andean-metalworking",
           "kind": "institutional",
-          "note": "メトロポリタン美術館essay『Ancient Andean Metalworking』。インカが帝国各地から 金属職人を都クスコに集め、金・銀・銅・青銅の器物を作らせたと記す"
+          "note": "メトロポリタン美術館essay『Ancient Andean Metalworking』（2026-12-06取得、web.archive.org/web/20251213104919/経由）。インカが北海岸の社会を征服した際、金属職人の共同体ごと帝国内の他地域へ移したと記す。本文に『クスコに集めた』という記述は見当たらなかった（旧noteの記述を訂正）。インカの人像に『1400–1533』の年代を付す"
+        },
+        {
+          "url": "https://whc.unesco.org/en/list/1459/",
+          "kind": "institutional",
+          "note": "UNESCO世界遺産センター『Qhapaq Ñan, Andean Road System』（2026-12-06取得、web.archive.org/web/20251229111356/経由）。インカの道路網が15世紀、タワンティンスウユの統合期に最大規模に達したこと、4本の幹線がタワンティンスウユの首都クスコの中央広場を起点とすることを記す。美術の発生地を述べた資料ではなく、政体の中心としてのクスコの裏付け"
         },
         {
           "url": "https://www.metmuseum.org/art/collection/search/751901",
@@ -8751,8 +8756,8 @@
           "note": "メトロポリタン美術館収蔵《チュニカ》（インカ）。同館はインカ関連の織物908点を 所蔵する（2026-09-16時点の検索結果）"
         }
       ],
-      "status": "draft",
-      "updated": "2026-09-16",
+      "status": "verified",
+      "updated": "2026-12-06",
       "path": "entities/movements/inca-art.md"
     },
     "movement/indigenismo": {
@@ -13077,7 +13082,7 @@
       "time": {
         "start": "10XX",
         "end": "16XX",
-        "display": "彫像の科学的年代測定例は無いとされ（英語版Wikipedia「Hoa Hakananai'a」）、資料間で 起点の幅がある。英語版Wikipedia「moai」は制作期間を『紀元1000年頃から17世紀後半まで』とし、 887体のうち多くが1250〜1500年頃に集中して切り出されたとする記述もある。個別像（例： ホア・ハカナナイア）は1000〜1200年頃と推定される。終期は17世紀後半（部族間抗争・資源枯渇に よる社会変動が背景とされる）"
+        "display": "UNESCO世界遺産センター「Rapa Nui National Park」（2026-01-02保存のWayback版を2026-12-06に取得）は、東ポリネシアからの小集団の入植が紀元後1千年紀の終わり近くで、その文化がアフ（祭壇）と祖先を表すモアイに表れたのは『11世紀から17世紀』だと記す。start・endはこの11〜17世紀を10XX・16XXで置いた（本KBの世紀表記では11世紀＝10XX）。同ページの日本語要旨は『10世紀～16世紀』と1世紀ずれており、日本語版の数え方は未確認。個別像の年代は別問題で、ホア・ハカナナイアは1000〜1200年頃と推定されるが科学的年代測定は無いとされる（英語版Wikipedia、二次情報）"
       },
       "naming": {
         "self_identified": true,
@@ -13089,17 +13094,17 @@
       "claims": [
         {
           "field": "time",
-          "source": "https://en.wikipedia.org/wiki/Moai",
+          "source": "https://whc.unesco.org/en/list/715",
           "certainty": "scholarly"
         },
         {
           "field": "originated_in",
-          "source": "https://en.wikipedia.org/wiki/Moai",
+          "source": "https://whc.unesco.org/en/list/715",
           "certainty": "scholarly"
         },
         {
           "field": "kind",
-          "source": "https://www.wikidata.org/wiki/Q20350",
+          "source": "https://whc.unesco.org/en/list/715",
           "certainty": "scholarly"
         }
       ],
@@ -13124,6 +13129,11 @@
           "kind": "authority"
         },
         {
+          "url": "https://whc.unesco.org/en/list/715",
+          "kind": "institutional",
+          "note": "UNESCO世界遺産センター『Rapa Nui National Park』（2026-12-06取得、直接取得は403のためweb.archive.org/web/20260102045516/経由）。東ポリネシアからの入植、アフとモアイの文化が11〜17世紀に表れたこと、モアイを祖先を表す巨像とし、高さ2〜20m・多くが黄褐色の溶結凝灰岩から玄武岩製のトキ（手斧）で切り出されたこと、ラノ・ララクなどの採石場、約900体・300超のアフと記す。英語本文は『約900体』で、Wikipediaの887体とは数が異なる"
+        },
+        {
           "url": "https://en.wikipedia.org/wiki/Moai",
           "kind": "reference",
           "note": "『moai』の項。祖先を記念して彫られたと考えられ、紀元1000年頃から17世紀後半まで、 887体が数百年かけて切り出され・彫られ・立てられたと記す"
@@ -13134,8 +13144,8 @@
           "note": "『Hoa Hakananai'a』の項。1000〜1200年頃の制作と推定されるが科学的年代測定は無いとし、 1868年に英国艦船HMSトパーズの乗組員がラパ・ヌイのオロンゴから持ち去り、1869年に大英博物館 （ロンドン）へ収蔵された経緯を記す"
         }
       ],
-      "status": "draft",
-      "updated": "2026-09-16",
+      "status": "verified",
+      "updated": "2026-12-06",
       "path": "entities/movements/moai.md"
     },
     "movement/mongol-zurag": {
@@ -15427,7 +15437,7 @@
           "certainty": "scholarly"
         },
         {
-          "field": "originated_in",
+          "field": "origin_unknown",
           "source": "https://mapacademy.io/article/pala-bronze-sculptures/",
           "certainty": "scholarly"
         },
@@ -15438,12 +15448,7 @@
         }
       ],
       "evidence": [],
-      "space": [
-        {
-          "role": "originated_in",
-          "target": "place/nalanda"
-        }
-      ],
+      "space": [],
       "relations": [
         {
           "type": "diffused_to",
@@ -15461,7 +15466,7 @@
         {
           "url": "https://mapacademy.io/article/pala-bronze-sculptures/",
           "kind": "scholarly",
-          "note": "『Pala Bronze Sculptures』の項。ビハール・西ベンガル（現バングラデシュ含む）で 8〜12世紀に栄えた様式とし、蝋型鋳造による八金属合金のブロンズ像（仏・観音・ターラー等）が 個人礼拝用に小型・可搬に作られたと記す"
+          "note": "『Pala Bronze Sculptures』の項（Wayback 2025-12-15版〈web.archive.org/web/20251215115933/〉を2026-12-07に確認。現行ページは自動取得に403を返す）。パーラ朝統治下の現在の東インドで 8〜12世紀に鋳造されたとし、パーラ朝の版図をビハール・西ベンガル・現バングラデシュの一部とし、発掘の主要地にナーランダー・クルキハール・パハルプルを挙げる。単一の発祥地は記さない。 ビハール・西ベンガル（現バングラデシュ含む）で8〜12世紀に栄えた造形とし、蝋型鋳造による八金属合金のブロンズ像（仏・観音・ターラー等）が 個人礼拝用に小型・可搬に作られたと記す"
         },
         {
           "url": "https://rubinmuseum.org/projecthimalayanart/glossary/pala-dynasty/",
@@ -15474,8 +15479,8 @@
           "note": "メトロポリタン美術館収蔵《ターラー》（インド、ビハール州、パーラ期、12世紀、 銀象嵌ブロンズ）"
         }
       ],
-      "status": "draft",
-      "updated": "2026-11-30",
+      "status": "verified",
+      "updated": "2026-12-07",
       "path": "entities/movements/pala-art.md"
     },
     "movement/papunya-tula": {
@@ -17099,8 +17104,8 @@
         },
         {
           "field": "originated_in",
-          "source": "https://tesoros.nmhistorymuseum.org/tesoros-lightbox/more-text-laguna-santero.html",
-          "certainty": "hypothesis"
+          "source": "https://tesoros.nmhistorymuseum.org/heritage-more-text.html",
+          "certainty": "scholarly"
         },
         {
           "field": "kind",
@@ -17112,7 +17117,7 @@
       "space": [
         {
           "role": "originated_in",
-          "target": "place/santa-fe"
+          "target": "place/new-mexico"
         }
       ],
       "relations": [
@@ -17145,8 +17150,8 @@
           "note": "『Santos』の項。レタブロ（板絵）とブルト（彫像）の技法区分を記す"
         }
       ],
-      "status": "draft",
-      "updated": "2026-11-17",
+      "status": "verified",
+      "updated": "2026-12-07",
       "path": "entities/movements/santero.md"
     },
     "movement/serbian-baroque-painting": {
@@ -42095,6 +42100,44 @@
       "status": "stub",
       "updated": "2026-08-13",
       "path": "entities/places/netherlands.md"
+    },
+    "place/new-mexico": {
+      "id": "place/new-mexico",
+      "uri": "urn:ahn:place/new-mexico",
+      "type": "place",
+      "label_ja": "ニューメキシコ",
+      "label_en": "New Mexico",
+      "authority": {
+        "wikidata": "Q1522",
+        "aat": null,
+        "ulan": null,
+        "tgn": null,
+        "ndl": null,
+        "jpsearch": null,
+        "none_reason": null
+      },
+      "time": {
+        "start": null,
+        "end": null,
+        "display": null
+      },
+      "region": "americas-north",
+      "coordinates": [
+        34,
+        -106
+      ],
+      "space": [],
+      "relations": [],
+      "sources": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q1522",
+          "kind": "authority",
+          "note": "座標はWikidata P625（2026-12-07取得、precision 1＝州全体の代表点）"
+        }
+      ],
+      "status": "stub",
+      "updated": "2026-12-07",
+      "path": "entities/places/new-mexico.md"
     },
     "place/new-york-city": {
       "id": "place/new-york-city",
@@ -78384,7 +78427,7 @@
       "from": "movement/bagan-art",
       "type": "influenced_by",
       "to": "movement/pala-art",
-      "certainty": "scholarly",
+      "certainty": "hypothesis",
       "source": "https://en.wikipedia.org/wiki/Pala_Empire"
     },
     {
@@ -80541,11 +80584,6 @@
       "source": "https://www.metmuseum.org/art/collection/search/38934"
     },
     {
-      "from": "movement/pala-art",
-      "type": "originated_in",
-      "to": "place/nalanda"
-    },
-    {
       "from": "movement/papunya-tula",
       "type": "diffused_to",
       "to": "place/new-york-city",
@@ -80815,7 +80853,7 @@
     {
       "from": "movement/santero",
       "type": "originated_in",
-      "to": "place/santa-fe"
+      "to": "place/new-mexico"
     },
     {
       "from": "movement/serbian-baroque-painting",
