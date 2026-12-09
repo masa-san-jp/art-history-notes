@@ -14,12 +14,12 @@ authority:
   jpsearch: null
   none_reason: null
 time:
-  start: "1117"
-  end: "13XX"
-  display: "ヴィシュヌヴァルダナ王が1117年にベルールのチェンナケーシャヴァ寺院建立を
-    命じたことを起点とした。王は後にハレビドゥへ遷都し、ホイサレーシュヴァラ寺院の建設は
-    王の没年（1140年）を超えて子孫の代まで続いた。ホイサラ朝自体はc.1000-1346年に及ぶが、
-    寺院建築・彫刻の様式的最盛期は12〜13世紀とされる"
+  start: "11XX"
+  end: null
+  display: "メトロポリタン美術館が『Hoysala period』とする収蔵像の年代は12世紀第1四半期で、始期は
+    12世紀初頭に置いた。ヴィシュヌヴァルダナ王が1117年にベルールのチェンナケーシャヴァ寺院建立を
+    命じたとする資料（英語版Wikipedia、参考資料）はあるが、造形の始期を1年に絞る機関・学術資料は
+    確かめられなかった。終期（ホイサラ朝は伝統的にc.1346年まで）は造形の終わりを示す資料が無く不明"
 naming:
   self_identified: false
   named_by: null
@@ -28,9 +28,9 @@ naming:
   note: "『ホイサラ美術』はホイサラ朝（政体）の名を借りた後代の美術史記述による様式区分。
     当事者（王・彫刻師）自身がこの名で自らの様式を運動として名乗った記録は無い"
 claims:
-  - {field: time, source: "https://en.wikipedia.org/wiki/Chennakeshava_Temple,_Belur", certainty: scholarly}
-  - {field: originated_in, source: "https://en.wikipedia.org/wiki/Chennakeshava_Temple,_Belur", certainty: scholarly}
-  - {field: kind, source: "https://www.wikidata.org/wiki/Q2361582", certainty: scholarly}
+  - {field: time, source: "https://www.metmuseum.org/art/collection/search/38517", certainty: scholarly}
+  - {field: originated_in, source: "https://www.metmuseum.org/art/collection/search/38517", certainty: scholarly}
+  - {field: kind, source: "https://www.metmuseum.org/art/collection/search/38517", certainty: scholarly}
 evidence: []
 space:
   - {role: originated_in, target: place/belur}
@@ -52,13 +52,18 @@ sources:
     note: "『Hoysala architecture』の項。11〜14世紀、現カルナータカ州のホイサラ朝統治下で
       発達した建築様式とし、寺院表面全体を覆う超写実的な彫刻・周回可能な基壇・多層の
       フリーズを特徴とすると記す。彫刻師の多くが自らの作品に署名したとも記す"
+  - url: "https://www.metmuseum.org/art/collection/search/38517"
+    kind: institutional
+    note: "メトロポリタン美術館収蔵《ケーシャヴァとしての立像のヴィシュヌ》。2026-12-10にMet Open
+      Access API（objects/38517）で culture欄「India (Karnataka, probably Belur)」、period欄
+      「Hoysala period」、objectDate「first quarter of the 12th century」を確認"
   - url: "https://www.britishmuseum.org/collection/object/A_1967-1016-1"
     kind: institutional
     note: "大英博物館収蔵《バイラヴァ神像》（花崗岩、カルナータカ、ホイサラ様式、
       1200-1250年頃）。シヴァ神の恐怖相バイラヴァを表し、剣・両面太鼓・生首・髑髏杯・
       三叉戟を持つ姿で、装身具に厚く覆われる点がホイサラ様式の特徴と記す"
-status: draft
-updated: 2026-09-16
+status: verified
+updated: 2026-12-10
 ---
 
 # ホイサラ美術 / Hoysala Art
@@ -87,6 +92,16 @@ updated: 2026-09-16
 大英博物館は、カルナータカ産・ホイサラ様式（1200-1250年頃）の花崗岩製バイラヴァ神像を
 所蔵する。これに基づき`relations`へ`diffused_to place/london`を張り、asia-south起源から
 europe-westへの接続を記録した。
+
+## 出典との照合（2026-12-10）
+
+メトロポリタン美術館のOpen Access API（objects/38517）は、カルナータカ州（おそらくベルール）産の
+ヴィシュヌ像を「Hoysala period」、12世紀第1四半期とする。これが`originated_in`をベルールとする
+根拠で、時代名で括る`period-style`の根拠でもある。始期は12世紀初頭までしか絞れないため`time.start`を
+`11XX`に直し、終期は`null`とした。定義節の1117年・13世紀の記述は英語版Wikipedia（参考資料）による
+二次情報で、造形の始期・終期の根拠には使っていない。
+
+**未確認**: 1117年を造形の始期とする機関・学術資料。ホイサラの造形の終わりを示す資料。
 
 ## 未着手
 

@@ -1277,9 +1277,7 @@
       {
         "movement_id": "movement/conceptual-art",
         "status": "connected",
-        "origin_regions": [
-          "americas-north"
-        ],
+        "origin_regions": [],
         "routes": [
           {
             "kind": "exhibited-at-place",

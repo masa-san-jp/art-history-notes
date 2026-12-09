@@ -2801,7 +2801,7 @@
     },
     "movement/hoysala-art": {
       "completed": true,
-      "content_sha256": "d6cf04886ccf6d1a908bfc52158352dbeab083ab1e071026260fa1f70a2823d6",
+      "content_sha256": "448482f6585e53223947605c246d6bf36769f32a415aa80aa78ce78f14a0f75d",
       "history": [
         {
           "accepted": true,
@@ -2834,7 +2834,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "aecc554e9e4e0fdc87c17b6831198a307dca1f2c",
       "tags": [
         {
           "evidence": "宮廷生活の場面を刻む。",
@@ -2844,6 +2844,7 @@
             "https://en.wikipedia.org/wiki/Chennakeshava_Temple,_Belur",
             "https://en.wikipedia.org/wiki/Hoysala_architecture",
             "https://www.britishmuseum.org/collection/object/A_1967-1016-1",
+            "https://www.metmuseum.org/art/collection/search/38517",
             "https://www.wikidata.org/wiki/Q2361582"
           ]
         },
@@ -2855,6 +2856,7 @@
             "https://en.wikipedia.org/wiki/Chennakeshava_Temple,_Belur",
             "https://en.wikipedia.org/wiki/Hoysala_architecture",
             "https://www.britishmuseum.org/collection/object/A_1967-1016-1",
+            "https://www.metmuseum.org/art/collection/search/38517",
             "https://www.wikidata.org/wiki/Q2361582"
           ]
         }

@@ -25,11 +25,11 @@ naming:
   note: "ルウィット自身が1967年の論考で「I will refer to the kind of art in which I am involved as conceptual art」と自らの実践を名指した。ただし1961年、Henry Flyntが私的講演で近い語「concept art」を先に使っている——Flyntの定義は「音楽の材料が音であるように、その材料が概念であるアート」であり、ルウィットの定義（アイデアが計画のすべてを決め実行が形式的作業になる）とは異なる。Flyntはルウィットのこの運動を名指したわけではないため named_by は person/sol-lewitt のままとした（surrealism.mdのアポリネール先行使用と同じ処理）"
 claims:
   - {field: time, source: "https://www.kim-cohen.com/Assets/CourseAssets/Texts/LeWitt_Paragraphs%20(1967).pdf", certainty: attested}
+  - {field: origin_unknown, source: "https://www.tate.org.uk/art/art-terms/c/conceptual-art", certainty: scholarly}
   - {field: kind, source: "https://www.kim-cohen.com/Assets/CourseAssets/Texts/LeWitt_Paragraphs%20(1967).pdf", certainty: attested}
 evidence:
   - {target: person/sol-lewitt, supports: [kind, time]}
-space:
-  - {role: originated_in, target: place/new-york-city}
+space: []
 relations:
   - {type: created_by, target: person/sol-lewitt}
   - {type: exhibited_at, target: event/documenta-5-1972, certainty: attested, source: "https://www.documenta.de/en/retrospective/documenta_5"}
@@ -54,8 +54,8 @@ sources:
   - url: "https://www.tate.org.uk/art/art-terms/c/conceptual-art"
     kind: institutional
     note: "Tate「Conceptual art」の用語解説（2026-12-04取得）。マルセル・デュシャンを『conceptual artの重要な先駆者』とし、1917年のレディメイド《泉》を『最初のコンセプチュアル作品』と位置づける見方があると記す。運動は1960年代半ば〜1970年代半ばにヨーロッパ・北米・南米でほぼ同時に起きたとも記す"
-status: draft
-updated: 2026-12-04
+status: verified
+updated: 2026-12-10
 ---
 
 # コンセプチュアル・アート / Conceptual Art
@@ -104,9 +104,12 @@ art」という語を先に使い、1963年の *An Anthology of Chance Operation
 
 ## 空間
 
-`originated_in` はニューヨーク（[place/new-york-city](../places/new-york-city.md)）。ルウィットの
-活動拠点であり、1967年の論考発表地である。**未確認**: AAT が言う「北米・欧州・ラテンアメリカでの
-同時発生」の他地域の担い手・場所は今回未調査。
+発生地は一つに特定しない（`origin_unknown`）。Tateの用語解説（機関資料）は、運動が1960年代半ば〜
+1970年代半ばにヨーロッパ・北米・南米でほぼ同時に起きたと記し、Getty AATの scope note も北米・欧州・
+ラテンアメリカでほぼ同時に出現したと記す。この語を一般化させた[ルウィット](../persons/sol-lewitt.md)の
+論考は、ニューヨークで活動した作家による1967年のArtforum誌掲載である（発行地の記載は今回の出典では
+確かめていない）。したがって「命名の起点」と「運動の発生地」を分け、後者は決めない。
+**未確認**: 欧州・南米の同時期の担い手と場所は今回未調査。
 
 ## 構想と実行の区別（issueの主張との関係）
 
@@ -121,10 +124,10 @@ that makes the art」という一節は、アイデアそのものを機械に�
 
 ## 文化圏間の接続
 
-起源はニューヨーク（americas-north）だが、ルウィットは1972年6月30日〜10月8日、ドイツ・
+発生地は特定していないが、ニューヨークで活動したルウィットは1972年6月30日〜10月8日、ドイツ・
 [カッセル](../places/kassel.md)（europe-west）で開かれた[第5回ドクメンタ](../events/documenta-5-1972.md)
 に出品した。documenta公式アーカイブが出品作家一覧にLeWittを掲載している（機関資料）。
-`relations` に `exhibited_at` を追加し、americas-north起源からeurope-westへの活動の広がりを
+`relations` に `exhibited_at` を追加し、北米からeurope-westへの活動の広がりを
 機械可読に記録した。
 
 ## ダダとの関係
@@ -132,7 +135,7 @@ that makes the art」という一節は、アイデアそのものを機械に�
 Tateの用語解説（機関資料、2026-12-04取得）は、マルセル・デュシャンをコンセプチュアル・アートの
 「重要な先駆者（forefather）」とし、1917年のレディメイド《泉》が「最初のコンセプチュアルな作品」と
 されることがあると記す。この通説に基づき、[ダダ](dada.md)（起点チューリヒ、europe-west）から
-ニューヨーク（americas-north）起点のコンセプチュアル・アートへ`influenced_by`を`scholarly`で張った。
+コンセプチュアル・アートへ`influenced_by`を`scholarly`で張った。
 動いたのは**物と作法**で、デュシャンの既製品を作品とする手法がレディメイドという形で先例になった
 という位置づけである（ダダのニューヨーク・グループにデュシャンが含まれることは[ダダ](dada.md)に記録済み）。
 ルウィットやコスースら当事者がデュシャンを自らの源として名指した原典（論考・書簡・インタビュー）には

@@ -4776,6 +4776,11 @@
           "certainty": "attested"
         },
         {
+          "field": "origin_unknown",
+          "source": "https://www.tate.org.uk/art/art-terms/c/conceptual-art",
+          "certainty": "scholarly"
+        },
+        {
           "field": "kind",
           "source": "https://www.kim-cohen.com/Assets/CourseAssets/Texts/LeWitt_Paragraphs%20(1967).pdf",
           "certainty": "attested"
@@ -4790,12 +4795,7 @@
           ]
         }
       ],
-      "space": [
-        {
-          "role": "originated_in",
-          "target": "place/new-york-city"
-        }
-      ],
+      "space": [],
       "relations": [
         {
           "type": "created_by",
@@ -4849,8 +4849,8 @@
           "note": "Tate「Conceptual art」の用語解説（2026-12-04取得）。マルセル・デュシャンを『conceptual artの重要な先駆者』とし、1917年のレディメイド《泉》を『最初のコンセプチュアル作品』と位置づける見方があると記す。運動は1960年代半ば〜1970年代半ばにヨーロッパ・北米・南米でほぼ同時に起きたとも記す"
         }
       ],
-      "status": "draft",
-      "updated": "2026-12-04",
+      "status": "verified",
+      "updated": "2026-12-10",
       "path": "entities/movements/conceptual-art.md"
     },
     "movement/constructivism": {
@@ -7970,9 +7970,9 @@
         "none_reason": null
       },
       "time": {
-        "start": "1117",
-        "end": "13XX",
-        "display": "ヴィシュヌヴァルダナ王が1117年にベルールのチェンナケーシャヴァ寺院建立を 命じたことを起点とした。王は後にハレビドゥへ遷都し、ホイサレーシュヴァラ寺院の建設は 王の没年（1140年）を超えて子孫の代まで続いた。ホイサラ朝自体はc.1000-1346年に及ぶが、 寺院建築・彫刻の様式的最盛期は12〜13世紀とされる"
+        "start": "11XX",
+        "end": null,
+        "display": "メトロポリタン美術館が『Hoysala period』とする収蔵像の年代は12世紀第1四半期で、始期は 12世紀初頭に置いた。ヴィシュヌヴァルダナ王が1117年にベルールのチェンナケーシャヴァ寺院建立を 命じたとする資料（英語版Wikipedia、参考資料）はあるが、造形の始期を1年に絞る機関・学術資料は 確かめられなかった。終期（ホイサラ朝は伝統的にc.1346年まで）は造形の終わりを示す資料が無く不明"
       },
       "naming": {
         "self_identified": false,
@@ -7984,17 +7984,17 @@
       "claims": [
         {
           "field": "time",
-          "source": "https://en.wikipedia.org/wiki/Chennakeshava_Temple,_Belur",
+          "source": "https://www.metmuseum.org/art/collection/search/38517",
           "certainty": "scholarly"
         },
         {
           "field": "originated_in",
-          "source": "https://en.wikipedia.org/wiki/Chennakeshava_Temple,_Belur",
+          "source": "https://www.metmuseum.org/art/collection/search/38517",
           "certainty": "scholarly"
         },
         {
           "field": "kind",
-          "source": "https://www.wikidata.org/wiki/Q2361582",
+          "source": "https://www.metmuseum.org/art/collection/search/38517",
           "certainty": "scholarly"
         }
       ],
@@ -8029,13 +8029,18 @@
           "note": "『Hoysala architecture』の項。11〜14世紀、現カルナータカ州のホイサラ朝統治下で 発達した建築様式とし、寺院表面全体を覆う超写実的な彫刻・周回可能な基壇・多層の フリーズを特徴とすると記す。彫刻師の多くが自らの作品に署名したとも記す"
         },
         {
+          "url": "https://www.metmuseum.org/art/collection/search/38517",
+          "kind": "institutional",
+          "note": "メトロポリタン美術館収蔵《ケーシャヴァとしての立像のヴィシュヌ》。2026-12-10にMet Open Access API（objects/38517）で culture欄「India (Karnataka, probably Belur)」、period欄 「Hoysala period」、objectDate「first quarter of the 12th century」を確認"
+        },
+        {
           "url": "https://www.britishmuseum.org/collection/object/A_1967-1016-1",
           "kind": "institutional",
           "note": "大英博物館収蔵《バイラヴァ神像》（花崗岩、カルナータカ、ホイサラ様式、 1200-1250年頃）。シヴァ神の恐怖相バイラヴァを表し、剣・両面太鼓・生首・髑髏杯・ 三叉戟を持つ姿で、装身具に厚く覆われる点がホイサラ様式の特徴と記す"
         }
       ],
-      "status": "draft",
-      "updated": "2026-09-16",
+      "status": "verified",
+      "updated": "2026-12-10",
       "path": "entities/movements/hoysala-art.md"
     },
     "movement/hudson-river-school": {
@@ -78825,11 +78830,6 @@
       "to": "movement/dada",
       "certainty": "scholarly",
       "source": "https://www.tate.org.uk/art/art-terms/c/conceptual-art"
-    },
-    {
-      "from": "movement/conceptual-art",
-      "type": "originated_in",
-      "to": "place/new-york-city"
     },
     {
       "from": "movement/constructivism",

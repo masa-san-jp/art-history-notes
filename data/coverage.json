@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-10",
   "concept_total": 12,
   "method_concept_total": 4,
   "method_to_work_or_movement_edges": 3,
   "movement_total": 181,
   "movement_stub_excluded": 0,
   "by_status": {
-    "draft": 51,
+    "draft": 49,
     "stub": 0,
-    "verified": 130
+    "verified": 132
   },
   "grid": {
     "americas-north": {
-      "20": 4,
+      "20": 3,
       "17": 1,
       "19": 1,
       "unknown": 1,
@@ -21,6 +21,7 @@
     },
     "origin-unknown": {
       "21": 1,
+      "20": 1,
       "11": 1
     },
     "africa-sub": {
@@ -163,7 +164,7 @@
   "per_bucket": {
     "europe-west": 27,
     "europe-east": 14,
-    "americas-north": 9,
+    "americas-north": 8,
     "mena": 12,
     "africa-sub": 18,
     "asia-central": 8,
@@ -177,6 +178,7 @@
   },
   "origin_unknown": [
     "movement/ai-bigeiken",
+    "movement/conceptual-art",
     "movement/literati-painting"
   ],
   "origin_multiple": [
