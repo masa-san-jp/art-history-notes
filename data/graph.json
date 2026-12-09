@@ -10387,9 +10387,9 @@
         "none_reason": null
       },
       "time": {
-        "start": "0802",
+        "start": "08XX",
         "end": "1431",
-        "display": "クメール王朝の存続期間（802-1431年）を範囲とした。代表例のアンコール・ワットは 12世紀の建立。1431年はアユタヤ王朝によるアンコール陥落の年"
+        "display": "アンコール期。メトロポリタン美術館は記念建造物の造営を9世紀末から13世紀とし、1431年を アンコール陥落・クメール帝国の終わりとする。802年はWikipediaの記述で、Metでは確かめていないため 始期は9世紀（08XX）にとどめた"
       },
       "naming": {
         "self_identified": false,
@@ -10401,17 +10401,17 @@
       "claims": [
         {
           "field": "time",
-          "source": "https://en.wikipedia.org/wiki/Khmer_art",
+          "source": "https://www.metmuseum.org/toah/ht/07/sse",
           "certainty": "scholarly"
         },
         {
           "field": "originated_in",
-          "source": "https://en.wikipedia.org/wiki/Khmer_art",
+          "source": "https://www.metmuseum.org/toah/ht/07/sse",
           "certainty": "scholarly"
         },
         {
           "field": "kind",
-          "source": "https://en.wikipedia.org/wiki/Khmer_art",
+          "source": "https://www.metmuseum.org/art/collection/search/38304",
           "certainty": "scholarly"
         }
       ],
@@ -10432,6 +10432,21 @@
       ],
       "sources": [
         {
+          "url": "https://www.metmuseum.org/toah/ht/07/sse",
+          "kind": "institutional",
+          "note": "メトロポリタン美術館 Heilbrunn美術史年表「Southeast Asia, 1000–1400 A.D.」（Wayback 2023版を2026-12-08に確認）。「The Khmer capital at Angkor is the center of a powerful, opulent empire」「The Angkor period is noted for the vast number of breathtaking monuments constructed from the late ninth to the thirteenth century」と記す"
+        },
+        {
+          "url": "https://www.metmuseum.org/toah/ht/08/sse",
+          "kind": "institutional",
+          "note": "同「Southeast Asia, 1400–1600 A.D.」（Wayback 2024版を2026-12-08に確認）。「1431 The Thai sack of the capital at Angkor marks the fall of the powerful Khmer empire」と記す"
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/38304",
+          "kind": "institutional",
+          "note": "メトロポリタン美術館収蔵《ヘーヴァジュラ胸像》。2026-12-08にMet Open Access API（objects/38304）でculture欄「Cambodia」、period欄「Angkor period」、objectDate「late 12th–early 13th century」、パブリックドメインを確認。同館は収蔵品を王朝・都の時代区分で分類している"
+        },
+        {
           "url": "https://www.wikidata.org/wiki/Q4203993",
           "kind": "authority"
         },
@@ -10446,8 +10461,8 @@
           "note": "パリのギメ美術館のクメール・コレクションが、1888年のエミール・ギメによる収集と 旧トロカデロ・インドシナ博物館（ルイ・ドラポルトが着手）のコレクションを1927-31年に 統合して成立し、カンボジア国外では最大・最も網羅的なクメール美術コレクションと なったと記す"
         }
       ],
-      "status": "draft",
-      "updated": "2026-09-16",
+      "status": "verified",
+      "updated": "2026-12-08",
       "path": "entities/movements/khmer-art.md"
     },
     "movement/khyenri-school": {
@@ -18248,9 +18263,9 @@
         "none_reason": "『スコータイ美術』全体を指すWikidata項目は検索で特定できなかった。王国自体・ 代表的な寺院ワット・マハータートの項目は別途sourcesに記載した"
       },
       "time": {
-        "start": "1200",
-        "end": "1350~",
-        "display": "スコータイ王国の存続期間（伝統的な建国年は1238年、Smarthistoryは代表様式 『歩行仏（Walking Buddha）』を1200-1350年のスコータイ王国の古典様式とする）。歩行仏 という様式的発明自体は14世紀とされる"
+        "start": "12XX",
+        "end": "1438",
+        "display": "スコータイ期。メトロポリタン美術館は収蔵品に「early Sukhothai period（12世紀）」「Sukhothai period（13世紀、14〜15世紀）」を使い、同館年表は1438年にスコータイがアユタヤに併合されたと記す。始期は世紀単位（12世紀）にとどめた"
       },
       "naming": {
         "self_identified": false,
@@ -18262,17 +18277,17 @@
       "claims": [
         {
           "field": "time",
-          "source": "https://smarthistory.org/sukhothai-walking-buddha/",
+          "source": "https://www.metmuseum.org/toah/ht/08/sse",
           "certainty": "scholarly"
         },
         {
           "field": "originated_in",
-          "source": "https://smarthistory.org/sukhothai-walking-buddha/",
+          "source": "https://www.metmuseum.org/toah/ht/08/sse",
           "certainty": "scholarly"
         },
         {
           "field": "kind",
-          "source": "https://smarthistory.org/sukhothai-walking-buddha/",
+          "source": "https://www.metmuseum.org/art/collection/search/39147",
           "certainty": "scholarly"
         }
       ],
@@ -18316,11 +18331,21 @@
         {
           "url": "https://www.metmuseum.org/art/collection/search/39102",
           "kind": "institutional",
-          "note": "メトロポリタン美術館収蔵《歩行仏》（タイ）"
+          "note": "メトロポリタン美術館収蔵《歩行仏》（タイ）。2026-12-08にMet Open Access API（objects/39102）でculture欄「Thailand」、objectDate「first half of the 13th century」、パブリックドメインを確認（period欄は空）"
+        },
+        {
+          "url": "https://www.metmuseum.org/toah/ht/08/sse",
+          "kind": "institutional",
+          "note": "メトロポリタン美術館 Heilbrunn美術史年表「Southeast Asia, 1400–1600 A.D.」（Wayback 2024版を2026-12-08に確認）。「1438 Sukhothai, a thriving center for ceramics and the production of bronze sculpture, is incorporated into Ayudhya」と記す"
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/39147",
+          "kind": "institutional",
+          "note": "メトロポリタン美術館収蔵《立像の般若波羅蜜多》。2026-12-08にMet Open Access API（objects/39147）でculture欄「Thailand」、period欄「Sukhothai period」、objectDate「13th century」、パブリックドメインを確認。同館は収蔵品を王朝・都の時代区分で分類している。関連して《ナーガを支えるヤクシャ》（objects/37444）は「early Sukhothai period」12世紀、《仏頭》（objects/39110）は「Sukhothai period」14〜15世紀"
         }
       ],
-      "status": "draft",
-      "updated": "2026-11-13",
+      "status": "verified",
+      "updated": "2026-12-08",
       "path": "entities/movements/sukhothai-art.md"
     },
     "movement/suprematism": {
