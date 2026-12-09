@@ -32,4 +32,4 @@ updated: 2026-09-16
 米国ニューメキシコ州の都市。スペイン領・メキシコ領時代の行政中心地。座標はWikidata
 （[Q38555](https://www.wikidata.org/wiki/Q38555)）。
 
-movement/santero の `originated_in` の対象地として作成したstub。
+[movement/santero](../movements/santero.md) の本文が、ラグーナ・サンテロの帰属作の所在地と1920年代の復興の地として言及する。

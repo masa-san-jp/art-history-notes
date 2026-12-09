@@ -15,11 +15,9 @@ authority:
   none_reason: "『スコータイ美術』全体を指すWikidata項目は検索で特定できなかった。王国自体・
     代表的な寺院ワット・マハータートの項目は別途sourcesに記載した"
 time:
-  start: "1200"
-  end: "1350~"
-  display: "スコータイ王国の存続期間（伝統的な建国年は1238年、Smarthistoryは代表様式
-    『歩行仏（Walking Buddha）』を1200-1350年のスコータイ王国の古典様式とする）。歩行仏
-    という様式的発明自体は14世紀とされる"
+  start: "12XX"
+  end: "1438"
+  display: "スコータイ期。メトロポリタン美術館は収蔵品に「early Sukhothai period（12世紀）」「Sukhothai period（13世紀、14〜15世紀）」を使い、同館年表は1438年にスコータイがアユタヤに併合されたと記す。始期は世紀単位（12世紀）にとどめた"
 naming:
   self_identified: false
   named_by: null
@@ -28,9 +26,9 @@ naming:
   note: "地名『スコータイ』を冠した後代の美術史記述による様式区分。当事者がこの名で自らの
     様式を運動として名乗った記録は無い"
 claims:
-  - {field: time, source: "https://smarthistory.org/sukhothai-walking-buddha/", certainty: scholarly}
-  - {field: originated_in, source: "https://smarthistory.org/sukhothai-walking-buddha/", certainty: scholarly}
-  - {field: kind, source: "https://smarthistory.org/sukhothai-walking-buddha/", certainty: scholarly}
+  - {field: time, source: "https://www.metmuseum.org/toah/ht/08/sse", certainty: scholarly}
+  - {field: originated_in, source: "https://www.metmuseum.org/toah/ht/08/sse", certainty: scholarly}
+  - {field: kind, source: "https://www.metmuseum.org/art/collection/search/39147", certainty: scholarly}
 evidence: []
 space:
   - {role: originated_in, target: place/sukhothai}
@@ -57,9 +55,15 @@ sources:
       『1200-1350年』という年代範囲の記載は無い"
   - url: "https://www.metmuseum.org/art/collection/search/39102"
     kind: institutional
-    note: "メトロポリタン美術館収蔵《歩行仏》（タイ）"
-status: draft
-updated: 2026-11-13
+    note: "メトロポリタン美術館収蔵《歩行仏》（タイ）。2026-12-08にMet Open Access API（objects/39102）でculture欄「Thailand」、objectDate「first half of the 13th century」、パブリックドメインを確認（period欄は空）"
+  - url: "https://www.metmuseum.org/toah/ht/08/sse"
+    kind: institutional
+    note: "メトロポリタン美術館 Heilbrunn美術史年表「Southeast Asia, 1400–1600 A.D.」（Wayback 2024版を2026-12-08に確認）。「1438 Sukhothai, a thriving center for ceramics and the production of bronze sculpture, is incorporated into Ayudhya」と記す"
+  - url: "https://www.metmuseum.org/art/collection/search/39147"
+    kind: institutional
+    note: "メトロポリタン美術館収蔵《立像の般若波羅蜜多》。2026-12-08にMet Open Access API（objects/39147）でculture欄「Thailand」、period欄「Sukhothai period」、objectDate「13th century」、パブリックドメインを確認。同館は収蔵品を王朝・都の時代区分で分類している。関連して《ナーガを支えるヤクシャ》（objects/37444）は「early Sukhothai period」12世紀、《仏頭》（objects/39110）は「Sukhothai period」14〜15世紀"
+status: verified
+updated: 2026-12-08
 ---
 
 # スコータイ美術 / Sukhothai Art
@@ -72,15 +76,13 @@ Smarthistoryの記事「[Sukhothai Walking Buddha](https://smarthistory.org/sukh
 > The creation of a walking Buddha image is a distinctive feature of Thai art in the thirteenth
 > century.
 
-歩行仏（cankrama）は、インドに先行する図像を持たない、タイ独自の考案とされ、仏陀を地上を
-歩む存在として描く点が特徴とされる。様式面では、滑らかで長い四肢、卵型の顔、流れるような
-衣文の表現が特徴とされる。同記事は、スリランカ（セイロン）の上座部仏教美術が最も直接の
-影響源だったと記す。
+同記事は、炎形の肉髻にスリランカの影響が明らかだと記す。歩行仏のほかに、坐仏を含む青銅の仏像が
+同地で作られた。
 
 ## kind の判定
 
 `period-style`とした。単一の血縁・工房ではなく、[スコータイ](../places/sukhothai.md)を都と
-する王国の存続期間（1200-1350年頃を中心とする古典期）を通じて、複数世代の鋳造職人が仏像を
+する王国の存続期間（12世紀から1438年のアユタヤ併合まで）を通じて、複数世代の鋳造職人が仏像を
 制作し続けた点を、[クメール美術](khmer-art.md)・[チョーラ朝ブロンズ](chola-bronzes.md)と
 同型の構造と見た。
 
@@ -107,10 +109,12 @@ Smarthistoryの記事（Wayback 2025-12-14版、2026-11-13確認）には「1200
 大英博物館の歩行仏を14世紀とすること、スコータイ王国を最初の上座部仏教王国とすること、
 炎形の肉髻にスリランカの影響が明らかなこと、である。
 
-**未確認**: `time.start` の1200と `time.end` の1350頃は、現在の出典では確かめていない。
-**未確認**: 歩行仏にインドの先行例が無いという点と、スリランカが最も直接の影響源という点。
-上の定義節の該当記述は、この記事に基づく限り強すぎる。このため `claims` の根拠は揃っておらず、
-`status` は `draft` のままにした。
+メトロポリタン美術館の資料で時間を確かめた。同館年表は1438年にスコータイがアユタヤに併合されたと記し、
+同館収蔵品はタイの青銅像を「early Sukhothai period」（12世紀）、「Sukhothai period」（13世紀、14〜15世紀）と
+分類する。このため始期を12世紀（12XX）、終期を1438とし、出典に無かった「1200」「1350頃」は外した。
+
+**未確認**: 歩行仏にインドの先行例が無いという点と、スリランカが最も直接の影響源という点。出典に無いため
+本文から外した。**未確認**: スコータイ王国の成立年（伝統的に1238年）。
 
 ## 未着手
 
