@@ -29,7 +29,7 @@ naming:
     自らの制作物を指して用いる語である"
 claims:
   - {field: time, source: "https://en.wikipedia.org/wiki/Suzani_(textile)", certainty: scholarly}
-  - {field: originated_in, source: "https://en.wikipedia.org/wiki/Suzani_(textile)", certainty: scholarly}
+  - {field: originated_in, source: "https://clevelandart.org/art/1940.598", certainty: scholarly}
   - {field: kind, source: "https://en.wikipedia.org/wiki/Suzani_(textile)", certainty: scholarly}
 evidence: []
 space:
@@ -49,8 +49,14 @@ sources:
     note: "メトロポリタン美術館収蔵のスザニ。同館は花嫁の持参品としての位置づけ、専門の下絵師
       （kalamkesh）が図案を描き、花嫁の女性親族が刺繍する分業制作の過程を記す。同館のブハラ・
       ウズベキスタン産スザニのコレクションは16〜20世紀に及ぶと記す"
+  - url: "https://clevelandart.org/art/1940.598"
+    kind: institutional
+    note: "クリーブランド美術館（CC0公開API）の『Suzani: Divan Cover』（1940.598）。年代は1700s、文化・産地は『Uzbekistan, Bukhara』とする。2026-12-09にopenaccess-api.clevelandart.orgで取得"
+  - url: "https://clevelandart.org/art/2016.89"
+    kind: institutional
+    note: "同館『Suzani with floral sprays』（2016.89、1800〜1850年、シャフリサブス）。解説は、スザニがペルシア語・タジク語で針を意味するsuzanに由来し、母と娘が刺繍して婚礼の場で飾った嫁入り道具だったと記す。2026-12-09にopenaccess-api.clevelandart.orgで取得"
 status: draft
-updated: 2026-09-16
+updated: 2026-12-09
 ---
 
 # スザニ / Suzani
@@ -84,6 +90,16 @@ updated: 2026-09-16
 メトロポリタン美術館は16〜20世紀にわたるブハラ・ウズベキスタン産スザニのコレクションを持つ。
 これに基づき`relations`へ`diffused_to place/new-york-city`を張り、asia-central起源から
 americas-northへの接続を記録した。
+
+## クリーブランド美術館の記録（2026-12-09）
+
+同館のCC0公開APIで、1700sの《Suzani: Divan Cover》（1940.598、ブハラ）、c.1800の1918.22（ブハラ）、
+1800〜1850年の2016.89（シャフリサブス）を確認した。2016.89の解説は、名がペルシア語・タジク語の
+suzan（針）に由来し、母娘が刺繍した嫁入り道具だったと記す。これで `originated_in`（ブハラ）と
+呼称の来歴は機関資料で確かめた。
+**未確認**: `time.start` の `178X` は機関資料では確かめられていない（同館の最古の作例は「1700s」の幅表記）。
+**未確認**: `kind: retrospective`（後代の美術史が括りを付けたこと）を直接述べる学術・機関資料。
+この2点が揃うまで `draft` のままにする。
 
 ## 未着手
 
