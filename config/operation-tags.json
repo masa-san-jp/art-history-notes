@@ -702,7 +702,7 @@
     },
     "movement/bagan-art": {
       "completed": true,
-      "content_sha256": "cd5a710dde998d001bc413d76e23b57174a016bf6190243bcc367294a04a5d44",
+      "content_sha256": "ad53227e5ddd3058d92d7d029d03285814590ccffca17bb38f732bb11d5867b8",
       "history": [
         {
           "accepted": true,
@@ -711,7 +711,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "3f90e6318239a586d1c35a7cd3c98ae7815789c8",
+      "source_commit": "aecc554e9e4e0fdc87c17b6831198a307dca1f2c",
       "tags": []
     },
     "movement/baghdad-modern-art-group": {
@@ -3172,7 +3172,7 @@
     },
     "movement/inca-art": {
       "completed": true,
-      "content_sha256": "5ec6a80eb7df3bb70a4104ba3b6dc145c665c8ef545f9b6a85499bb791611728",
+      "content_sha256": "3c392383eaed0eb54b0b78da905d947ea812542e89d6d3717603a3358f2f7d67",
       "history": [
         {
           "accepted": true,
@@ -3217,13 +3217,14 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "aecc554e9e4e0fdc87c17b6831198a307dca1f2c",
       "tags": [
         {
           "evidence": "精密に石を\n組み合わせる無目地の乾式石積み技法",
           "operation_id": "construct",
           "source_locator": "entities/movements/inca-art.md#定義と範囲",
           "source_refs": [
+            "https://whc.unesco.org/en/list/1459/",
             "https://www.metmuseum.org/art/collection/search/751901",
             "https://www.metmuseum.org/essays/ancient-andean-metalworking",
             "https://www.wikidata.org/wiki/Q28573",
@@ -3235,6 +3236,7 @@
           "operation_id": "ornament",
           "source_locator": "entities/movements/inca-art.md#定義と範囲",
           "source_refs": [
+            "https://whc.unesco.org/en/list/1459/",
             "https://www.metmuseum.org/art/collection/search/751901",
             "https://www.metmuseum.org/essays/ancient-andean-metalworking",
             "https://www.wikidata.org/wiki/Q28573",
@@ -3246,6 +3248,7 @@
           "operation_id": "carve",
           "source_locator": "entities/movements/inca-art.md#定義と範囲",
           "source_refs": [
+            "https://whc.unesco.org/en/list/1459/",
             "https://www.metmuseum.org/art/collection/search/751901",
             "https://www.metmuseum.org/essays/ancient-andean-metalworking",
             "https://www.wikidata.org/wiki/Q28573",
@@ -4846,7 +4849,7 @@
     },
     "movement/moai": {
       "completed": true,
-      "content_sha256": "3dd4f0cd592ea61b084612aef5da84a8ef2d579e6cc1d24db33bc047b6e50c7b",
+      "content_sha256": "40825500123781039f17e9d39e26c251509066350a321704bedd286834d5caf7",
       "history": [
         {
           "accepted": true,
@@ -4858,7 +4861,7 @@
           "accepted": true,
           "attempt": 1,
           "element_id": "movement.moai.evidence.1",
-          "value_sha256": "a792a5508096a143d507dfbfb57e7cb3a9e9f35239477f017940ac50932ba3ea"
+          "value_sha256": "2dc914e9f6f01363777eeb9c5c06f381eb5787b507ab6cb18ee93847c53b498f"
         },
         {
           "accepted": true,
@@ -4867,15 +4870,16 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "aecc554e9e4e0fdc87c17b6831198a307dca1f2c",
       "tags": [
         {
-          "evidence": "玄武岩製の手斧を使って切り出された。",
+          "evidence": "玄武岩製の手斧を使って切り出された",
           "operation_id": "carve",
           "source_locator": "entities/movements/moai.md#定義と範囲",
           "source_refs": [
             "https://en.wikipedia.org/wiki/Hoa_Hakananai%27a",
             "https://en.wikipedia.org/wiki/Moai",
+            "https://whc.unesco.org/en/list/715",
             "https://www.wikidata.org/wiki/Q20350"
           ]
         }

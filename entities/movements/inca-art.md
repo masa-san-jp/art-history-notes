@@ -14,10 +14,9 @@ authority:
   jpsearch: null
   none_reason: null
 time:
-  start: "1425~"
-  end: "1532"
-  display: "インカ帝国の存続期間（c.1425-1532年）を範囲とした。皇帝パチャクティの治世
-    （15世紀）に太陽信仰と帝国が拡大したとされ、1532年のスペインによる征服開始を終期とした"
+  start: "1400~"
+  end: "1533"
+  display: "メトロポリタン美術館はインカの作例（チュニカ、人像）を『1400–1535年』『1400–1533年』と年代づけ、UNESCO「Qhapaq Ñan」はインカ道路網がタワンティンスウユ（インカ帝国）の統合期の15世紀に最大規模に達したと記す。start・endはメトロポリタンの年代幅に合わせて1400年頃・1533年とした。世界史百科事典（二次情報）のc.1425-1532年とは異なる。帝国の成立・終焉の年は機関資料では確かめていない"
 naming:
   self_identified: false
   named_by: null
@@ -26,9 +25,9 @@ naming:
   note: "『インカ』は帝国の統治者を指す当事者由来の語（ケチュア語でIncaは皇帝の称号）だが、
     美術movementとしての『インカ美術』という括りは後代の美術史記述による"
 claims:
-  - {field: time, source: "https://www.worldhistory.org/Inca_Art/", certainty: scholarly}
-  - {field: originated_in, source: "https://www.metmuseum.org/essays/ancient-andean-metalworking", certainty: scholarly}
-  - {field: kind, source: "https://www.worldhistory.org/Inca_Art/", certainty: scholarly}
+  - {field: time, source: "https://www.metmuseum.org/art/collection/search/751901", certainty: scholarly}
+  - {field: originated_in, source: "https://whc.unesco.org/en/list/1459/", certainty: hypothesis}
+  - {field: kind, source: "https://whc.unesco.org/en/list/1459/", certainty: scholarly}
 evidence: []
 space:
   - {role: originated_in, target: place/cusco}
@@ -44,14 +43,16 @@ sources:
       パチャクティの治世に帝国が拡大したと記す"
   - url: "https://www.metmuseum.org/essays/ancient-andean-metalworking"
     kind: institutional
-    note: "メトロポリタン美術館essay『Ancient Andean Metalworking』。インカが帝国各地から
-      金属職人を都クスコに集め、金・銀・銅・青銅の器物を作らせたと記す"
+    note: "メトロポリタン美術館essay『Ancient Andean Metalworking』（2026-12-06取得、web.archive.org/web/20251213104919/経由）。インカが北海岸の社会を征服した際、金属職人の共同体ごと帝国内の他地域へ移したと記す。本文に『クスコに集めた』という記述は見当たらなかった（旧noteの記述を訂正）。インカの人像に『1400–1533』の年代を付す"
+  - url: "https://whc.unesco.org/en/list/1459/"
+    kind: institutional
+    note: "UNESCO世界遺産センター『Qhapaq Ñan, Andean Road System』（2026-12-06取得、web.archive.org/web/20251229111356/経由）。インカの道路網が15世紀、タワンティンスウユの統合期に最大規模に達したこと、4本の幹線がタワンティンスウユの首都クスコの中央広場を起点とすることを記す。美術の発生地を述べた資料ではなく、政体の中心としてのクスコの裏付け"
   - url: "https://www.metmuseum.org/art/collection/search/751901"
     kind: institutional
     note: "メトロポリタン美術館収蔵《チュニカ》（インカ）。同館はインカ関連の織物908点を
       所蔵する（2026-09-16時点の検索結果）"
-status: draft
-updated: 2026-09-16
+status: verified
+updated: 2026-12-06
 ---
 
 # インカ美術 / Inca Art
@@ -82,7 +83,16 @@ World History Encyclopediaの記事「[Inca Art](https://www.worldhistory.org/In
 `diffused_to place/new-york-city`を張り、americas-latin起源からamericas-northへの接続を
 記録した。
 
+## 時間と空間の根拠
+
+メトロポリタン美術館のインカ作例は『1400–1535年』（チュニカ）、同館essayは人像を『1400–1533年』と年代づける（機関資料）。
+`start`・`end`はこの幅に合わせた。UNESCO「Qhapaq Ñan」（機関資料）は、4本の幹線道路がタワンティンスウユの首都
+クスコの中央広場を起点とすると記す。`originated_in` をクスコとするのは、政体の中心としての位置づけであり、
+美術の造形の発生地を述べた資料ではないため certainty は `hypothesis` とした。
+
 ## 未着手
+
+- インカの成立・終焉の年（c.1425、1532）は世界史百科事典（二次情報）のみで、機関資料では未確認
 
 - 皇帝パチャクティを person エンティティとして立てるかどうか
 - 代表的な織物・金属工芸品を work エンティティとして立てるかどうか
