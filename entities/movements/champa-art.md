@@ -15,10 +15,11 @@ authority:
   none_reason: null
 time:
   start: "0500"
-  end: "1700~"
-  display: "起点年には資料間で幅がある。英語版Wikipedia『Art of Champa』は西暦500〜1700年頃と
-    し、ギメ美術館の展覧会タイトルは『5〜15世紀』とする。政体としてのチャンパ王国自体の建国は
-    西暦192年とされ、美術的な様式の確立とは区別した"
+  end: "14XX"
+  display: "5世紀頃〜15世紀。ギメ美術館の展覧会・カタログ（2006年）が『Ve-XVe siècles（5〜15世紀）』とし、
+    美術を『5世紀頃から15世紀に及ぶ』ものと記す。英語版Wikipedia『Art of Champa』は西暦500〜1700年頃と
+    し、終点が食い違う。機関資料（ギメ）の範囲を採り、Wikipediaの1700年は採らなかった。政体としての
+    チャンパ王国自体の建国は西暦192年とされ、美術の造形が確立した時期とは区別した"
 naming:
   self_identified: false
   named_by: null
@@ -27,9 +28,9 @@ naming:
   note: "民族・王国名『チャンパ』を冠した後代の美術史記述による括り。当事者（王・職人）自身が
     この名で自らの様式を運動として名乗った記録は無い"
 claims:
-  - {field: time, source: "https://en.wikipedia.org/wiki/Art_of_Champa", certainty: scholarly}
+  - {field: time, source: "https://www.guimet.fr/fr/la-sculpture-du-champa-tresors-dart-du-vietnam-ve-xve-siecles", certainty: scholarly}
   - {field: originated_in, source: "https://whc.unesco.org/en/list/949/", certainty: scholarly}
-  - {field: kind, source: "https://en.wikipedia.org/wiki/Art_of_Champa", certainty: scholarly}
+  - {field: kind, source: "https://www.guimet.fr/fr/la-sculpture-du-champa-tresors-dart-du-vietnam-ve-xve-siecles", certainty: scholarly}
 evidence: []
 space:
   - {role: originated_in, target: place/my-son}
@@ -57,9 +58,12 @@ sources:
     kind: institutional
     note: "パリ・ギメ美術館の展覧会『La sculpture du Champa – Trésors d'art du Vietnam
       Ve-XVe siècles（チャンパの彫刻——ベトナム美術の至宝、5〜15世紀）』のページ。同館が
-      世界有数のチャム美術コレクションを持つと記す"
-status: draft
-updated: 2026-09-21
+      世界有数のチャム美術コレクションを持つと記す。2026-12-11取得: 展覧会カタログ（2006年、
+      MNAAG / RMN、Pierre Baptiste・Thierry Zéphir編）の紹介文が、チャンパを『中南部ベトナム沿岸に
+      あった、いまは消えたインド化王国』とし、その美術を『排他的に宗教的』で『5世紀頃から15世紀』に
+      及ぶ建築と彫像とする"
+status: verified
+updated: 2026-12-11
 ---
 
 # チャンパ美術 / Art of Champa
@@ -72,6 +76,12 @@ updated: 2026-09-21
 > Champa was a Southeast Asian civilization that flourished ... for roughly a one thousand-year
 > period between 500 and 1700 AD.
 
+終点は機関資料と食い違う。ギメ美術館の展覧会カタログ紹介文（機関資料、2026-12-11取得、
+[guimet.fr](https://www.guimet.fr/fr/la-sculpture-du-champa-tresors-dart-du-vietnam-ve-xve-siecles)）は、チャンパを中南部ベトナムの沿岸にあった「いまは消えたインド化王国」とし、
+その美術を「排他的に宗教的」で、建築・彫像ともに「5世紀頃から15世紀」に及ぶと記す。本項の
+`time` はこの機関資料に従い 5世紀〜15世紀（`end: 14XX`）とした。Wikipedia の1700年は、後代の
+残存・復興まで含めた幅かどうかを確かめられていないため採らなかった。
+
 主な遺産は砂岩の彫刻（丸彫り・浮彫）と煉瓦造建築で、一部にブロンズ像・金属工芸品も残る。
 北部チャンパの主要な宗教施設が[ミーソン](../places/my-son.md)で、シヴァ神を祀る
 バドレーシュヴァラ寺院を中心に、時代ごとに異なる様式を示す複数の建造物群からなる。1999年、
@@ -79,7 +89,8 @@ UNESCO世界遺産に登録された。
 
 ## kind の判定
 
-`period-style`とした。単一の血縁・工房ではなく、チャンパという政体・文化圏の存続期間を通じて、
+`period-style`とした。ギメ美術館のカタログ紹介文は、美術を一つの王国（チャンパ）の存続期間に
+結びつけて「5世紀頃から15世紀」と述べており、政体に紐づく造形という判定と合う。単一の血縁・工房ではなく、チャンパという政体・文化圏の存続期間を通じて、
 複数世代の王・職人が寺院建築・彫刻を制作し続けた点を、[クメール美術](khmer-art.md)・
 [バガン美術](bagan-art.md)と同型の構造と見た。
 
@@ -104,6 +115,6 @@ asia-southeast起源からeurope-westへの接続を記録した。ダナン・�
 ## 未着手
 
 - 個々のミーソン建造物・彫刻を work エンティティとして立てるかどうか
-- 起点年（政体としての建国192年、美術様式としての確立500年頃）の食い違いの一次資料での整理
+- 起点年（政体としての建国192年、美術の造形としての確立500年頃）と、終点（15世紀か1700年頃か）の食い違いの一次資料での整理
 - ダナン・チャム彫刻博物館からの貸し出しを通じたニューヨークへの接続を`diffused_to`で
   追加すべきかどうか
