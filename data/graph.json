@@ -2749,12 +2749,12 @@
         },
         {
           "field": "originated_in",
-          "source": "https://en.wikipedia.org/wiki/Foumban_Royal_Palace",
+          "source": "https://www.smb.museum/en/museums-institutions/ethnologisches-museum/collection-research/focus-on-collection-holdings/mandu-yenu-the-royal-throne-of-bamum/",
           "certainty": "scholarly"
         },
         {
           "field": "kind",
-          "source": "https://en.wikipedia.org/wiki/Kingdom_of_Bamum",
+          "source": "https://www.smb.museum/en/museums-institutions/ethnologisches-museum/collection-research/focus-on-collection-holdings/mandu-yenu-the-royal-throne-of-bamum/",
           "certainty": "scholarly"
         }
       ],
@@ -2769,12 +2769,6 @@
         {
           "type": "diffused_to",
           "target": "place/berlin",
-          "certainty": "scholarly",
-          "source": "https://www.smb.museum/en/museums-institutions/ethnologisches-museum/collection-research/focus-on-collection-holdings/mandu-yenu-the-royal-throne-of-bamum/"
-        },
-        {
-          "type": "diffused_to",
-          "target": "place/paris",
           "certainty": "scholarly",
           "source": "https://www.smb.museum/en/museums-institutions/ethnologisches-museum/collection-research/focus-on-collection-holdings/mandu-yenu-the-royal-throne-of-bamum/"
         }
@@ -2798,11 +2792,11 @@
         {
           "url": "https://www.smb.museum/en/museums-institutions/ethnologisches-museum/collection-research/focus-on-collection-holdings/mandu-yenu-the-royal-throne-of-bamum/",
           "kind": "institutional",
-          "note": "ベルリン民族学博物館の公式ページ。王座『マンドゥ・イェヌ』の複製が1908年、ンジョヤ王から ドイツ皇帝ヴィルヘルム2世へ贈られ、現在同館所蔵であること、玉座がヨーロッパ産ガラスビーズと インド洋産の子安貝で装飾されていることを記す。パリのケ・ブランリー美術館にも別の玉座が 所蔵されると記す"
+          "note": "ベルリン民族学博物館の公式ページ（2026-12-11取得）。バムン王国をカメルーン草原地帯にあり 19世紀最後の3分の1以来の華やかな宮廷美術で知られるとし、王座『マンドゥ・イェヌ』を ヨーロッパ産ガラスビーズとインド洋産の子安貝で飾られた代表例とする。ンジョヤ王（在位ca.1887-1933）が 1908年に原作の王座をドイツ皇帝ヴィルヘルム2世へ贈り、複製は首都フンバンに残したと記す"
         }
       ],
-      "status": "draft",
-      "updated": "2026-09-16",
+      "status": "verified",
+      "updated": "2026-12-11",
       "path": "entities/movements/bamum-art.md"
     },
     "movement/bandung-school": {
@@ -4156,8 +4150,8 @@
       },
       "time": {
         "start": "0500",
-        "end": "1700~",
-        "display": "起点年には資料間で幅がある。英語版Wikipedia『Art of Champa』は西暦500〜1700年頃と し、ギメ美術館の展覧会タイトルは『5〜15世紀』とする。政体としてのチャンパ王国自体の建国は 西暦192年とされ、美術的な様式の確立とは区別した"
+        "end": "14XX",
+        "display": "5世紀頃〜15世紀。ギメ美術館の展覧会・カタログ（2006年）が『Ve-XVe siècles（5〜15世紀）』とし、 美術を『5世紀頃から15世紀に及ぶ』ものと記す。英語版Wikipedia『Art of Champa』は西暦500〜1700年頃と し、終点が食い違う。機関資料（ギメ）の範囲を採り、Wikipediaの1700年は採らなかった。政体としての チャンパ王国自体の建国は西暦192年とされ、美術の造形が確立した時期とは区別した"
       },
       "naming": {
         "self_identified": false,
@@ -4169,7 +4163,7 @@
       "claims": [
         {
           "field": "time",
-          "source": "https://en.wikipedia.org/wiki/Art_of_Champa",
+          "source": "https://www.guimet.fr/fr/la-sculpture-du-champa-tresors-dart-du-vietnam-ve-xve-siecles",
           "certainty": "scholarly"
         },
         {
@@ -4179,7 +4173,7 @@
         },
         {
           "field": "kind",
-          "source": "https://en.wikipedia.org/wiki/Art_of_Champa",
+          "source": "https://www.guimet.fr/fr/la-sculpture-du-champa-tresors-dart-du-vietnam-ve-xve-siecles",
           "certainty": "scholarly"
         }
       ],
@@ -4227,11 +4221,11 @@
         {
           "url": "https://www.guimet.fr/fr/la-sculpture-du-champa-tresors-dart-du-vietnam-ve-xve-siecles",
           "kind": "institutional",
-          "note": "パリ・ギメ美術館の展覧会『La sculpture du Champa – Trésors d'art du Vietnam Ve-XVe siècles（チャンパの彫刻——ベトナム美術の至宝、5〜15世紀）』のページ。同館が 世界有数のチャム美術コレクションを持つと記す"
+          "note": "パリ・ギメ美術館の展覧会『La sculpture du Champa – Trésors d'art du Vietnam Ve-XVe siècles（チャンパの彫刻——ベトナム美術の至宝、5〜15世紀）』のページ。同館が 世界有数のチャム美術コレクションを持つと記す。2026-12-11取得: 展覧会カタログ（2006年、 MNAAG / RMN、Pierre Baptiste・Thierry Zéphir編）の紹介文が、チャンパを『中南部ベトナム沿岸に あった、いまは消えたインド化王国』とし、その美術を『排他的に宗教的』で『5世紀頃から15世紀』に 及ぶ建築と彫像とする"
         }
       ],
-      "status": "draft",
-      "updated": "2026-09-21",
+      "status": "verified",
+      "updated": "2026-12-11",
       "path": "entities/movements/champa-art.md"
     },
     "movement/chola-bronzes": {
@@ -78525,13 +78519,6 @@
     },
     {
       "from": "movement/bamum-art",
-      "type": "diffused_to",
-      "to": "place/paris",
-      "certainty": "scholarly",
-      "source": "https://www.smb.museum/en/museums-institutions/ethnologisches-museum/collection-research/focus-on-collection-holdings/mandu-yenu-the-royal-throne-of-bamum/"
-    },
-    {
-      "from": "movement/bamum-art",
       "type": "originated_in",
       "to": "place/foumban"
     },
@@ -96288,12 +96275,6 @@
     },
     {
       "from": "place/berlin",
-      "type": "received",
-      "to": "movement/bamum-art",
-      "derived": true
-    },
-    {
-      "from": "place/paris",
       "type": "received",
       "to": "movement/bamum-art",
       "derived": true

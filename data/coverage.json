@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-11",
   "concept_total": 12,
   "method_concept_total": 4,
   "method_to_work_or_movement_edges": 3,
   "movement_total": 181,
   "movement_stub_excluded": 0,
   "by_status": {
-    "draft": 44,
+    "draft": 42,
     "stub": 0,
-    "verified": 137
+    "verified": 139
   },
   "grid": {
     "americas-north": {

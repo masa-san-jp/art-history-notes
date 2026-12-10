@@ -992,7 +992,7 @@
     },
     "movement/bamum-art": {
       "completed": true,
-      "content_sha256": "257084cbb25c35b3310791ce1efa447161c96e14312f2b3afb889a265c12cd25",
+      "content_sha256": "d92d8cf21d1289da3ef76c75ed6be08016bdef651e212aa9a9a3cd8c7d363e43",
       "history": [
         {
           "accepted": true,
@@ -1037,7 +1037,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": [
         {
           "evidence": "ヨーロッパ産のガラスビーズとインド洋産の子安貝で全体が装飾され",
@@ -1501,7 +1501,7 @@
     },
     "movement/champa-art": {
       "completed": true,
-      "content_sha256": "1df72c118cc7a06911007aacef63c7ec7435e80f66693b5d33fa390d4b81920e",
+      "content_sha256": "bf994aeb484c5379c7c1a74dbb5f12a7ed64df0da6ea4a223b582778f71f1a30",
       "history": [
         {
           "accepted": true,
@@ -1522,7 +1522,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": [
         {
           "evidence": "砂岩の彫刻（丸彫り・浮彫）",
