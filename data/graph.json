@@ -1234,9 +1234,9 @@
         "none_reason": null
       },
       "time": {
-        "start": "14XX",
+        "start": "1400~",
         "end": "19XX",
-        "display": "幾何学文様の分銅は現存最古のもので1400年代に遡るとされ、北アフリカのイスラーム 社会由来の意匠を交易路経由で取り入れたと記される。17世紀から19世紀末にかけては、人物・ 動物・植物・器物を象る具象的な分銅も作られるようになった。大英博物館は16〜20世紀に収集 された分銅コレクションを所蔵する"
+        "display": "大英博物館の分銅目録（シェイルズ）は、ロストワックスによる真鍮鋳造を伴う分銅の生産が 北部森林地帯で西暦1400年頃に始まったとみる（ガラード1980を引く）。メトロポリタン美術館の アサンテ作《鳥の爪の分銅》の年代は19世紀〜20世紀初頭で、製作は20世紀初頭まで下る"
       },
       "naming": {
         "self_identified": true,
@@ -1248,39 +1248,39 @@
       "claims": [
         {
           "field": "time",
-          "source": "https://en.wikipedia.org/wiki/Akan_goldweights",
+          "source": "https://web.archive.org/web/20181003011259/http://www.britishmuseum.org:80/research/online_research_catalogues/agw/african_gold-weights/origins_and_history.aspx",
           "certainty": "scholarly"
         },
         {
-          "field": "originated_in",
-          "source": "https://en.wikipedia.org/wiki/Bono_Manso",
+          "field": "time",
+          "source": "https://collectionapi.metmuseum.org/public/collection/v1/objects/312390",
+          "certainty": "scholarly"
+        },
+        {
+          "field": "origin_unknown",
+          "source": "https://web.archive.org/web/20181003011259/http://www.britishmuseum.org:80/research/online_research_catalogues/agw/african_gold-weights/origins_and_history.aspx",
           "certainty": "scholarly"
         },
         {
           "field": "kind",
-          "source": "https://en.wikipedia.org/wiki/Akan_goldweights",
+          "source": "https://web.archive.org/web/20181003011259/http://www.britishmuseum.org:80/research/online_research_catalogues/agw/african_gold-weights/origins_and_history.aspx",
           "certainty": "scholarly"
         }
       ],
       "evidence": [],
-      "space": [
-        {
-          "role": "originated_in",
-          "target": "place/bono-manso"
-        }
-      ],
+      "space": [],
       "relations": [
         {
           "type": "diffused_to",
           "target": "place/london",
           "certainty": "scholarly",
-          "source": "http://www.britishmuseum.org/research/online_research_catalogues/agw/african_gold-weights/origins_and_history.aspx"
+          "source": "https://web.archive.org/web/20181003011259/http://www.britishmuseum.org:80/research/online_research_catalogues/agw/african_gold-weights/origins_and_history.aspx"
         },
         {
           "type": "diffused_to",
           "target": "place/new-york-city",
           "certainty": "scholarly",
-          "source": "https://www.metmuseum.org/art/collection/search/312390"
+          "source": "https://collectionapi.metmuseum.org/public/collection/v1/objects/312390"
         }
       ],
       "sources": [
@@ -1299,18 +1299,18 @@
           "note": "『Bono Manso』の項。アカン人の金鉱山とジェンネ・トンブクトゥなどサヘル地域の 市場を結ぶトランス・サハラ交易の要衝だったと記す"
         },
         {
-          "url": "http://www.britishmuseum.org/research/online_research_catalogues/agw/african_gold-weights/origins_and_history.aspx",
+          "url": "https://web.archive.org/web/20181003011259/http://www.britishmuseum.org:80/research/online_research_catalogues/agw/african_gold-weights/origins_and_history.aspx",
           "kind": "institutional",
-          "note": "大英博物館のオンライン研究カタログ。16〜20世紀に収集された分銅約2000点の コレクションを所蔵すると記す"
+          "note": "大英博物館のオンライン研究カタログ『African Gold-weights in the British Museum』（Fiona Sheales） の『The origins and history of gold-weights』。Wayback 2018-10-03版を2026-12-12に取得 （原URLは直接取得が403）。ロストワックス真鍮鋳造の分銅生産が北部森林地帯で西暦1400年頃に 始まったとみる（Garrard 1980を引用）。14世紀後半〜15世紀初めにイスラーム化したディウラ商人との 接触で金属加工技術が入ったとする。原URL: http://www.britishmuseum.org/research/online_research_catalogues/agw/african_gold-weights/origins_and_history.aspx"
         },
         {
-          "url": "https://www.metmuseum.org/art/collection/search/312390",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/312390",
           "kind": "institutional",
-          "note": "メトロポリタン美術館収蔵《鳥の爪の分銅》（アサンテ、アカン作）"
+          "note": "メトロポリタン美術館の公開API記録（2026-12-12取得）。《Bird claw gold weight》、文化=Asante、 作者=Akan artist、年代=19th–early 20th century（1800〜1930）、素材=真鍮、 所蔵番号1979.206.182、パブリックドメイン対象外（画像は使わない）"
         }
       ],
-      "status": "draft",
-      "updated": "2026-09-16",
+      "status": "verified",
+      "updated": "2026-12-12",
       "path": "entities/movements/akan-goldweights.md"
     },
     "movement/alaouite-imperial-architecture": {
@@ -3062,7 +3062,7 @@
       "time": {
         "start": null,
         "end": "..",
-        "display": "起源は特定できない（樹皮の物証は劣化しやすく、シェルター壁面への樹皮画はミレニアム単位で 続いてきたとされるが、開始点を示す一次資料には本調査では到達していない）。持ち運び可能な樹皮画 として外部の収集・鑑賞の対象になったのは、1912年のボールドウィン・スペンサーによる西アーネム ランド（Oenpelli）での収集が最初期とされ、1929年にはヴィクトリア国立美術館が民族誌博物館の外で 初めての樹皮画展を開いた。1960〜70年代、国際的な収集家の関心の高まりと『ホームランド運動』 （自らの土地への帰還）を背景に制作が『flourish（花開いた）』とされ、現在も継続する"
+        "display": "起源は特定できない。国立オーストラリア博物館の解説（Wally Caruana）は、担い手が『人類に 知られる最も古い継続的な芸術の伝統の1つ』を引き継いだと記すが、開始点は示さない。美的価値に 基づく樹皮画の最初の収集は、1912年にボールドウィン・スペンサーが西アーネムランドのオエンペリ （現ガンバランヤ）を訪れて始めた。1948年のマウントフォード探検隊は約600点の樹皮画・彫刻を 集めた。現在も継続する"
       },
       "naming": {
         "self_identified": false,
@@ -3074,33 +3074,28 @@
       "claims": [
         {
           "field": "time",
-          "source": "https://www.nma.gov.au/exhibitions/old-masters/history",
+          "source": "https://web.archive.org/web/20260217202235/https://www.nma.gov.au/exhibitions/old-masters/history",
           "certainty": "scholarly"
         },
         {
-          "field": "originated_in",
-          "source": "https://www.nma.gov.au/exhibitions/old-masters/western-arnhem-land",
+          "field": "origin_unknown",
+          "source": "https://web.archive.org/web/20260217202235/https://www.nma.gov.au/exhibitions/old-masters/history",
           "certainty": "scholarly"
         },
         {
           "field": "kind",
-          "source": "https://www.wikidata.org/wiki/Q4860878",
+          "source": "https://web.archive.org/web/20260217202235/https://www.nma.gov.au/exhibitions/old-masters/history",
           "certainty": "scholarly"
         }
       ],
       "evidence": [],
-      "space": [
-        {
-          "role": "originated_in",
-          "target": "place/arnhem-land"
-        }
-      ],
+      "space": [],
       "relations": [
         {
           "type": "diffused_to",
           "target": "place/new-york-city",
           "certainty": "scholarly",
-          "source": "https://www.metmuseum.org/art/collection/search/313650"
+          "source": "https://collectionapi.metmuseum.org/public/collection/v1/objects/313650"
         }
       ],
       "sources": [
@@ -3109,14 +3104,14 @@
           "kind": "authority"
         },
         {
-          "url": "https://www.nma.gov.au/exhibitions/old-masters/history",
+          "url": "https://web.archive.org/web/20260217202235/https://www.nma.gov.au/exhibitions/old-masters/history",
           "kind": "institutional",
-          "note": "国立オーストラリア博物館『Old Masters』展の解説。1912年のボールドウィン・スペンサーによる 西アーネムランドでの収集、1929年のヴィクトリア国立美術館での展示、1970年代の『ホームランド 運動』を背景とした隆盛を記す"
+          "note": "国立オーストラリア博物館『Old Masters: Australia's Great Bark Artists』展の解説『History of bark painting』（Wally Caruana）。Wayback 2026-02-17版を2026-12-12に取得（原URLは直接取得が403。 原URL: https://www.nma.gov.au/exhibitions/old-masters/history）。1912年のスペンサーの収集、 1948年のマウントフォード探検隊（約600点）、1963年のイルカラ教会パネルと樹皮請願書、1976年の 土地権法以後のホームランド移住を記す。樹皮画は『一連の固有だが相互に関連する視覚言語』に基づくと し、アーネムランドの西部・東部・中央部で造形が異なると記す"
         },
         {
-          "url": "https://www.nma.gov.au/exhibitions/old-masters/western-arnhem-land",
+          "url": "https://web.archive.org/web/20260207014530/https://www.nma.gov.au/exhibitions/old-masters/western-arnhem-land",
           "kind": "institutional",
-          "note": "同展の西アーネムランド解説ページ"
+          "note": "同展の西アーネムランド解説ページ。Wayback 2026-02-07版を2026-12-12に取得。地域を断崖地帯の 岩絵（3万年以上前のものを含む）の産地とし、岩絵の具象表現が樹皮画の造形に影響したと記す。 原URL: https://www.nma.gov.au/exhibitions/old-masters/western-arnhem-land"
         },
         {
           "url": "https://en.wikipedia.org/wiki/Bark_painting",
@@ -3124,13 +3119,13 @@
           "note": "樹皮画の技法（樹皮の採取・加熱・平坦化、天然顔料）と、1960年代の国際的な収集家の関心を 記す"
         },
         {
-          "url": "https://www.metmuseum.org/art/collection/search/313650",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/313650",
           "kind": "institutional",
-          "note": "メトロポリタン美術館収蔵、アニンディルヤクワ（Groote Eylandt、アーネムランド東部沖）の 樹皮画。同館の解説は『Bark painting in Arnhem Land is one of the most dynamic contemporary art movements in Australia』と記し、Groote Eylandtが『1920年代以来、樹皮画の中心地』 だったとする"
+          "note": "メトロポリタン美術館の公開API記録（2026-12-12取得）。《Bark Painting》、文化=Anindilyakwa、 年代=1940s–1950s、素材=樹皮・顔料、地域=Arnhem Land, Groote Eylandt、所蔵番号1979.206.1462。 以前の版が引いた同館ウェブ解説の文言は、今回は429で再取得できず未確認"
         }
       ],
-      "status": "draft",
-      "updated": "2026-09-15",
+      "status": "verified",
+      "updated": "2026-12-12",
       "path": "entities/movements/bark-painting.md"
     },
     "movement/baroque": {
@@ -10566,9 +10561,9 @@
         "none_reason": null
       },
       "time": {
-        "start": "11XX",
+        "start": "10XX",
         "end": "1500~",
-        "display": "大モスクの北側祈祷室（最初期の建設段階）は11世紀または12世紀の建設とされる。 キルワは独立した都市国家として12〜15世紀に栄え、13〜16世紀を最盛期とする資料もある"
+        "display": "UNESCOは大モスクを11世紀の建設とし、13世紀に大きく拡張されたと記す。キルワ・キシワニの 最盛期は13〜14世紀で、16世紀にポルトガルが砦を築いて衰退が始まった。英語版Wikipediaは 大モスク北側祈祷室を11世紀または12世紀とし（二次情報）、本項はUNESCOの11世紀を採った"
       },
       "naming": {
         "self_identified": false,
@@ -10580,17 +10575,17 @@
       "claims": [
         {
           "field": "time",
-          "source": "https://en.wikipedia.org/wiki/Great_Mosque_of_Kilwa",
+          "source": "https://web.archive.org/web/20261207152147/https://whc.unesco.org/en/list/144",
           "certainty": "scholarly"
         },
         {
           "field": "originated_in",
-          "source": "https://en.wikipedia.org/wiki/Great_Mosque_of_Kilwa",
+          "source": "https://web.archive.org/web/20261207152147/https://whc.unesco.org/en/list/144",
           "certainty": "scholarly"
         },
         {
           "field": "kind",
-          "source": "https://www.worldhistory.org/Kilwa/",
+          "source": "https://web.archive.org/web/20261207152147/https://whc.unesco.org/en/list/144",
           "certainty": "scholarly"
         }
       ],
@@ -10625,13 +10620,18 @@
           "note": "『Kilwa』の項。独立した都市国家として12〜15世紀に栄え、珊瑚石・石灰モルタルを用いる スワヒリ建築様式の壮麗な建造物を持ったと記す"
         },
         {
+          "url": "https://web.archive.org/web/20261207152147/https://whc.unesco.org/en/list/144",
+          "kind": "institutional",
+          "note": "UNESCO世界遺産センター『Ruins of Kilwa Kisiwani and Ruins of Songo Mnara』（Wayback 2026-12-07版を 2026-12-12に取得。原URLは直接取得できない。原URL: https://whc.unesco.org/en/list/144）。 キルワ・キシワニは9〜19世紀に居住され、13〜14世紀に繁栄の頂点に達し、16世紀のポルトガルの砦築造後に 衰退したと記す。珊瑚石と石灰モルタルで築かれた遺構として、11世紀に建てられ13世紀に大きく拡張された 大モスク、1310年頃〜1333年のフシュニ・クブワ宮殿を挙げ、スワヒリ沿岸文化の拡大を示す証拠とする"
+        },
+        {
           "url": "https://www.britishmuseum.org/collection/object/C_1935-1101-1",
           "kind": "institutional",
           "note": "大英博物館収蔵、キルワのスルターンに関するアラビア語銘文を持つ銅合金貨（登録番号 1935,1101.1）"
         }
       ],
-      "status": "draft",
-      "updated": "2026-09-16",
+      "status": "verified",
+      "updated": "2026-12-12",
       "path": "entities/movements/kilwa-swahili-architecture.md"
     },
     "movement/kisalian-culture-art": {
@@ -78255,19 +78255,14 @@
       "type": "diffused_to",
       "to": "place/london",
       "certainty": "scholarly",
-      "source": "http://www.britishmuseum.org/research/online_research_catalogues/agw/african_gold-weights/origins_and_history.aspx"
+      "source": "https://web.archive.org/web/20181003011259/http://www.britishmuseum.org:80/research/online_research_catalogues/agw/african_gold-weights/origins_and_history.aspx"
     },
     {
       "from": "movement/akan-goldweights",
       "type": "diffused_to",
       "to": "place/new-york-city",
       "certainty": "scholarly",
-      "source": "https://www.metmuseum.org/art/collection/search/312390"
-    },
-    {
-      "from": "movement/akan-goldweights",
-      "type": "originated_in",
-      "to": "place/bono-manso"
+      "source": "https://collectionapi.metmuseum.org/public/collection/v1/objects/312390"
     },
     {
       "from": "movement/alaouite-imperial-architecture",
@@ -78571,12 +78566,7 @@
       "type": "diffused_to",
       "to": "place/new-york-city",
       "certainty": "scholarly",
-      "source": "https://www.metmuseum.org/art/collection/search/313650"
-    },
-    {
-      "from": "movement/bark-painting",
-      "type": "originated_in",
-      "to": "place/arnhem-land"
+      "source": "https://collectionapi.metmuseum.org/public/collection/v1/objects/313650"
     },
     {
       "from": "movement/baroque",

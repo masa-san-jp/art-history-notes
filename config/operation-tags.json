@@ -311,7 +311,7 @@
     },
     "movement/akan-goldweights": {
       "completed": true,
-      "content_sha256": "ec65dfe6b8c19390cf2bed4a2f62f938307d4b883c443442530a23ff213bd83a",
+      "content_sha256": "a19b47e5c2935c79dd7b05673b8b03ee7d8197779509496fbfdb29eea0178f28",
       "history": [
         {
           "accepted": true,
@@ -344,17 +344,17 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": [
         {
           "evidence": "蝋型鋳造で作られ",
           "operation_id": "mold",
           "source_locator": "entities/movements/akan-goldweights.md#定義と範囲",
           "source_refs": [
-            "http://www.britishmuseum.org/research/online_research_catalogues/agw/african_gold-weights/origins_and_history.aspx",
+            "https://collectionapi.metmuseum.org/public/collection/v1/objects/312390",
             "https://en.wikipedia.org/wiki/Akan_goldweights",
             "https://en.wikipedia.org/wiki/Bono_Manso",
-            "https://www.metmuseum.org/art/collection/search/312390",
+            "https://web.archive.org/web/20181003011259/http://www.britishmuseum.org:80/research/online_research_catalogues/agw/african_gold-weights/origins_and_history.aspx",
             "https://www.wikidata.org/wiki/Q4291228"
           ]
         },
@@ -363,10 +363,10 @@
           "operation_id": "ornament",
           "source_locator": "entities/movements/akan-goldweights.md#定義と範囲",
           "source_refs": [
-            "http://www.britishmuseum.org/research/online_research_catalogues/agw/african_gold-weights/origins_and_history.aspx",
+            "https://collectionapi.metmuseum.org/public/collection/v1/objects/312390",
             "https://en.wikipedia.org/wiki/Akan_goldweights",
             "https://en.wikipedia.org/wiki/Bono_Manso",
-            "https://www.metmuseum.org/art/collection/search/312390",
+            "https://web.archive.org/web/20181003011259/http://www.britishmuseum.org:80/research/online_research_catalogues/agw/african_gold-weights/origins_and_history.aspx",
             "https://www.wikidata.org/wiki/Q4291228"
           ]
         }
@@ -1104,7 +1104,7 @@
     },
     "movement/bark-painting": {
       "completed": true,
-      "content_sha256": "54df1acb239b1453ac06bff396ee5e44d7c73f0debdd5a025939c55132a6d0de",
+      "content_sha256": "dc4a1c8a14fc76072e5a2e8b66525ba5d048c526cfcbc07589e08615595ca5c1",
       "history": [
         {
           "accepted": true,
@@ -1137,17 +1137,17 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": [
         {
           "evidence": "天然顔料（赤・黄の酸化鉄、白の\nパイプクレイ、黒の酸化マンガンなど）で氏族固有の文様や祖先の物語を描く技法。",
           "operation_id": "narrate",
           "source_locator": "entities/movements/bark-painting.md#定義と範囲",
           "source_refs": [
+            "https://collectionapi.metmuseum.org/public/collection/v1/objects/313650",
             "https://en.wikipedia.org/wiki/Bark_painting",
-            "https://www.metmuseum.org/art/collection/search/313650",
-            "https://www.nma.gov.au/exhibitions/old-masters/history",
-            "https://www.nma.gov.au/exhibitions/old-masters/western-arnhem-land",
+            "https://web.archive.org/web/20260207014530/https://www.nma.gov.au/exhibitions/old-masters/western-arnhem-land",
+            "https://web.archive.org/web/20260217202235/https://www.nma.gov.au/exhibitions/old-masters/history",
             "https://www.wikidata.org/wiki/Q4860878"
           ]
         },
@@ -1156,10 +1156,10 @@
           "operation_id": "ornament",
           "source_locator": "entities/movements/bark-painting.md#定義と範囲",
           "source_refs": [
+            "https://collectionapi.metmuseum.org/public/collection/v1/objects/313650",
             "https://en.wikipedia.org/wiki/Bark_painting",
-            "https://www.metmuseum.org/art/collection/search/313650",
-            "https://www.nma.gov.au/exhibitions/old-masters/history",
-            "https://www.nma.gov.au/exhibitions/old-masters/western-arnhem-land",
+            "https://web.archive.org/web/20260207014530/https://www.nma.gov.au/exhibitions/old-masters/western-arnhem-land",
+            "https://web.archive.org/web/20260217202235/https://www.nma.gov.au/exhibitions/old-masters/history",
             "https://www.wikidata.org/wiki/Q4860878"
           ]
         }
@@ -3801,7 +3801,7 @@
     },
     "movement/kilwa-swahili-architecture": {
       "completed": true,
-      "content_sha256": "5b9123ae8a908bd183e58835f380efa62a9fce7b78e46ab9d3be0a697e58de1e",
+      "content_sha256": "472da7f414d3411d162994a1419c78547caf3fae030a2e999d99ec490e7b252a",
       "history": [
         {
           "accepted": true,
@@ -3810,7 +3810,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": []
     },
     "movement/kisalian-culture-art": {

@@ -261,9 +261,7 @@
       {
         "movement_id": "movement/akan-goldweights",
         "status": "connected",
-        "origin_regions": [
-          "africa-sub"
-        ],
+        "origin_regions": [],
         "routes": [
           {
             "kind": "diffused-to-place",
@@ -273,7 +271,7 @@
                 "type": "diffused_to",
                 "to": "place/london",
                 "certainty": "scholarly",
-                "source": "http://www.britishmuseum.org/research/online_research_catalogues/agw/african_gold-weights/origins_and_history.aspx"
+                "source": "https://web.archive.org/web/20181003011259/http://www.britishmuseum.org:80/research/online_research_catalogues/agw/african_gold-weights/origins_and_history.aspx"
               }
             ],
             "destination_regions": [
@@ -288,7 +286,7 @@
                 "type": "diffused_to",
                 "to": "place/new-york-city",
                 "certainty": "scholarly",
-                "source": "https://www.metmuseum.org/art/collection/search/312390"
+                "source": "https://collectionapi.metmuseum.org/public/collection/v1/objects/312390"
               }
             ],
             "destination_regions": [
@@ -792,9 +790,7 @@
       {
         "movement_id": "movement/bark-painting",
         "status": "connected",
-        "origin_regions": [
-          "oceania"
-        ],
+        "origin_regions": [],
         "routes": [
           {
             "kind": "diffused-to-place",
@@ -804,7 +800,7 @@
                 "type": "diffused_to",
                 "to": "place/new-york-city",
                 "certainty": "scholarly",
-                "source": "https://www.metmuseum.org/art/collection/search/313650"
+                "source": "https://collectionapi.metmuseum.org/public/collection/v1/objects/313650"
               }
             ],
             "destination_regions": [
