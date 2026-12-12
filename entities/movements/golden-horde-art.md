@@ -7,7 +7,7 @@ label_ja: ジョチ・ウルス美術
 label_en: Golden Horde Art
 authority:
   wikidata: Q79965
-  aat: null
+  aat: "300021794"
   ulan: null
   tgn: null
   ndl: null
@@ -38,6 +38,9 @@ relations: []
 sources:
   - url: "https://www.wikidata.org/wiki/Q79965"
     kind: authority
+  - url: "http://vocab.getty.edu/aat/300021794"
+    kind: authority
+    note: "Getty AAT「Kipchak Khanate」（異名にGolden Horde。2026-12-13にvocab.getty.eduのJSONで取得）。WikidataのQ79965がP1014で同IDを指すことも同日確認した。Wikidata同様、政体の項目であり美術の造形区分の項目ではない"
   - url: "https://en.wikipedia.org/wiki/Sarai"
     kind: reference
     note: "『Sarai』の項。バトゥ・ハンの孫（原文ママ、系譜の詳細は資料により異なる）が13世紀半ばに
@@ -48,7 +51,7 @@ sources:
     note: "『Golden Horde』の項。中国・イラン・中央アジアとの広範な交易・文化的つながりが
       建築装飾の伝統に反映されたと記す"
 status: draft
-updated: 2026-09-16
+updated: 2026-12-13
 ---
 
 # ジョチ・ウルス美術 / Golden Horde Art
@@ -74,6 +77,11 @@ updated: 2026-09-16
 
 `originated_in`はサライ。`time`はバトゥ・ハンによる建設（1240〜1250年頃）から、ジョチ・ウルスの
 実質的な解体期（1502年）までとした。
+
+## 典拠についての注記
+
+Getty AATの対応項目は、2026-12-13にWikidataのP1014経由で「Kipchak Khanate」（300021794、異名Golden Horde）と特定した。
+`authority.wikidata`のQ79965と同じく政体の項目で、美術の造形区分そのものの典拠ではない。
 
 ## 未着手
 

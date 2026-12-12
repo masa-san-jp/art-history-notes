@@ -1591,7 +1591,7 @@
     },
     "movement/colonial-limner-painting": {
       "completed": true,
-      "content_sha256": "70e54ad3d6c3b5dee7e84ac992df519a307cbbc3ee32afa374908c98b1beb4c1",
+      "content_sha256": "7cdc2410fd0739bd26f9af88df36e8639a4b43b8d86200fc93e68e83fc33a203",
       "history": [
         {
           "accepted": true,
@@ -1600,7 +1600,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": []
     },
     "movement/company-painting": {
@@ -2517,7 +2517,7 @@
     },
     "movement/golden-horde-art": {
       "completed": true,
-      "content_sha256": "e794fe5e7224c5bc170aa00c02fdde25e61c7b667ea47d1bdcfa8e8d29f8bccc",
+      "content_sha256": "379ab7013b65c2e219a47660ea0a1eef5f3a024c1b27dc0fb635149e988859ba",
       "history": [
         {
           "accepted": true,
@@ -2538,13 +2538,14 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": [
         {
           "evidence": "モザイク・彫刻\nなど豊かな装飾を伴った",
           "operation_id": "ornament",
           "source_locator": "entities/movements/golden-horde-art.md#定義と範囲",
           "source_refs": [
+            "http://vocab.getty.edu/aat/300021794",
             "https://en.wikipedia.org/wiki/Golden_Horde",
             "https://en.wikipedia.org/wiki/Sarai",
             "https://www.wikidata.org/wiki/Q79965"

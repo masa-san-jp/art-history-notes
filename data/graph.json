@@ -4402,7 +4402,7 @@
       "label_en": "Colonial Limner Painting",
       "authority": {
         "wikidata": "Q1825525",
-        "aat": null,
+        "aat": "300025135",
         "ulan": null,
         "tgn": null,
         "ndl": null,
@@ -4453,6 +4453,11 @@
           "kind": "authority"
         },
         {
+          "url": "http://vocab.getty.edu/aat/300025135",
+          "kind": "authority",
+          "note": "Getty AAT「limners」（2026-12-13にvocab.getty.eduのJSONで取得）。上位語は<painters by subject of work>。WikidataのQ1825525がP1014で同IDを指すことも同日確認した。AATは個々の画家の職能の区分で、造形区分・運動の項目ではない"
+        },
+        {
           "url": "https://en.wikipedia.org/wiki/Limner",
           "kind": "reference",
           "note": "limnerの一般的な定義。植民地期アメリカで正規の美術教育を受けていない旅回りの肖像画家を指すと記す"
@@ -4469,7 +4474,7 @@
         }
       ],
       "status": "draft",
-      "updated": "2026-09-15",
+      "updated": "2026-12-13",
       "path": "entities/movements/colonial-limner-painting.md"
     },
     "movement/company-painting": {
@@ -6876,7 +6881,7 @@
       "label_en": "Golden Horde Art",
       "authority": {
         "wikidata": "Q79965",
-        "aat": null,
+        "aat": "300021794",
         "ulan": null,
         "tgn": null,
         "ndl": null,
@@ -6926,6 +6931,11 @@
           "kind": "authority"
         },
         {
+          "url": "http://vocab.getty.edu/aat/300021794",
+          "kind": "authority",
+          "note": "Getty AAT「Kipchak Khanate」（異名にGolden Horde。2026-12-13にvocab.getty.eduのJSONで取得）。WikidataのQ79965がP1014で同IDを指すことも同日確認した。Wikidata同様、政体の項目であり美術の造形区分の項目ではない"
+        },
+        {
           "url": "https://en.wikipedia.org/wiki/Sarai",
           "kind": "reference",
           "note": "『Sarai』の項。バトゥ・ハンの孫（原文ママ、系譜の詳細は資料により異なる）が13世紀半ばに ヴォルガ川下流に建設した都とし、モンゴル・ペルシア・イスラームの様式が融合した建築を 特徴とすると記す"
@@ -6937,7 +6947,7 @@
         }
       ],
       "status": "draft",
-      "updated": "2026-09-16",
+      "updated": "2026-12-13",
       "path": "entities/movements/golden-horde-art.md"
     },
     "movement/gondarine-church-painting": {

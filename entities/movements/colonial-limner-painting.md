@@ -6,7 +6,7 @@ label_ja: 植民地期リムナー絵画
 label_en: Colonial Limner Painting
 authority:
   wikidata: Q1825525
-  aat: null
+  aat: "300025135"
   ulan: null
   tgn: null
   ndl: null
@@ -38,6 +38,9 @@ relations: []
 sources:
   - url: "https://www.wikidata.org/wiki/Q1825525"
     kind: authority
+  - url: "http://vocab.getty.edu/aat/300025135"
+    kind: authority
+    note: "Getty AAT「limners」（2026-12-13にvocab.getty.eduのJSONで取得）。上位語は<painters by subject of work>。WikidataのQ1825525がP1014で同IDを指すことも同日確認した。AATは個々の画家の職能の区分で、造形区分・運動の項目ではない"
   - url: "https://en.wikipedia.org/wiki/Limner"
     kind: reference
     note: "limnerの一般的な定義。植民地期アメリカで正規の美術教育を受けていない旅回りの肖像画家を指すと記す"
@@ -50,7 +53,7 @@ sources:
     note: "ジョン・スミバートが1728年に植民地へ渡り、『植民地で活動した最初のアカデミー教育を受けた画家』
       とされると記す。これをリムナー中心の時代からの転換点として終期の目安に用いた"
 status: draft
-updated: 2026-09-15
+updated: 2026-12-13
 ---
 
 # 植民地期リムナー絵画 / Colonial Limner Painting
@@ -69,8 +72,7 @@ updated: 2026-09-15
 `retrospective` とした。当事者が集団として名乗った運動ではなく、無名・匿名の複数の画家個人の実践に、
 後代の美術史記述が「limner」という共通の括りを当てはめたものである。
 
-**典拠についての注記**: Getty AATに'limner'に対応する項目IDを検索したが、検索結果から直接特定
-できなかった。`authority.wikidata`に採用したQ1825525（limner）はWikidata上では様式・運動ではなく
+**典拠についての注記**: Getty AATの対応項目は、2026-12-13にWikidataのP1014経由で「limners」（300025135）と特定した。AATでも画家の職能の区分（<painters by subject of work>の下）で、造形区分・運動の項目ではない。`authority.wikidata`に採用したQ1825525（limner）はWikidata上では造形区分・運動ではなく
 職業（occupation）としての分類だが、本KBのmovement型は「集合的な芸術実践の括り」を職業横断の様式
 区分に読み替える運用（`docs/schema.md`の狩野派の議論に準じる）としてこのIDを採用した。
 
