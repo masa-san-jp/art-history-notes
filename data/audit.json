@@ -5,8 +5,8 @@
     "schema_version": 1,
     "movement_total": 181,
     "counts": {
-      "connected": 135,
-      "reviewed-no-documented-link": 46,
+      "connected": 136,
+      "reviewed-no-documented-link": 45,
       "unreviewed": 0
     },
     "connected": [
@@ -75,6 +75,7 @@
       "movement/jingyeong-sansuhwa",
       "movement/jinling-eight-masters",
       "movement/joseon-genre-painting",
+      "movement/kakatiya-art",
       "movement/kalighat-painting",
       "movement/kanga",
       "movement/kangra-painting",
@@ -158,7 +159,6 @@
       "movement/golden-horde-art",
       "movement/gujarat-sultanate-architecture",
       "movement/italian-divisionism",
-      "movement/kakatiya-art",
       "movement/kamasan-painting",
       "movement/karma-gardri",
       "movement/khyenri-school",
@@ -2547,24 +2547,31 @@
       },
       {
         "movement_id": "movement/kakatiya-art",
-        "status": "reviewed-no-documented-link",
+        "status": "connected",
         "origin_regions": [
           "asia-south"
         ],
-        "routes": [],
-        "reasons": [
-          "2026-09-16時点で、movement→movement relation、movement→placeのdiffused_to、space.active_in、movement→event/orgのexhibited_at→held_at/sited_inの4経路を、当該movementに登録された資料を対象に確認した。ラーマッパ寺院・千柱寺院とも現地に残る石造の建築装飾彫刻であり、大英博物館・メトロポリタン美術館のオンラインコレクション検索でも該当収蔵品を確認できなかった（メトロポリタン美術館は429エラー、大英博物館は403エラーで直接アクセスできず、検索エンジン経由の間接確認にとどまる）。起源region外への文書化された接続は現時点で確認できない。"
+        "routes": [
+          {
+            "kind": "diffused-to-place",
+            "edges": [
+              {
+                "from": "movement/kakatiya-art",
+                "type": "diffused_to",
+                "to": "place/new-york-city",
+                "certainty": "scholarly",
+                "source": "https://www.metmuseum.org/art/collection/search/38143"
+              }
+            ],
+            "destination_regions": [
+              "americas-north"
+            ]
+          }
         ],
-        "review": {
-          "movement_id": "movement/kakatiya-art",
-          "status": "no-documented-cross-region-relation",
-          "checked": "2026-09-16",
-          "note": "2026-09-16時点で、movement→movement relation、movement→placeのdiffused_to、space.active_in、movement→event/orgのexhibited_at→held_at/sited_inの4経路を、当該movementに登録された資料を対象に確認した。ラーマッパ寺院・千柱寺院とも現地に残る石造の建築装飾彫刻であり、大英博物館・メトロポリタン美術館のオンラインコレクション検索でも該当収蔵品を確認できなかった（メトロポリタン美術館は429エラー、大英博物館は403エラーで直接アクセスできず、検索エンジン経由の間接確認にとどまる）。起源region外への文書化された接続は現時点で確認できない。",
-          "sources": [
-            "https://www.wikidata.org/wiki/Q108907973",
-            "https://en.wikipedia.org/wiki/Kakatiya_dynasty"
-          ]
-        }
+        "reasons": [
+          "1経路で起源region外へ到達"
+        ],
+        "review": null
       },
       {
         "movement_id": "movement/kalighat-painting",

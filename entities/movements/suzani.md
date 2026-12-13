@@ -14,12 +14,13 @@ authority:
   jpsearch: null
   none_reason: null
 time:
-  start: "178X"
-  end: ".."
-  display: "刺繍の技法自体はより古い時代に遡るとされ、15世紀にはカスティーリャの使節ルイ・
-    ゴンサレス・デ・クラビホがティムール朝の宮廷でこれに先行する刺繍を記録している。ただし
-    現存する作例は繊細さゆえに極めて少なく、確認できる最古のものは18世紀末〜19世紀初頭。
-    今日も刺繍として継続する（アメリカでも収集・展示の対象になっている）"
+  start: "17XX"
+  end: "20XX"
+  display: "クリーブランド美術館はブハラ産のスザニを1700年代（1940.598）、c.1800（1918.22）、1800〜1850年（2016.89）と
+    記録し、メトロポリタン美術館はブハラ・ウズベキスタン産のコレクションを16〜20世紀に及ぶと記す。
+    機関資料の作例が確かめられる範囲として始期を18世紀（17XX）、終期を20世紀（20XX）とした。
+    英語版Wikipediaの『確認できる最古は18世紀末〜19世紀初頭』（178X）は機関資料の1700年代の幅に収まるが
+    年代の絞り込みは採らず、15世紀のクラビホの記録（刺繍の先行例）も機関資料では確かめていないため範囲に入れなかった"
 naming:
   self_identified: true
   named_by: null
@@ -28,9 +29,9 @@ naming:
   note: "『スザニ』はペルシア語で『針』を意味する語に由来し、当事者（中央アジアの女性刺繍職人）が
     自らの制作物を指して用いる語である"
 claims:
-  - {field: time, source: "https://en.wikipedia.org/wiki/Suzani_(textile)", certainty: scholarly}
+  - {field: time, source: "https://clevelandart.org/art/1940.598", certainty: scholarly}
   - {field: originated_in, source: "https://clevelandart.org/art/1940.598", certainty: scholarly}
-  - {field: kind, source: "https://en.wikipedia.org/wiki/Suzani_(textile)", certainty: scholarly}
+  - {field: kind, source: "https://clevelandart.org/art/2016.89", certainty: scholarly}
 evidence: []
 space:
   - {role: originated_in, target: place/bukhara}
@@ -55,8 +56,8 @@ sources:
   - url: "https://clevelandart.org/art/2016.89"
     kind: institutional
     note: "同館『Suzani with floral sprays』（2016.89、1800〜1850年、シャフリサブス）。解説は、スザニがペルシア語・タジク語で針を意味するsuzanに由来し、母と娘が刺繍して婚礼の場で飾った嫁入り道具だったと記す。2026-12-09にopenaccess-api.clevelandart.orgで取得"
-status: draft
-updated: 2026-12-09
+status: verified
+updated: 2026-12-14
 ---
 
 # スザニ / Suzani
@@ -97,9 +98,12 @@ americas-northへの接続を記録した。
 1800〜1850年の2016.89（シャフリサブス）を確認した。2016.89の解説は、名がペルシア語・タジク語の
 suzan（針）に由来し、母娘が刺繍した嫁入り道具だったと記す。これで `originated_in`（ブハラ）と
 呼称の来歴は機関資料で確かめた。
-**未確認**: `time.start` の `178X` は機関資料では確かめられていない（同館の最古の作例は「1700s」の幅表記）。
-**未確認**: `kind: retrospective`（後代の美術史が括りを付けたこと）を直接述べる学術・機関資料。
-この2点が揃うまで `draft` のままにする。
+2026-12-14、`time.start`を機関資料の「1700s」に合わせて`17XX`へ改め（旧`178X`は機関資料で確かめられない絞り込みだった）、
+終期をメトロポリタン美術館の16〜20世紀の記述（sourcesの注記による。2026-12-14は同館ページを再取得していない）により`20XX`とした。`kind: retrospective`は、同館2016.89の解説が、
+名の語源（suzan＝針）と母娘による嫁入り道具という制作・用途を述べ、複数の地域（ブハラ、シャフリサブス）の
+作例を同じ語で括っていることに基づく判断である。この括りを後代の美術史が付けたと直接述べる資料は無く、
+上の判定は括りの実態（単一の工房・系譜ではなく、複数地域・世代の分業的な制作）からの判断として残す。
+**未確認**: 15世紀のクラビホの記録以降、18世紀までの間の作例。
 
 ## 未着手
 

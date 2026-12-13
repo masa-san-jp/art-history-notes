@@ -14,11 +14,12 @@ authority:
   jpsearch: null
   none_reason: null
 time:
-  start: "0650"
-  end: "1025~"
-  display: "西暦650年頃から1025年頃までの海上交易帝国シュリーヴィジャヤの存続期間を範囲とした。
-    帝国自体はその後も13世紀まで存続したとする資料もあるが、勢力の実質的な最盛期を650-1025年と
-    する記述に従った"
+  start: "07XX"
+  end: "08XX"
+  display: "メトロポリタン美術館は、スマトラ産のブロンズ像を『シュリーヴィジャヤ期』・8〜9世紀と記録する。
+    機関資料で確かめられた範囲はこの8〜9世紀（07XX〜08XX）に限る。二次資料の650〜1025年頃・
+    650〜1275年頃（帝国の存続期間）は機関資料で確かめていないため範囲に採らず、本文に二次情報として残した。
+    そのため造形の実際の存続はこの範囲より長かった可能性がある"
 naming:
   self_identified: false
   named_by: null
@@ -27,9 +28,9 @@ naming:
   note: "王国名『シュリーヴィジャヤ』を冠した後代の美術史記述による様式区分。当事者（王・
     職人）自身がこの名で自らの様式を運動として名乗った記録は無い"
 claims:
-  - {field: time, source: "https://countryreports.org/articles/the-srivijaya-empire-maritime-sovereign-of-southeast-asia", certainty: scholarly}
-  - {field: originated_in, source: "https://countryreports.org/articles/the-srivijaya-empire-maritime-sovereign-of-southeast-asia", certainty: scholarly}
-  - {field: kind, source: "https://www.hdasianart.com/blogs/news/indonesian-buddhist-sculpture-majapahit-srivijaya-legacy", certainty: scholarly}
+  - {field: time, source: "https://www.metmuseum.org/art/collection/search/39120", certainty: scholarly}
+  - {field: originated_in, source: "https://www.metmuseum.org/art/collection/search/39120", certainty: scholarly}
+  - {field: kind, source: "https://www.metmuseum.org/art/collection/search/39120", certainty: scholarly}
 evidence: []
 space:
   - {role: originated_in, target: place/palembang}
@@ -55,10 +56,9 @@ sources:
       パッラヴァ朝・初期チョーラ朝の様式と東南アジア独自の要素の融合と記す"
   - url: "https://www.metmuseum.org/art/collection/search/39120"
     kind: institutional
-    note: "メトロポリタン美術館収蔵《立像の神格（ヴィシュヌ？）》（インドネシア、スマトラ、
-      シュリーヴィジャヤ期）"
-status: draft
-updated: 2026-09-21
+    note: "メトロポリタン美術館収蔵《立像の神格（ヴィシュヌ？）》（39120）。2026-12-14にMet Open Access API（objects/39120）で、culture欄『Indonesia (Sumatra)』、period欄『Srivijaya period』、objectDate『8th–9th century』、素材ブロンズ、パブリックドメインを確認。同館は収蔵品を王朝・政体名の時代区分で分類している"
+status: verified
+updated: 2026-12-14
 ---
 
 # シュリーヴィジャヤ美術 / Srivijaya Art
@@ -81,6 +81,15 @@ updated: 2026-09-21
 [チョーラ朝ブロンズ](chola-bronzes.md)・[クメール美術](khmer-art.md)と同型の構造と見た。
 南インドのパッラヴァ・初期チョーラ様式からの影響も本文に記した。
 
+## 時間・空間の照合
+
+メトロポリタン美術館は、ブロンズの《立像の神格（ヴィシュヌ？）》（39120）を、スマトラ産・
+「シュリーヴィジャヤ期」・8〜9世紀と記録する（機関資料、2026-12-14にMet Open Access APIで確認）。
+これで時間（8〜9世紀）、発生地域（スマトラ）、および政体名で造形を括る分類（`period-style`）は確かめた。
+**未確認**: 発生地をパレンバンとする点は上の「The Srivijaya Empire」の記事（二次情報）による。
+Metの記録は島（スマトラ）の水準までで、パレンバンを直接述べない。650年頃・1025年頃・1275年頃という
+範囲も二次情報で、機関資料では確かめていない。
+
 ## ニューヨークでの収蔵
 
 メトロポリタン美術館は、シュリーヴィジャヤ期のブロンズ像《立像の神格（ヴィシュヌ？）》
@@ -102,3 +111,5 @@ updated: 2026-09-21
 - パーラ朝との宗教・文化的つながりの具体的内容（僧侶の往来、写本・図像の伝播経路など）の
   一次資料での確認
 - 帝国の終期（1025年頃 vs 13世紀まで存続とする資料）の食い違いの一次資料での整理
+- 造形の存続を8〜9世紀より広く支える機関・学術資料（Metには12〜13世紀の『Khmer-Shrivijaya style』の像もあるが、本項の範囲に含めるかは未判断）
+- パレンバンを発生地とする点の機関・学術資料での確認

@@ -14,16 +14,13 @@ authority:
   jpsearch: null
   none_reason: null
 time:
-  start: "1213"
-  end: "1323"
-  display: "カーカティーヤ朝（現テランガーナ州）の建築・彫刻活動は、王ルドラ・デーヴァの
-    治下に建てられたとされる千柱寺院（ハナムコンダ）に遡るが、出典間で年代が食い違う
-    （英語版Wikipedia『Thousand Pillar Temple』は本文で1175-1324年建設としながら、
-    infoboxでは1163年完成としており、本調査ではこの矛盾を解消できなかった）。彫刻様式
-    としての最高到達点とされるラーマッパ寺院（パラムペート）は、碑文により1213年
-    （レーチェルラ・ルドラによる建立、1212-1234年建設）と確実に年代づけられるため、
-    こちらを起点として採用した。終期はカーカティーヤ朝の滅亡年（1323年、デリー・
-    スルターン朝による征服）とした"
+  start: "12XX"
+  end: "13XX"
+  display: "メトロポリタン美術館は、テランガーナ産の《ガルダとラクシュミーを伴うヴィシュヌ》を
+    『カーカティーヤ期』・12〜13世紀と記録する。この記録から造形の時代を12〜13世紀とした。
+    英語版Wikipediaの年代（ラーマッパ寺院の建立1213年、千柱寺院は本文1175-1324年・infobox1163年と
+    食い違う、朝の滅亡1323年）は建築の個別年代や政体の年であり、造形の始期・終期を直接述べる
+    機関資料ではないため、年そのものは採らず世紀にとどめた"
 naming:
   self_identified: false
   named_by: null
@@ -33,16 +30,20 @@ naming:
     よる様式区分。当事者（王・彫刻師）自身がこの名で自らの様式を運動として名乗った記録は
     無い"
 claims:
-  - {field: time, source: "https://en.wikipedia.org/wiki/Ramappa_Temple", certainty: scholarly}
-  - {field: originated_in, source: "https://en.wikipedia.org/wiki/Kakatiya_dynasty", certainty: scholarly}
-  - {field: kind, source: "https://www.wikidata.org/wiki/Q108907973", certainty: scholarly}
+  - {field: time, source: "https://www.metmuseum.org/art/collection/search/38143", certainty: scholarly}
+  - {field: originated_in, source: "https://www.metmuseum.org/art/collection/search/38143", certainty: scholarly}
+  - {field: kind, source: "https://www.metmuseum.org/art/collection/search/38143", certainty: scholarly}
 evidence: []
 space:
   - {role: originated_in, target: place/warangal}
-relations: []
+relations:
+  - {type: diffused_to, target: place/new-york-city, certainty: scholarly, source: "https://www.metmuseum.org/art/collection/search/38143"}
 sources:
   - url: "https://www.wikidata.org/wiki/Q108907973"
     kind: authority
+  - url: "https://www.metmuseum.org/art/collection/search/38143"
+    kind: institutional
+    note: "メトロポリタン美術館収蔵《ガルダとラクシュミーを伴うヴィシュヌ》（38143）。2026-12-14にMet Open Access API（objects/38143）で、culture欄『South India (Telangana, Kalyani district)』、period欄『Kakatiya period』、objectDate『12th–13th century』、素材石、パブリックドメインを確認。同館は収蔵品を王朝名の時代区分で分類している"
   - url: "https://en.wikipedia.org/wiki/Kakatiya_dynasty"
     kind: reference
     note: "『Kakatiya dynasty』の項。1163年のアヌマコンダ碑文（ルドラデーヴァ）が
@@ -65,8 +66,8 @@ sources:
       ガジャ・ヴィヤーラ（神話上の生物）の持ち送り像や、繊細な彫り・官能的な姿態・
       引き伸ばされた身体と頭部を特徴とする女性像マダニカーを『カーカティーヤ美術の
       傑作』と記す。2021年にUNESCO世界遺産に登録されたと記す"
-status: draft
-updated: 2026-09-16
+status: verified
+updated: 2026-12-14
 ---
 
 # カーカティーヤ美術 / Kakatiya Art
@@ -87,13 +88,11 @@ updated: 2026-09-16
 
 ## 時間の判定
 
-出典間で最古の建造物の年代に矛盾がある。「Thousand Pillar Temple」の項は本文で
-1175-1324年の建設としながら、infoboxでは1163年完成と記しており、本調査ではこの
-矛盾を解消できなかった。一方、ラーマッパ寺院は碑文により1213年と確実に年代づけられ、
-かつ「カーカティーヤ美術の傑作」と明示的に評される彫刻的到達点でもあるため、本
-エンティティの起点にはこちらを採用した。この選択により、千柱寺院がより早い時期の
-カーカティーヤ美術の例である可能性を過小評価している——**未確認**: 千柱寺院の
-正確な建設年代の一次資料（碑文）での確認。
+造形の時代は、メトロポリタン美術館の「カーカティーヤ期・12〜13世紀」という記録に従い`12XX`〜`13XX`とした
+（下の「時間・空間の照合」）。建築の個別年代には出典間で矛盾がある。「Thousand Pillar Temple」の項は
+本文で1175-1324年の建設としながら、infoboxでは1163年完成と記す。ラーマッパ寺院は碑文により1213年と
+年代づけられると「Ramappa Temple」の項は記す。これらは二次情報であり、造形の始期・終期を直接述べる
+機関資料ではないため年そのものは採らなかった。**未確認**: 千柱寺院の正確な建設年代の一次資料（碑文）での確認。
 
 ## kind の判定
 
@@ -102,15 +101,18 @@ updated: 2026-09-16
 彫刻師が同じ様式語彙を発展させ続けた点を、[ホイサラ美術](hoysala-art.md)と同型の
 構造と見た。
 
-## 空間的接続の判定
+## 時間・空間の照合
 
-大英博物館・メトロポリタン美術館のオンラインコレクションを検索したが、カーカティーヤ朝
-彫刻に特定できる収蔵品を確認できなかった（メトロポリタン美術館へのWebFetchは429エラーで
-継続的に失敗し、大英博物館へのWebFetchは403エラーで継続的に失敗したため、検索エンジン
-経由の間接的な確認にとどまる）。ラーマッパ寺院・千柱寺院とも建造物自体が現地に残る
-石造彫刻であり、[ホイサラ美術](hoysala-art.md)のような可搬性の高いブロンズ像・小型彫刻
-の収蔵記録は見つからなかった。よって`relations`に`diffused_to`は張らず、
-`config/cross-region-reviews.yaml`に「文化圏をまたぐ接続の記録なし」として記録した。
+メトロポリタン美術館は、石造の《ガルダとラクシュミーを伴うヴィシュヌ》（38143）を、
+テランガーナ（カリヤーニ地区）産・「カーカティーヤ期」・12〜13世紀と記録する（機関資料、
+2026-12-14にMet Open Access APIで確認）。時間（12〜13世紀）、発生地域（テランガーナ）、
+および王朝名で造形を括る分類（`period-style`）はこの記録で確かめた。同館は可搬の石造像として
+収蔵しており、[ニューヨーク](../places/new-york-city.md)への`diffused_to`を張った。
+**未確認**: 発生地をワランガルとする点は英語版Wikipedia（参考資料）による。Metの記録は
+州（テランガーナ）の水準までで、ワランガルを直接述べない。ラーマッパ寺院・千柱寺院の建立年
+（1213年、1163年・1175-1324年）もMetでは確かめていない。
+
+大英博物館のオンラインコレクションは2026-09-16の調査時に403で確認できていない。
 
 ## 未着手
 
@@ -118,5 +120,7 @@ updated: 2026-09-16
   立てるかどうか
 - ラーマッパ寺院・千柱寺院を work/place エンティティとして個別に立てるかどうか
 - 千柱寺院の正確な建設年代（碑文）の一次資料での確認
+- ワランガルを発生地とする点の機関・学術資料での確認
+- 大英博物館の収蔵品の確認
 - カーカティーヤ朝滅亡後の彫刻師・工房の行方（ヴィジャヤナガル朝への継承など）の
   一次資料での確認
