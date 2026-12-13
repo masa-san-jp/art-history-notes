@@ -3541,7 +3541,7 @@
     },
     "movement/kakatiya-art": {
       "completed": true,
-      "content_sha256": "61da2675f5391f6a6a7555a9434dcd15a3a04dd56f83dc352953d5ee72095d00",
+      "content_sha256": "33ff152c572f64a94b146a59f90dd56627243e72437ecbb71dc731b5e4b660d1",
       "history": [
         {
           "accepted": true,
@@ -3562,7 +3562,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": [
         {
           "evidence": "繊細な彫り・官能的な姿態を特徴とする女性像",
@@ -3572,6 +3572,7 @@
             "https://en.wikipedia.org/wiki/Kakatiya_dynasty",
             "https://en.wikipedia.org/wiki/Ramappa_Temple",
             "https://en.wikipedia.org/wiki/Thousand_Pillar_Temple",
+            "https://www.metmuseum.org/art/collection/search/38143",
             "https://www.wikidata.org/wiki/Q108907973"
           ]
         }
@@ -6178,7 +6179,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": [
         {
           "evidence": "東南アジア独自の要素を融合させた鋳造技術",
@@ -6423,7 +6424,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "aecc554e9e4e0fdc87c17b6831198a307dca1f2c",
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": [
         {
           "evidence": "embroidered and decorative tribal textile",

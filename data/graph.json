@@ -9643,9 +9643,9 @@
         "none_reason": null
       },
       "time": {
-        "start": "1213",
-        "end": "1323",
-        "display": "カーカティーヤ朝（現テランガーナ州）の建築・彫刻活動は、王ルドラ・デーヴァの 治下に建てられたとされる千柱寺院（ハナムコンダ）に遡るが、出典間で年代が食い違う （英語版Wikipedia『Thousand Pillar Temple』は本文で1175-1324年建設としながら、 infoboxでは1163年完成としており、本調査ではこの矛盾を解消できなかった）。彫刻様式 としての最高到達点とされるラーマッパ寺院（パラムペート）は、碑文により1213年 （レーチェルラ・ルドラによる建立、1212-1234年建設）と確実に年代づけられるため、 こちらを起点として採用した。終期はカーカティーヤ朝の滅亡年（1323年、デリー・ スルターン朝による征服）とした"
+        "start": "12XX",
+        "end": "13XX",
+        "display": "メトロポリタン美術館は、テランガーナ産の《ガルダとラクシュミーを伴うヴィシュヌ》を 『カーカティーヤ期』・12〜13世紀と記録する。この記録から造形の時代を12〜13世紀とした。 英語版Wikipediaの年代（ラーマッパ寺院の建立1213年、千柱寺院は本文1175-1324年・infobox1163年と 食い違う、朝の滅亡1323年）は建築の個別年代や政体の年であり、造形の始期・終期を直接述べる 機関資料ではないため、年そのものは採らず世紀にとどめた"
       },
       "naming": {
         "self_identified": false,
@@ -9657,17 +9657,17 @@
       "claims": [
         {
           "field": "time",
-          "source": "https://en.wikipedia.org/wiki/Ramappa_Temple",
+          "source": "https://www.metmuseum.org/art/collection/search/38143",
           "certainty": "scholarly"
         },
         {
           "field": "originated_in",
-          "source": "https://en.wikipedia.org/wiki/Kakatiya_dynasty",
+          "source": "https://www.metmuseum.org/art/collection/search/38143",
           "certainty": "scholarly"
         },
         {
           "field": "kind",
-          "source": "https://www.wikidata.org/wiki/Q108907973",
+          "source": "https://www.metmuseum.org/art/collection/search/38143",
           "certainty": "scholarly"
         }
       ],
@@ -9678,11 +9678,23 @@
           "target": "place/warangal"
         }
       ],
-      "relations": [],
+      "relations": [
+        {
+          "type": "diffused_to",
+          "target": "place/new-york-city",
+          "certainty": "scholarly",
+          "source": "https://www.metmuseum.org/art/collection/search/38143"
+        }
+      ],
       "sources": [
         {
           "url": "https://www.wikidata.org/wiki/Q108907973",
           "kind": "authority"
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/38143",
+          "kind": "institutional",
+          "note": "メトロポリタン美術館収蔵《ガルダとラクシュミーを伴うヴィシュヌ》（38143）。2026-12-14にMet Open Access API（objects/38143）で、culture欄『South India (Telangana, Kalyani district)』、period欄『Kakatiya period』、objectDate『12th–13th century』、素材石、パブリックドメインを確認。同館は収蔵品を王朝名の時代区分で分類している"
         },
         {
           "url": "https://en.wikipedia.org/wiki/Kakatiya_dynasty",
@@ -9700,8 +9712,8 @@
           "note": "『Ramappa Temple』の項。碑文により1213年、レーチェルラ・ルドラ・レッディによる 建立（1212-1234年建設、設計者ラーマッパ）と記す。約600体の舞踊関連彫刻を有し、 ガジャ・ヴィヤーラ（神話上の生物）の持ち送り像や、繊細な彫り・官能的な姿態・ 引き伸ばされた身体と頭部を特徴とする女性像マダニカーを『カーカティーヤ美術の 傑作』と記す。2021年にUNESCO世界遺産に登録されたと記す"
         }
       ],
-      "status": "draft",
-      "updated": "2026-09-16",
+      "status": "verified",
+      "updated": "2026-12-14",
       "path": "entities/movements/kakatiya-art.md"
     },
     "movement/kalighat-painting": {
@@ -18019,9 +18031,9 @@
         "none_reason": null
       },
       "time": {
-        "start": "0650",
-        "end": "1025~",
-        "display": "西暦650年頃から1025年頃までの海上交易帝国シュリーヴィジャヤの存続期間を範囲とした。 帝国自体はその後も13世紀まで存続したとする資料もあるが、勢力の実質的な最盛期を650-1025年と する記述に従った"
+        "start": "07XX",
+        "end": "08XX",
+        "display": "メトロポリタン美術館は、スマトラ産のブロンズ像を『シュリーヴィジャヤ期』・8〜9世紀と記録する。 機関資料で確かめられた範囲はこの8〜9世紀（07XX〜08XX）に限る。二次資料の650〜1025年頃・ 650〜1275年頃（帝国の存続期間）は機関資料で確かめていないため範囲に採らず、本文に二次情報として残した。 そのため造形の実際の存続はこの範囲より長かった可能性がある"
       },
       "naming": {
         "self_identified": false,
@@ -18033,17 +18045,17 @@
       "claims": [
         {
           "field": "time",
-          "source": "https://countryreports.org/articles/the-srivijaya-empire-maritime-sovereign-of-southeast-asia",
+          "source": "https://www.metmuseum.org/art/collection/search/39120",
           "certainty": "scholarly"
         },
         {
           "field": "originated_in",
-          "source": "https://countryreports.org/articles/the-srivijaya-empire-maritime-sovereign-of-southeast-asia",
+          "source": "https://www.metmuseum.org/art/collection/search/39120",
           "certainty": "scholarly"
         },
         {
           "field": "kind",
-          "source": "https://www.hdasianart.com/blogs/news/indonesian-buddhist-sculpture-majapahit-srivijaya-legacy",
+          "source": "https://www.metmuseum.org/art/collection/search/39120",
           "certainty": "scholarly"
         }
       ],
@@ -18091,11 +18103,11 @@
         {
           "url": "https://www.metmuseum.org/art/collection/search/39120",
           "kind": "institutional",
-          "note": "メトロポリタン美術館収蔵《立像の神格（ヴィシュヌ？）》（インドネシア、スマトラ、 シュリーヴィジャヤ期）"
+          "note": "メトロポリタン美術館収蔵《立像の神格（ヴィシュヌ？）》（39120）。2026-12-14にMet Open Access API（objects/39120）で、culture欄『Indonesia (Sumatra)』、period欄『Srivijaya period』、objectDate『8th–9th century』、素材ブロンズ、パブリックドメインを確認。同館は収蔵品を王朝・政体名の時代区分で分類している"
         }
       ],
-      "status": "draft",
-      "updated": "2026-09-21",
+      "status": "verified",
+      "updated": "2026-12-14",
       "path": "entities/movements/srivijaya-art.md"
     },
     "movement/stroganov-school": {
@@ -18640,9 +18652,9 @@
         "none_reason": null
       },
       "time": {
-        "start": "178X",
-        "end": "..",
-        "display": "刺繍の技法自体はより古い時代に遡るとされ、15世紀にはカスティーリャの使節ルイ・ ゴンサレス・デ・クラビホがティムール朝の宮廷でこれに先行する刺繍を記録している。ただし 現存する作例は繊細さゆえに極めて少なく、確認できる最古のものは18世紀末〜19世紀初頭。 今日も刺繍として継続する（アメリカでも収集・展示の対象になっている）"
+        "start": "17XX",
+        "end": "20XX",
+        "display": "クリーブランド美術館はブハラ産のスザニを1700年代（1940.598）、c.1800（1918.22）、1800〜1850年（2016.89）と 記録し、メトロポリタン美術館はブハラ・ウズベキスタン産のコレクションを16〜20世紀に及ぶと記す。 機関資料の作例が確かめられる範囲として始期を18世紀（17XX）、終期を20世紀（20XX）とした。 英語版Wikipediaの『確認できる最古は18世紀末〜19世紀初頭』（178X）は機関資料の1700年代の幅に収まるが 年代の絞り込みは採らず、15世紀のクラビホの記録（刺繍の先行例）も機関資料では確かめていないため範囲に入れなかった"
       },
       "naming": {
         "self_identified": true,
@@ -18654,7 +18666,7 @@
       "claims": [
         {
           "field": "time",
-          "source": "https://en.wikipedia.org/wiki/Suzani_(textile)",
+          "source": "https://clevelandart.org/art/1940.598",
           "certainty": "scholarly"
         },
         {
@@ -18664,7 +18676,7 @@
         },
         {
           "field": "kind",
-          "source": "https://en.wikipedia.org/wiki/Suzani_(textile)",
+          "source": "https://clevelandart.org/art/2016.89",
           "certainty": "scholarly"
         }
       ],
@@ -18709,8 +18721,8 @@
           "note": "同館『Suzani with floral sprays』（2016.89、1800〜1850年、シャフリサブス）。解説は、スザニがペルシア語・タジク語で針を意味するsuzanに由来し、母と娘が刺繍して婚礼の場で飾った嫁入り道具だったと記す。2026-12-09にopenaccess-api.clevelandart.orgで取得"
         }
       ],
-      "status": "draft",
-      "updated": "2026-12-09",
+      "status": "verified",
+      "updated": "2026-12-14",
       "path": "entities/movements/suzani.md"
     },
     "movement/symbolism": {
@@ -79706,6 +79718,13 @@
     },
     {
       "from": "movement/kakatiya-art",
+      "type": "diffused_to",
+      "to": "place/new-york-city",
+      "certainty": "scholarly",
+      "source": "https://www.metmuseum.org/art/collection/search/38143"
+    },
+    {
+      "from": "movement/kakatiya-art",
       "type": "originated_in",
       "to": "place/warangal"
     },
@@ -96998,6 +97017,12 @@
       "from": "movement/zhe-school",
       "type": "influenced",
       "to": "movement/joseon-genre-painting",
+      "derived": true
+    },
+    {
+      "from": "place/new-york-city",
+      "type": "received",
+      "to": "movement/kakatiya-art",
       "derived": true
     },
     {
