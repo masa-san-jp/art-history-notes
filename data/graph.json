@@ -5978,9 +5978,9 @@
         "none_reason": "この様式区分全体を指すWikidata項目は検索で特定できなかった。代表建築 緑のモスクの項目（Q1549086）は別途sourcesに記載した"
       },
       "time": {
-        "start": "1419",
-        "end": "1453~",
-        "display": "代表例の緑のモスクは1419-1424年、スルターン、メフメト1世の発注で建立された。 終期は1453年、オスマン帝国によるコンスタンティノープル征服・遷都を目安とした"
+        "start": "13XX",
+        "end": "14XX",
+        "display": "ユネスコ世界遺産の登録情報（whc.unesco.org/en/list/1452）は、ブルサがオスマン帝国最初の首都として14世紀初頭に成立し、都市計画の方法が15世紀半ばまで発展したと記す。機関資料で確かめられた範囲はこの14世紀初頭〜15世紀半ば（13XX〜14XX）に限る。二次資料の緑のモスクの1419-1424年と1453年という終期は機関資料で確かめていないため範囲に採らず、本文に二次情報として残した"
       },
       "naming": {
         "self_identified": false,
@@ -5992,17 +5992,17 @@
       "claims": [
         {
           "field": "time",
-          "source": "https://en.wikipedia.org/wiki/Green_Mosque,_Bursa",
+          "source": "https://whc.unesco.org/en/list/1452/",
           "certainty": "scholarly"
         },
         {
           "field": "originated_in",
-          "source": "https://en.wikipedia.org/wiki/Green_Mosque,_Bursa",
+          "source": "https://whc.unesco.org/en/list/1452/",
           "certainty": "scholarly"
         },
         {
           "field": "kind",
-          "source": "https://en.wikipedia.org/wiki/Green_Mosque,_Bursa",
+          "source": "https://whc.unesco.org/en/list/1452/",
           "certainty": "scholarly"
         }
       ],
@@ -6036,10 +6036,15 @@
           "url": "https://en.wikipedia.org/wiki/Ottoman_architecture",
           "kind": "reference",
           "note": "『Ottoman architecture』の項。初期オスマン朝が位置した辺境（ビザンツ帝国との 境界地帯）が、ビザンツ建築や他の古代遺構からの影響を促し、この時期の周辺の テュルク系諸侯国の下でも建築的な実験の例があったと記す"
+        },
+        {
+          "url": "https://whc.unesco.org/en/list/1452/",
+          "kind": "institutional",
+          "note": "ユネスコ世界遺産センターの登録情報『Bursa and Cumalıkızık: the Birth of the Ottoman Empire』。2026-12-18にInternet Archive（web.archive.org/web/2024/）の保存版で確認。ブルサがオスマン帝国最初の首都として14世紀初頭に成立し、スルターンのクッリイェ（モスク・マドラサ・浴場・公共食堂・廟の複合）が都市を形づくり、この方法が15世紀半ばまで発展したと記す。都市の建築と造形の伝統がクッリイェと寄進制度（ワクフ）の文脈で形成されたと記す"
         }
       ],
-      "status": "draft",
-      "updated": "2026-09-21",
+      "status": "verified",
+      "updated": "2026-12-18",
       "path": "entities/movements/early-ottoman-architecture.md"
     },
     "movement/east-javanese-kawi-inscriptions": {
@@ -8417,8 +8422,8 @@
       },
       "time": {
         "start": "08XX",
-        "end": "12XX",
-        "display": "最初の放射性炭素年代測定と遺物の比較に基づき、長らく『9世紀の遺物群』と 要約されてきた。近年の研究はより幅を持たせ、研究者はイグボ・ウクウの活動期を おおよそ9〜12世紀とすることが多いが、個々の埋納物が同時代とは限らないとも 認識されている。本項では従来の9世紀説を起点として採用しつつ、この幅を time.displayに残した"
+        "end": null,
+        "display": "メトロポリタン美術館のHeilbrunn年表は、イグボ・ウクウの金属工芸が早くも9世紀に 栄えていた可能性があるとし、この年代には異論があると記す。機関資料で確かめられた範囲は この9世紀起点（異論あり）に限る。二次資料の9〜12世紀という活動期の幅と終期の12世紀は 機関資料で確かめていないため、終期は不明（null）とした"
       },
       "naming": {
         "self_identified": false,
@@ -8430,17 +8435,17 @@
       "claims": [
         {
           "field": "time",
-          "source": "https://en.wikipedia.org/wiki/Igbo-Ukwu",
+          "source": "https://www.metmuseum.org/toah/hd/igbo/hd_igbo.htm",
           "certainty": "scholarly"
         },
         {
           "field": "originated_in",
-          "source": "https://en.wikipedia.org/wiki/Igbo-Ukwu",
+          "source": "https://www.metmuseum.org/toah/hd/igbo/hd_igbo.htm",
           "certainty": "scholarly"
         },
         {
           "field": "kind",
-          "source": "https://en.wikipedia.org/wiki/Igbo-Ukwu",
+          "source": "https://www.metmuseum.org/toah/hd/igbo/hd_igbo.htm",
           "certainty": "scholarly"
         }
       ],
@@ -8464,10 +8469,15 @@
           "url": "https://en.wikipedia.org/wiki/Igbo-Ukwu",
           "kind": "reference",
           "note": "『Igbo-Ukwu』の項。最初の放射性炭素年代測定と遺物比較に基づき長らく『9世紀の 遺物群』と要約されてきたが、近年の研究者はおおよそ9〜12世紀の活動期とすることが 多く、個々の埋納物が同時代とは限らないと記す。蝋型鋳造により精巧な容器・儀礼具が 作られ、職人は針金・鎖・取っ手・螺旋状の突起には不純銅を鍛造・焼鈍し、鋳造部品には 合金を選んで用いるなど、部位ごとに意図的な材料選択をしたと記す。この発見により、 ヨーロッパ人接触以前から現ナイジェリア南東部の森林地帯の共同体が高度な工芸生産と 遠距離交易網に参加していたことが示されたと記す。植民地行政期の初期発見の一部 （5点）は現在大英博物館に所蔵され、その他の出土品はナイジェリアの国立コレクション に保存されていると記す"
+        },
+        {
+          "url": "https://www.metmuseum.org/toah/hd/igbo/hd_igbo.htm",
+          "kind": "institutional",
+          "note": "メトロポリタン美術館 Heilbrunn Timeline of Art History の論考『Igbo-Ukwu (ca. 9th Century)』（Alice Apley、2001年10月）。2026-12-18にInternet Archive（web.archive.org/web/2024/）の保存版で本文を確認。イグボ・ウクウの住民の金属工芸が早くも9世紀に栄えた可能性（年代には異論あり）、3遺跡の発掘、蝋型鋳造を含む青銅・含鉛青銅の儀礼具・王権具、住民は現在のイグボの祖先、との記述がある"
         }
       ],
-      "status": "draft",
-      "updated": "2026-09-16",
+      "status": "verified",
+      "updated": "2026-12-18",
       "path": "entities/movements/igbo-ukwu-bronze.md"
     },
     "movement/impressionism": {
@@ -13654,9 +13664,9 @@
         "none_reason": "ナンマドールの巨石建築様式そのものを指すWikidata項目は検索で特定できなかった。 遺跡自体の項目（Q846967）は place/nan-madol の authority として別途登録した"
       },
       "time": {
-        "start": "1200",
-        "end": "1628~",
-        "display": "ウラン系列年代測定により、サウデレウル朝による島全体の政治的統合は西暦1180-1200年 頃に確立したとされる。石造の宮殿・神殿・墓・居住区の建設は1200-1500年に及ぶとする資料と、 13〜17世紀に及ぶとする資料がある。サウデレウル朝の都としての機能は1628年頃までとされる"
+        "start": "12XX",
+        "end": "15XX",
+        "display": "ユネスコ世界遺産の登録情報（whc.unesco.org/en/list/1503）は、ナンマドールをサウデレウル朝の儀礼の中心地とし、ポンペイ島の社会が大きく変わった時代を西暦1200-1500年と記す。機関資料で確かめられた範囲はこの1200-1500年（12XX〜15XX）に限る。二次資料の1180-1200年頃の統合、13〜17世紀、1628年頃までという範囲は機関資料で確かめていないため範囲に採らず、本文に二次情報として残した"
       },
       "naming": {
         "self_identified": false,
@@ -13668,17 +13678,17 @@
       "claims": [
         {
           "field": "time",
-          "source": "https://www.heritagedaily.com/2020/07/nan-madol-capital-of-the-saudeleur-dynasty/134102",
+          "source": "https://whc.unesco.org/en/list/1503/",
           "certainty": "scholarly"
         },
         {
           "field": "originated_in",
-          "source": "https://www.heritagedaily.com/2020/07/nan-madol-capital-of-the-saudeleur-dynasty/134102",
+          "source": "https://whc.unesco.org/en/list/1503/",
           "certainty": "scholarly"
         },
         {
           "field": "kind",
-          "source": "https://en.wikipedia.org/wiki/Saudeleur_dynasty",
+          "source": "https://whc.unesco.org/en/list/1503/",
           "certainty": "scholarly"
         }
       ],
@@ -13704,10 +13714,15 @@
           "url": "https://en.wikipedia.org/wiki/Saudeleur_dynasty",
           "kind": "reference",
           "note": "サウデレウル朝が12世紀から17世紀初頭まで統治し、ナンマドールを政治・儀礼の中心地に 押し上げたと記す。同朝の都としての機能は1628年頃までとする"
+        },
+        {
+          "url": "https://whc.unesco.org/en/list/1503/",
+          "kind": "institutional",
+          "note": "ユネスコ世界遺産センターの登録情報『Nan Madol: Ceremonial Centre of Eastern Micronesia』。2026-12-18にInternet Archive（web.archive.org/web/2024/）の保存版で確認。ポンペイ島沖の100を超える人工島の玄武岩の巨石構造をサウデレウル朝の儀礼の中心地とし、1200-1500 CEに定住と社会組織が大きく変わった時代と記す。柱状玄武岩を島内の採石場から運び、header-stretcher技法で積んだと記す"
         }
       ],
-      "status": "draft",
-      "updated": "2026-09-16",
+      "status": "verified",
+      "updated": "2026-12-18",
       "path": "entities/movements/nan-madol-architecture.md"
     },
     "movement/nanga": {
