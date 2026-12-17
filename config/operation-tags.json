@@ -2308,7 +2308,7 @@
     },
     "movement/early-ottoman-architecture": {
       "completed": true,
-      "content_sha256": "1566ea3f40e7e9d014220752f6ddc161fdb20d6d6b28d531524a4418b4c81180",
+      "content_sha256": "8262be3a3a75bbbb80b9997f8f9f9813b00d432043f337b3ac3f7373c0aed4ee",
       "history": [
         {
           "accepted": true,
@@ -2329,7 +2329,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": [
         {
           "evidence": "内部の緑・青のタイル装飾",
@@ -2338,6 +2338,7 @@
           "source_refs": [
             "https://en.wikipedia.org/wiki/Green_Mosque,_Bursa",
             "https://en.wikipedia.org/wiki/Ottoman_architecture",
+            "https://whc.unesco.org/en/list/1452/",
             "https://www.wikidata.org/wiki/Q1549086"
           ]
         }
@@ -3002,7 +3003,7 @@
     },
     "movement/igbo-ukwu-bronze": {
       "completed": true,
-      "content_sha256": "e076f0e513b40bd3e8c16427b0fd8205ead67ac81d4f2c1a5b6ce5c149dbb228",
+      "content_sha256": "a28595c60dc4ccd9a8072888153517139107deb8894e45625472a868893c9dbc",
       "history": [
         {
           "accepted": true,
@@ -3023,14 +3024,15 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": [
         {
           "evidence": "蝋型鋳造による精巧な儀礼用容器・王権具",
           "operation_id": "mold",
           "source_locator": "entities/movements/igbo-ukwu-bronze.md#定義と範囲",
           "source_refs": [
-            "https://en.wikipedia.org/wiki/Igbo-Ukwu"
+            "https://en.wikipedia.org/wiki/Igbo-Ukwu",
+            "https://www.metmuseum.org/toah/hd/igbo/hd_igbo.htm"
           ]
         }
       ]
@@ -5038,7 +5040,7 @@
     },
     "movement/nan-madol-architecture": {
       "completed": true,
-      "content_sha256": "e0376ea5e844e8addeaebae7377d24f22c6ca417d9995b769e9201320464cb4d",
+      "content_sha256": "5bb8337c185ab5a6684ca967d667074ee60384295710bc4478fadd5e98c15965",
       "history": [
         {
           "accepted": true,
@@ -5059,7 +5061,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": [
         {
           "evidence": "目地を使わず積み上げられた玄武岩の柱状節理・玉石・サンゴ礫を用いる巨石建築様式",
@@ -5067,6 +5069,7 @@
           "source_locator": "entities/movements/nan-madol-architecture.md#定義と範囲",
           "source_refs": [
             "https://en.wikipedia.org/wiki/Saudeleur_dynasty",
+            "https://whc.unesco.org/en/list/1503/",
             "https://www.heritagedaily.com/2020/07/nan-madol-capital-of-the-saudeleur-dynasty/134102",
             "https://www.wikidata.org/wiki/Q846967"
           ]

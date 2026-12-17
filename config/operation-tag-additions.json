@@ -323,7 +323,7 @@
     },
     "movement/igbo-ukwu-bronze": {
       "completed": true,
-      "content_sha256": "e076f0e513b40bd3e8c16427b0fd8205ead67ac81d4f2c1a5b6ce5c149dbb228",
+      "content_sha256": "a28595c60dc4ccd9a8072888153517139107deb8894e45625472a868893c9dbc",
       "history": [
         {
           "accepted": true,
@@ -332,7 +332,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "3c2b53d487cd5afdcf3bdc46e03bc00697cfe683",
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": []
     },
     "movement/kamasan-painting": {

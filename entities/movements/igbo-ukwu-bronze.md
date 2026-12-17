@@ -17,12 +17,11 @@ authority:
     Wikidata項目は検索で特定できなかった"
 time:
   start: "08XX"
-  end: "12XX"
-  display: "最初の放射性炭素年代測定と遺物の比較に基づき、長らく『9世紀の遺物群』と
-    要約されてきた。近年の研究はより幅を持たせ、研究者はイグボ・ウクウの活動期を
-    おおよそ9〜12世紀とすることが多いが、個々の埋納物が同時代とは限らないとも
-    認識されている。本項では従来の9世紀説を起点として採用しつつ、この幅を
-    time.displayに残した"
+  end: null
+  display: "メトロポリタン美術館のHeilbrunn年表は、イグボ・ウクウの金属工芸が早くも9世紀に
+    栄えていた可能性があるとし、この年代には異論があると記す。機関資料で確かめられた範囲は
+    この9世紀起点（異論あり）に限る。二次資料の9〜12世紀という活動期の幅と終期の12世紀は
+    機関資料で確かめていないため、終期は不明（null）とした"
 naming:
   self_identified: false
   named_by: null
@@ -31,9 +30,9 @@ naming:
   note: "『イグボ・ウクウ青銅器』は考古遺跡の地名を借りた後代の考古学・美術史記述による
     括り。制作者自身の集団名・様式名としての当事者由来の呼称は記録されていない"
 claims:
-  - {field: time, source: "https://en.wikipedia.org/wiki/Igbo-Ukwu", certainty: scholarly}
-  - {field: originated_in, source: "https://en.wikipedia.org/wiki/Igbo-Ukwu", certainty: scholarly}
-  - {field: kind, source: "https://en.wikipedia.org/wiki/Igbo-Ukwu", certainty: scholarly}
+  - {field: time, source: "https://www.metmuseum.org/toah/hd/igbo/hd_igbo.htm", certainty: scholarly}
+  - {field: originated_in, source: "https://www.metmuseum.org/toah/hd/igbo/hd_igbo.htm", certainty: scholarly}
+  - {field: kind, source: "https://www.metmuseum.org/toah/hd/igbo/hd_igbo.htm", certainty: scholarly}
 evidence: []
 space:
   - {role: originated_in, target: place/igbo-ukwu}
@@ -51,8 +50,11 @@ sources:
       遠距離交易網に参加していたことが示されたと記す。植民地行政期の初期発見の一部
       （5点）は現在大英博物館に所蔵され、その他の出土品はナイジェリアの国立コレクション
       に保存されていると記す"
-status: draft
-updated: 2026-09-16
+  - url: "https://www.metmuseum.org/toah/hd/igbo/hd_igbo.htm"
+    kind: institutional
+    note: "メトロポリタン美術館 Heilbrunn Timeline of Art History の論考『Igbo-Ukwu (ca. 9th Century)』（Alice Apley、2001年10月）。2026-12-18にInternet Archive（web.archive.org/web/2024/）の保存版で本文を確認。イグボ・ウクウの住民の金属工芸が早くも9世紀に栄えた可能性（年代には異論あり）、3遺跡の発掘、蝋型鋳造を含む青銅・含鉛青銅の儀礼具・王権具、住民は現在のイグボの祖先、との記述がある"
+status: verified
+updated: 2026-12-18
 ---
 
 # イグボ・ウクウ青銅器 / Igbo-Ukwu Bronzes
@@ -82,6 +84,17 @@ updated: 2026-09-16
 記録は無い。単一の血縁・工房による継承か、複数世代にわたる慣習かは出土状況からは
 判然としないが、埋納物が同時代とは限らないという学術的な認識を踏まえ、単一の一回性の
 出来事（`self-declared`）としてではなく、後代の括りとして扱った。
+
+## 時間・空間の照合
+
+メトロポリタン美術館のHeilbrunn年表の論考「[Igbo-Ukwu (ca. 9th Century)](https://www.metmuseum.org/toah/hd/igbo/hd_igbo.htm)」
+（機関資料、2026-12-18にInternet Archiveの保存版で確認）は、イグボ・ウクウの住民の金属工芸が
+早くも9世紀に栄えていた可能性があるとし、この年代には異論があるとも記す。発掘された3遺跡から
+数百点の青銅・含鉛青銅の儀礼用容器・王権具が出ており、住民は現在のイグボの祖先と記す。
+これで始期（9世紀、異論あり）と、イグボ・ウクウの遺跡群を発生地とする点は確かめた。括りの名が
+遺跡名であることも、論考の題が同じ地名であることと整合する。
+**未確認**: 9〜12世紀という幅と終期の12世紀は二次情報（Wikipedia）によるもので、機関資料では
+確かめていない。そのため終期は不明（null）とした。
 
 ## ロンドンでの収蔵
 
