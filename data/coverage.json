@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-19",
   "concept_total": 12,
   "method_concept_total": 4,
   "method_to_work_or_movement_edges": 3,
   "movement_total": 181,
   "movement_stub_excluded": 0,
   "by_status": {
-    "draft": 44,
+    "draft": 43,
     "stub": 0,
-    "verified": 137
+    "verified": 138
   },
   "grid": {
     "americas-north": {
@@ -68,7 +68,7 @@
     "europe-west": {
       "19": 9,
       "16": 2,
-      "20": 10,
+      "20": 9,
       "12": 1,
       "18": 2,
       "14": 1,
@@ -130,6 +130,10 @@
       "18": 1,
       "14": 1
     },
+    "origin-multiple": {
+      "20": 1,
+      "15": 1
+    },
     "asia-east-china": {
       "16": 2,
       "17": 1,
@@ -155,13 +159,10 @@
       "20": 1,
       "18": 1,
       "17": 1
-    },
-    "origin-multiple": {
-      "15": 1
     }
   },
   "per_bucket": {
-    "europe-west": 27,
+    "europe-west": 26,
     "europe-east": 14,
     "americas-north": 9,
     "mena": 12,
@@ -181,6 +182,13 @@
     "movement/pala-art"
   ],
   "origin_multiple": [
+    {
+      "id": "movement/computer-art",
+      "regions": [
+        "europe-west",
+        "americas-north"
+      ]
+    },
     {
       "id": "movement/ottoman-miniature",
       "regions": [

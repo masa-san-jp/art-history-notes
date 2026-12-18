@@ -4634,7 +4634,7 @@
       "time": {
         "start": "1965",
         "end": null,
-        "display": "1965年11月、フリーダー・ナケとゲオルク・ニースのシュトゥットガルトでの展示を、確認できる範囲で最初期の公開実践とした。ただし同時多発的な起源を持ち、単一の開始点には代表させられない"
+        "display": "1965年。同年4月にニューヨークのハワード・ワイズ画廊でノルとユレシュの展示、同年にシュトゥットガルトでナケの展示が開かれ、V&Aはいずれも最初期のコンピュータ生成画像の展示とする。同時多発的な起源を持ち、単一の開始点には代表させられない"
       },
       "kind": "retrospective",
       "naming": {
@@ -4647,17 +4647,17 @@
       "claims": [
         {
           "field": "time",
-          "source": "https://en.wikipedia.org/wiki/Frieder_Nake",
+          "source": "https://collections.vam.ac.uk/item/O1284908/",
           "certainty": "scholarly"
         },
         {
           "field": "originated_in",
-          "source": "https://en.wikipedia.org/wiki/Frieder_Nake",
+          "source": "https://collections.vam.ac.uk/item/O1284908/",
           "certainty": "scholarly"
         },
         {
           "field": "kind",
-          "source": "https://www.getty.edu/vow/AATFullDisplay?find=&logic=AND&note=&english=Y&subjectid=300069478",
+          "source": "https://collections.vam.ac.uk/item/O1193785/",
           "certainty": "scholarly"
         }
       ],
@@ -4683,6 +4683,10 @@
         },
         {
           "role": "originated_in",
+          "target": "place/new-york-city"
+        },
+        {
+          "role": "active_in",
           "target": "place/paris"
         },
         {
@@ -4715,6 +4719,16 @@
           "note": "Harold Cohen本人の論考"
         },
         {
+          "url": "https://collections.vam.ac.uk/item/O1284908/",
+          "kind": "institutional",
+          "note": "V&A所蔵、フリーダー・ナケ《Quadrate werden rot》（1966、プロッター画）の記録（V&A公開API、2026-12-19取得）。解説は『Nake was among the first people to exhibit computer drawings as works of art, in Stuttgart in 1965』と記す。月・会場は記さない"
+        },
+        {
+          "url": "https://collections.vam.ac.uk/item/O1193785/",
+          "kind": "institutional",
+          "note": "V&A所蔵、A・マイケル・ノル《Gaussian-Quadratic》（1962〜63、ベル研究所）の記録（V&A公開API、2026-12-19取得）。ノルとベーラ・ユレシュが1965年4月にニューヨークのハワード・ワイズ画廊で展覧会『Computer-Generated Pictures』を開き、『one of the world's first exhibitions of digital imagery』とする。ノル自身の1962年の技術覚書は、生成した画像を『obviously conceived without forethought for their artistic merit』と記す"
+        },
+        {
           "url": "https://en.wikipedia.org/wiki/Frieder_Nake",
           "kind": "reference"
         },
@@ -4737,8 +4751,8 @@
           "note": "UC San Diego Visual Arts学科によるIn Memoriam。学科在籍とProfessor Emeritusの肩書を記す"
         }
       ],
-      "status": "draft",
-      "updated": "2026-09-15",
+      "status": "verified",
+      "updated": "2026-12-19",
       "path": "entities/movements/computer-art.md"
     },
     "movement/conceptual-art": {
@@ -78876,6 +78890,11 @@
     {
       "from": "movement/computer-art",
       "type": "originated_in",
+      "to": "place/new-york-city"
+    },
+    {
+      "from": "movement/computer-art",
+      "type": "active_in",
       "to": "place/paris"
     },
     {
