@@ -321,3 +321,10 @@ reviews:
   sources:
   - https://www.wikidata.org/wiki/Q108907973
   - https://en.wikipedia.org/wiki/Kakatiya_dynasty
+- movement_id: movement/computer-art
+  status: no-documented-cross-region-relation
+  checked: '2026-12-19'
+  note: 2026-12-19時点で、movement→movement relation、movement→placeのdiffused_to、space.active_in、movement→event/orgのexhibited_at→held_at/sited_inの4経路を、当該movementに登録された資料を対象に確認した。V&Aの記録が1965年の展示をシュトゥットガルト（europe-west）とニューヨーク（americas-north）の双方に置くため、起源regionがこの2つにまたがる。ハロルド・コーエンのラホヤ（UCサンディエゴ）での活動は起源regionの一つ（americas-north）の内側にとどまり、パリの活動拠点も同じくeurope-west内である。2つの起源regionの外への文書化された接続は現時点で確認できない。未確認なのは、ナケらとノルらの間の往来・書簡・展示の相互参照であり、同時代の並行から因果関係は推定していない。
+  sources:
+  - https://collections.vam.ac.uk/item/O1284908/
+  - https://senate.universityofcalifornia.edu/_files/inmemoriam/html/HaroldCohen.html

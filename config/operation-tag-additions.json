@@ -200,7 +200,7 @@
     },
     "movement/computer-art": {
       "completed": true,
-      "content_sha256": "8235fdae0e0f74278739381b50adbc935607a3440a32de90da834a04a3cda1c5",
+      "content_sha256": "f5d8d414329ff95d0a117349e35685411eb4e27a5984579138fdaea5d6197572",
       "history": [
         {
           "accepted": true,
@@ -221,13 +221,15 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "3c2b53d487cd5afdcf3bdc46e03bc00697cfe683",
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": [
         {
           "evidence": "1959年に手作業のアルゴリズム的手法「machine imaginaire」を開始し1968年から\nコンピュータを併用",
           "operation_id": "follow-procedure",
           "source_locator": "entities/movements/computer-art.md#定義と範囲",
           "source_refs": [
+            "https://collections.vam.ac.uk/item/O1193785/",
+            "https://collections.vam.ac.uk/item/O1284908/",
             "https://cs.uml.edu/~fredm/courses/91.548-spr04/papers/furtherexploits.pdf",
             "https://en.wikipedia.org/wiki/Frieder_Nake",
             "https://en.wikipedia.org/wiki/Manfred_Mohr",

@@ -7,7 +7,7 @@
     "present-unfinished",
     "impose-constraints"
   ],
-  "base_tags_sha256": "a74cfafee8921abdf8a483315ac4593822877d85a7bde50a774ba2c1bad5ef56",
+  "base_tags_sha256": "cb400688f1c695d71ecdd2df11c538fb630c95a1a3c8370d94d2f0bb3fc2ba55",
   "contract_version": "operation-tag-extension/v1",
   "target_ids": [
     "concept/automatism",

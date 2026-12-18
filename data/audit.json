@@ -5,8 +5,8 @@
     "schema_version": 1,
     "movement_total": 181,
     "counts": {
-      "connected": 135,
-      "reviewed-no-documented-link": 46,
+      "connected": 134,
+      "reviewed-no-documented-link": 47,
       "unreviewed": 0
     },
     "connected": [
@@ -38,7 +38,6 @@
       "movement/champa-art",
       "movement/chola-bronzes",
       "movement/company-painting",
-      "movement/computer-art",
       "movement/conceptual-art",
       "movement/constructivism",
       "movement/cubism",
@@ -152,6 +151,7 @@
       "movement/byzantine-art",
       "movement/coffin-portrait",
       "movement/colonial-limner-painting",
+      "movement/computer-art",
       "movement/dong-ho-painting",
       "movement/expressionism",
       "movement/four-wangs",
@@ -1235,29 +1235,25 @@
       },
       {
         "movement_id": "movement/computer-art",
-        "status": "connected",
+        "status": "reviewed-no-documented-link",
         "origin_regions": [
+          "americas-north",
           "europe-west"
         ],
-        "routes": [
-          {
-            "kind": "active-in-place",
-            "edges": [
-              {
-                "from": "movement/computer-art",
-                "type": "active_in",
-                "to": "place/la-jolla"
-              }
-            ],
-            "destination_regions": [
-              "americas-north"
-            ]
-          }
-        ],
+        "routes": [],
         "reasons": [
-          "1経路で起源region外へ到達"
+          "2026-12-19時点で、movement→movement relation、movement→placeのdiffused_to、space.active_in、movement→event/orgのexhibited_at→held_at/sited_inの4経路を、当該movementに登録された資料を対象に確認した。V&Aの記録が1965年の展示をシュトゥットガルト（europe-west）とニューヨーク（americas-north）の双方に置くため、起源regionがこの2つにまたがる。ハロルド・コーエンのラホヤ（UCサンディエゴ）での活動は起源regionの一つ（americas-north）の内側にとどまり、パリの活動拠点も同じくeurope-west内である。2つの起源regionの外への文書化された接続は現時点で確認できない。未確認なのは、ナケらとノルらの間の往来・書簡・展示の相互参照であり、同時代の並行から因果関係は推定していない。"
         ],
-        "review": null
+        "review": {
+          "movement_id": "movement/computer-art",
+          "status": "no-documented-cross-region-relation",
+          "checked": "2026-12-19",
+          "note": "2026-12-19時点で、movement→movement relation、movement→placeのdiffused_to、space.active_in、movement→event/orgのexhibited_at→held_at/sited_inの4経路を、当該movementに登録された資料を対象に確認した。V&Aの記録が1965年の展示をシュトゥットガルト（europe-west）とニューヨーク（americas-north）の双方に置くため、起源regionがこの2つにまたがる。ハロルド・コーエンのラホヤ（UCサンディエゴ）での活動は起源regionの一つ（americas-north）の内側にとどまり、パリの活動拠点も同じくeurope-west内である。2つの起源regionの外への文書化された接続は現時点で確認できない。未確認なのは、ナケらとノルらの間の往来・書簡・展示の相互参照であり、同時代の並行から因果関係は推定していない。",
+          "sources": [
+            "https://collections.vam.ac.uk/item/O1284908/",
+            "https://senate.universityofcalifornia.edu/_files/inmemoriam/html/HaroldCohen.html"
+          ]
+        }
       },
       {
         "movement_id": "movement/conceptual-art",
