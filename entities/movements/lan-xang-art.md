@@ -16,11 +16,12 @@ authority:
     美術・様式単位の項目ではないため採用しなかった。movement単位のWikidata項目は検索で
     特定できなかった"
 time:
-  start: "1353"
-  end: "1707"
-  display: "英語版Wikipediaはファー・グムによる建国を1353年とし、Wikidataは1354年とする
-    （出典間の1年の差）。1707年、王国が3王国（ルアンパバーン・ヴィエンチャン・
-    チャンパーサック）に分裂した年を終期とした"
+  start: "13XX"
+  end: "15XX"
+  display: "UNESCOは、ルアンパバーンが14世紀から16世紀にかけて強大なラーンサーン王国（百万の象の王国）の
+    首都だったと記す。始期は14世紀を指す13XX、終期は16世紀を指す15XXとした。ファー・グムによる建国
+    1353年（Wikidataは1354年）と、王国が3王国に分裂した1707年は英語版Wikipediaの記述で、機関資料では
+    確かめていない。1560年のヴィエンチャン遷都以後の美術は、本項の機関資料の範囲に含めていない"
 naming:
   self_identified: false
   named_by: null
@@ -29,15 +30,18 @@ naming:
   note: "『ラーンサーン（百万の象の意）』は王国自体の当事者由来の名だが、これを美術movement
     として括る呼称は後代の美術史記述による"
 claims:
-  - {field: time, source: "https://en.wikipedia.org/wiki/Lan_Xang", certainty: scholarly}
-  - {field: originated_in, source: "https://en.wikipedia.org/wiki/Lan_Xang", certainty: scholarly}
-  - {field: kind, source: "https://en.wikipedia.org/wiki/Lan_Xang", certainty: scholarly}
+  - {field: time, source: "https://whc.unesco.org/en/list/479/", certainty: scholarly}
+  - {field: originated_in, source: "https://whc.unesco.org/en/list/479/", certainty: scholarly}
+  - {field: kind, source: "https://whc.unesco.org/en/list/479/", certainty: scholarly}
 evidence: []
 space:
   - {role: originated_in, target: place/luang-prabang}
 relations:
   - {type: influenced_by, target: movement/khmer-art, certainty: scholarly, source: "https://en.wikipedia.org/wiki/Phra_Bang"}
 sources:
+  - url: "https://whc.unesco.org/en/list/479/"
+    kind: institutional
+    note: "UNESCO世界遺産センター「Town of Luang Prabang」（1995年登録）。ムアン・スア、のちシエントーンと呼ばれた町が14〜16世紀に強大なラーンサーン王国の首都となり、富と影響力はシルクロード上の立地に関わり、地域の仏教の中心でもあったと記す。町の名は、カンボジアから贈られた仏像プラバーンに由来すると記す。2026-12-20にWayback（2024版）で本文を確認"
   - url: "https://www.wikidata.org/wiki/Q853477"
     kind: reference
     note: "『Lan Xang』の項。1354-1707年に存続した統一王国とし、東南アジア最大級の王国の
@@ -58,8 +62,8 @@ sources:
       記し、1359年にクメール王が娘婿ファー・グムへ贈り、上座部仏教と王権の正統性の拠り所に
       なったと記す。同項の伝承（セイロン鋳造）は、Lan Xang の項が引くLorrillardにより、16世紀パーリ語
       文献に由来し同時代記録ではないとされる"
-status: draft
-updated: 2026-11-27
+status: verified
+updated: 2026-12-20
 ---
 
 # ラーンサーン美術 / Lan Xang Art
@@ -101,6 +105,14 @@ asia-southeast内であり、域外接続には当たらない。検索した範
 同時代記録ではないとみる。**未確認**: 像そのものの鋳造年代・産地（美術史の鑑定）と、
 寺院建築・写本にまでクメールの影響が及ぶかどうか。クメールとラーンサーンはいずれもasia-southeast
 内であり、域外接続には当たらない。
+
+## 機関資料での照合（2026-12-20）
+
+UNESCOは、ルアンパバーンが14〜16世紀にラーンサーン王国の首都であり、地域の仏教の中心だったと記す。
+この記述に従い、時間を14〜16世紀（`13XX`〜`15XX`）、発生地をルアンパバーンとし、王国の政体に紐づく
+造形の括りとして`period-style`を支える根拠にした。同じ記述は、町の名の由来であるプラバーン仏が
+カンボジアから贈られたと記し、クメール美術との関係を述べる既存の`influenced_by`と矛盾しない。
+**未確認**: 1560年のヴィエンチャン遷都から1707年の分裂までの美術を、機関資料で本項の範囲に含められるか。
 
 ## 未着手
 

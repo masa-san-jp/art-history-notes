@@ -16,10 +16,12 @@ authority:
     であり、美術・様式単位の項目ではないため採用しなかった。movement単位のWikidata項目は
     検索で特定できなかった"
 time:
-  start: "1400"
-  end: "1511"
-  display: "パラメスワラ（イスカンダル・シャー）による建国を1400年頃とする通説を起点とし、
-    1511年のポルトガルによる征服を終期とした"
+  start: "14XX"
+  end: "15XX"
+  display: "UNESCOは、マラッカ（メラカ）の歴史が15世紀のマレー人スルターン朝に始まり、16世紀初めからポルトガル・
+    オランダ期が続くと記す。始期は15世紀を指す14XX、終期は16世紀初めのポルトガル期への移行を指す15XXとした。
+    パラメスワラによる建国1400年頃と1511年のポルトガル征服は英語版Wikipediaの記述で、機関資料では
+    確かめていない"
 naming:
   self_identified: false
   named_by: null
@@ -28,15 +30,18 @@ naming:
   note: "王国名『マラッカ』自体は当事者由来だが、これを美術movementとして括る呼称は後代の
     美術史記述による"
 claims:
-  - {field: time, source: "https://en.wikipedia.org/wiki/Malacca_Sultanate", certainty: scholarly}
-  - {field: originated_in, source: "https://en.wikipedia.org/wiki/Malacca_Sultanate", certainty: scholarly}
-  - {field: kind, source: "https://en.wikipedia.org/wiki/Malacca_Sultanate", certainty: scholarly}
+  - {field: time, source: "https://whc.unesco.org/en/list/1223/", certainty: scholarly}
+  - {field: originated_in, source: "https://whc.unesco.org/en/list/1223/", certainty: scholarly}
+  - {field: kind, source: "https://whc.unesco.org/en/list/1223/", certainty: scholarly}
 evidence: []
 space:
   - {role: originated_in, target: place/malacca}
 relations:
   - {type: influenced_by, target: movement/srivijaya-art, certainty: hypothesis, source: "https://en.wikipedia.org/wiki/Malacca_Sultanate"}
 sources:
+  - url: "https://whc.unesco.org/en/list/1223/"
+    kind: institutional
+    note: "UNESCO世界遺産センター「Melaka and George Town, Historic Cities of the Straits of Malacca」（2008年登録）。メラカが、政府の建物・教会・広場・要塞を通じて、15世紀のマレー人スルターン朝と16世紀初めに始まるポルトガル・オランダ期に由来する歴史の初期段階を示すと記す。2026-12-20にWayback（2024版）で本文を確認"
   - url: "https://www.wikidata.org/wiki/Q46652"
     kind: reference
     note: "『Malacca Sultanate』の項。1400-1511年、マレー半島に存在した国家とする。
@@ -54,8 +59,8 @@ sources:
       征服により王国が滅亡し、アルブケルケが宝石をちりばめた腰掛け・黄金の獅子4体・
       黄金の腕輪（出血を防ぐ魔力があるとされた）などの王家の宝物を接収し、20万クルザード
       余りが王室に還元されたと記す（宝物の最終的な所在は同記事に記載無し）"
-status: draft
-updated: 2026-11-27
+status: verified
+updated: 2026-12-20
 ---
 
 # マラッカ王国美術 / Malacca Sultanate Art
@@ -77,6 +82,14 @@ updated: 2026-11-27
 `period-style`とした。単一の血縁・工房ではなく、マラッカ王国という政体の存続期間
 （1400-1511年）を通じて、複数世代の王・職人が王宮建築・宮廷儀礼・文学を発展させ続けた点を、
 [ラーンサーン美術](lan-xang-art.md)・[チャンパ美術](champa-art.md)と同型の構造と見た。
+
+## 機関資料での照合（2026-12-20）
+
+UNESCOは、メラカが15世紀のマレー人スルターン朝に始まる歴史を持ち、16世紀初めからポルトガル期が
+続くと記す。これに従い、時間を15〜16世紀初め（`14XX`〜`15XX`）、発生地をマラッカとし、王国の存続期間に
+紐づく造形の括りとして`period-style`を支える根拠にした。1400年頃と1511年は世紀に丸めた。
+**未確認**: マラッカ王国期に制作された作品・建造物の現存例を挙げる機関資料。UNESCOが述べるのは
+都市の歴史であり、王宮建築の遺構や工芸品は取得した範囲で確認できていない。
 
 ## 空間的接続の判定
 

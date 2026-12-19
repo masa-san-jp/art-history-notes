@@ -7425,9 +7425,9 @@
         "none_reason": null
       },
       "time": {
-        "start": "1407",
-        "end": "1573",
-        "display": "グジャラートのムザッファル朝は1407年頃、デリー・スルターン朝の衰退期に成立した。 1411年、建国者の孫アフマド・シャーがサバルマティー川沿いに新都アフマダーバードを建設した。 王朝は1573年、ムガル帝国のアクバルによる征服まで独立を保った"
+        "start": "14XX",
+        "end": "15XX",
+        "display": "UNESCOは、アフマダーバードを15世紀にスルターン・アフマド・シャーが創建した都とし、スルターン朝期の建築遺産が残ると記す。 チャンパーネール・パーヴァガドについては、1484年にグジャラートのテュルク系支配者が山城を攻略し、 マフムード・ベガダが都としてから1536年に放棄されるまで首都だったと記す。始期は15世紀を指す14XX、 終期は16世紀を指す15XXとした。ムザッファル朝の成立1407年頃・アフマダーバード建設1411年・ムガル帝国の 征服1573年はWikipediaと19世紀末〜20世紀初頭の研究書の記述で、端点の定義が資料間で食い違う"
       },
       "naming": {
         "self_identified": false,
@@ -7439,17 +7439,17 @@
       "claims": [
         {
           "field": "time",
-          "source": "https://en.wikipedia.org/wiki/Gujarat_Sultanate",
+          "source": "https://whc.unesco.org/en/list/1101/",
           "certainty": "scholarly"
         },
         {
           "field": "originated_in",
-          "source": "https://en.wikipedia.org/wiki/Gujarat_Sultanate",
+          "source": "https://whc.unesco.org/en/list/1551/",
           "certainty": "scholarly"
         },
         {
           "field": "kind",
-          "source": "https://en.wikipedia.org/wiki/Indo-Islamic_architecture",
+          "source": "https://whc.unesco.org/en/list/1551/",
           "certainty": "scholarly"
         }
       ],
@@ -7467,6 +7467,16 @@
           "kind": "authority"
         },
         {
+          "url": "https://whc.unesco.org/en/list/1551/",
+          "kind": "institutional",
+          "note": "UNESCO世界遺産センター「Historic City of Ahmadabad」（2017年登録）。城壁都市アフマダーバードを、スルターン・アフマド・シャーが15世紀にサバルマティー川東岸に創建したとし、バドラ城塞・城壁・城門・多数のモスクと墓廟にスルターン朝期の建築遺産が残ると記す。2026-12-20にWayback（2024版）で本文を確認"
+        },
+        {
+          "url": "https://whc.unesco.org/en/list/1101/",
+          "kind": "institutional",
+          "note": "UNESCO世界遺産センター「Champaner-Pavagadh Archaeological Park」（2004年登録）。1484年にグジャラートのテュルク系支配者が山城を攻略し、スルターン・マフムード・ベガダが都としたことで最も重要な歴史段階が始まり、チャンパーネールが1536年の放棄までグジャラートの首都だったと記す。「完全で変化の無い、ムガル以前のイスラーム都市として唯一」とも記す。2026-12-20にWayback（2024版）で本文を確認"
+        },
+        {
           "url": "https://en.wikipedia.org/wiki/Gujarat_Sultanate",
           "kind": "reference",
           "note": "『Gujarat Sultanate』の項。1407年頃の成立、1411年のアフマダーバード建設、 1573年のムガル帝国による征服までの独立期間を記す"
@@ -7477,8 +7487,8 @@
           "note": "『Indo-Islamic architecture』の項。グジャラートの様式が、精緻なミフラーブ・ ミナレット、ジャーリー（透かし彫りの石格子）、チャットリー（丸屋根の四阿）など、後の ムガル建築の要素の多くを先取りしていたと記す"
         }
       ],
-      "status": "draft",
-      "updated": "2026-09-16",
+      "status": "verified",
+      "updated": "2026-12-20",
       "path": "entities/movements/gujarat-sultanate-architecture.md"
     },
     "movement/gutai": {
@@ -11003,9 +11013,9 @@
         "none_reason": "Wikidataの『Lan Xang』（Q853477）は王国（政体）そのものを指す項目であり、 美術・様式単位の項目ではないため採用しなかった。movement単位のWikidata項目は検索で 特定できなかった"
       },
       "time": {
-        "start": "1353",
-        "end": "1707",
-        "display": "英語版Wikipediaはファー・グムによる建国を1353年とし、Wikidataは1354年とする （出典間の1年の差）。1707年、王国が3王国（ルアンパバーン・ヴィエンチャン・ チャンパーサック）に分裂した年を終期とした"
+        "start": "13XX",
+        "end": "15XX",
+        "display": "UNESCOは、ルアンパバーンが14世紀から16世紀にかけて強大なラーンサーン王国（百万の象の王国）の 首都だったと記す。始期は14世紀を指す13XX、終期は16世紀を指す15XXとした。ファー・グムによる建国 1353年（Wikidataは1354年）と、王国が3王国に分裂した1707年は英語版Wikipediaの記述で、機関資料では 確かめていない。1560年のヴィエンチャン遷都以後の美術は、本項の機関資料の範囲に含めていない"
       },
       "naming": {
         "self_identified": false,
@@ -11017,17 +11027,17 @@
       "claims": [
         {
           "field": "time",
-          "source": "https://en.wikipedia.org/wiki/Lan_Xang",
+          "source": "https://whc.unesco.org/en/list/479/",
           "certainty": "scholarly"
         },
         {
           "field": "originated_in",
-          "source": "https://en.wikipedia.org/wiki/Lan_Xang",
+          "source": "https://whc.unesco.org/en/list/479/",
           "certainty": "scholarly"
         },
         {
           "field": "kind",
-          "source": "https://en.wikipedia.org/wiki/Lan_Xang",
+          "source": "https://whc.unesco.org/en/list/479/",
           "certainty": "scholarly"
         }
       ],
@@ -11048,6 +11058,11 @@
       ],
       "sources": [
         {
+          "url": "https://whc.unesco.org/en/list/479/",
+          "kind": "institutional",
+          "note": "UNESCO世界遺産センター「Town of Luang Prabang」（1995年登録）。ムアン・スア、のちシエントーンと呼ばれた町が14〜16世紀に強大なラーンサーン王国の首都となり、富と影響力はシルクロード上の立地に関わり、地域の仏教の中心でもあったと記す。町の名は、カンボジアから贈られた仏像プラバーンに由来すると記す。2026-12-20にWayback（2024版）で本文を確認"
+        },
+        {
           "url": "https://www.wikidata.org/wiki/Q853477",
           "kind": "reference",
           "note": "『Lan Xang』の項。1354-1707年に存続した統一王国とし、東南アジア最大級の王国の 一つと記す。都は1354-1560年ルアンパバーン、1560-1707年ヴィエンチャンと記す。 movement単位の項目ではない点はauthority.none_reasonに記載した"
@@ -11063,8 +11078,8 @@
           "note": "『Phra Bang』の項（2026-11-27取得、MediaWiki API）。像の特徴は後代のクメール起源を示唆すると 記し、1359年にクメール王が娘婿ファー・グムへ贈り、上座部仏教と王権の正統性の拠り所に なったと記す。同項の伝承（セイロン鋳造）は、Lan Xang の項が引くLorrillardにより、16世紀パーリ語 文献に由来し同時代記録ではないとされる"
         }
       ],
-      "status": "draft",
-      "updated": "2026-11-27",
+      "status": "verified",
+      "updated": "2026-12-20",
       "path": "entities/movements/lan-xang-art.md"
     },
     "movement/lapita-pottery": {
@@ -11623,9 +11638,9 @@
         "none_reason": "Wikidataの『Malacca Sultanate』（Q46652）は王国（政体）そのものを指す項目 であり、美術・様式単位の項目ではないため採用しなかった。movement単位のWikidata項目は 検索で特定できなかった"
       },
       "time": {
-        "start": "1400",
-        "end": "1511",
-        "display": "パラメスワラ（イスカンダル・シャー）による建国を1400年頃とする通説を起点とし、 1511年のポルトガルによる征服を終期とした"
+        "start": "14XX",
+        "end": "15XX",
+        "display": "UNESCOは、マラッカ（メラカ）の歴史が15世紀のマレー人スルターン朝に始まり、16世紀初めからポルトガル・ オランダ期が続くと記す。始期は15世紀を指す14XX、終期は16世紀初めのポルトガル期への移行を指す15XXとした。 パラメスワラによる建国1400年頃と1511年のポルトガル征服は英語版Wikipediaの記述で、機関資料では 確かめていない"
       },
       "naming": {
         "self_identified": false,
@@ -11637,17 +11652,17 @@
       "claims": [
         {
           "field": "time",
-          "source": "https://en.wikipedia.org/wiki/Malacca_Sultanate",
+          "source": "https://whc.unesco.org/en/list/1223/",
           "certainty": "scholarly"
         },
         {
           "field": "originated_in",
-          "source": "https://en.wikipedia.org/wiki/Malacca_Sultanate",
+          "source": "https://whc.unesco.org/en/list/1223/",
           "certainty": "scholarly"
         },
         {
           "field": "kind",
-          "source": "https://en.wikipedia.org/wiki/Malacca_Sultanate",
+          "source": "https://whc.unesco.org/en/list/1223/",
           "certainty": "scholarly"
         }
       ],
@@ -11668,6 +11683,11 @@
       ],
       "sources": [
         {
+          "url": "https://whc.unesco.org/en/list/1223/",
+          "kind": "institutional",
+          "note": "UNESCO世界遺産センター「Melaka and George Town, Historic Cities of the Straits of Malacca」（2008年登録）。メラカが、政府の建物・教会・広場・要塞を通じて、15世紀のマレー人スルターン朝と16世紀初めに始まるポルトガル・オランダ期に由来する歴史の初期段階を示すと記す。2026-12-20にWayback（2024版）で本文を確認"
+        },
+        {
           "url": "https://www.wikidata.org/wiki/Q46652",
           "kind": "reference",
           "note": "『Malacca Sultanate』の項。1400-1511年、マレー半島に存在した国家とする。 movement単位の項目ではない点はauthority.none_reasonに記載した"
@@ -11678,8 +11698,8 @@
           "note": "『Malacca Sultanate』の項。通説ではパラメスワラによる建国を1400年頃とする。 王マンスール・シャー代の王宮建築が『マラッカの富・繁栄・権力を反映し、マレー建築の 卓越性と独自の特徴を体現した』と記す。ラマダン27夜（ライラト・アル＝カドル）の祝祭 では、テメングンが象に乗って行列を先導したと記す。文学・建築・料理・伝統衣装・ 芸能・武術・宮廷儀礼にわたりマレー文化の慣行を標準化したと記す。1405年、明の永楽帝 が使者尹慶を派遣し、2年後にはアドミラル鄭和が最初の訪問を行い、パラメスワラを伴い 中国へ帰還した（マラッカ統治者としての地位の承認）と記す。1411年にはパラメスワラ 自身が540人の使節団を率い鄭和とともに明の宮廷を訪れたと記す。1511年、ポルトガルの 征服により王国が滅亡し、アルブケルケが宝石をちりばめた腰掛け・黄金の獅子4体・ 黄金の腕輪（出血を防ぐ魔力があるとされた）などの王家の宝物を接収し、20万クルザード 余りが王室に還元されたと記す（宝物の最終的な所在は同記事に記載無し）"
         }
       ],
-      "status": "draft",
-      "updated": "2026-11-27",
+      "status": "verified",
+      "updated": "2026-12-20",
       "path": "entities/movements/malacca-sultanate-art.md"
     },
     "movement/mamluk-art": {
