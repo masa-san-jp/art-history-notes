@@ -2643,7 +2643,7 @@
     },
     "movement/gujarat-sultanate-architecture": {
       "completed": true,
-      "content_sha256": "8b6619c6fb20fbf21f77eee0a3a1d4d7fbb7f344e5f12484cd424b8a50b6bcff",
+      "content_sha256": "e1cf1255c9a1f70c9e1490e64613cbb0d38a27947d20a9b487296060e309f050",
       "history": [
         {
           "accepted": true,
@@ -2676,7 +2676,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": [
         {
           "evidence": "jali (perforated screens\n> carved in stone)",
@@ -2685,6 +2685,8 @@
           "source_refs": [
             "https://en.wikipedia.org/wiki/Gujarat_Sultanate",
             "https://en.wikipedia.org/wiki/Indo-Islamic_architecture",
+            "https://whc.unesco.org/en/list/1101/",
+            "https://whc.unesco.org/en/list/1551/",
             "https://www.wikidata.org/wiki/Q507796"
           ]
         },
@@ -2695,6 +2697,8 @@
           "source_refs": [
             "https://en.wikipedia.org/wiki/Gujarat_Sultanate",
             "https://en.wikipedia.org/wiki/Indo-Islamic_architecture",
+            "https://whc.unesco.org/en/list/1101/",
+            "https://whc.unesco.org/en/list/1551/",
             "https://www.wikidata.org/wiki/Q507796"
           ]
         }
@@ -4087,7 +4091,7 @@
     },
     "movement/lan-xang-art": {
       "completed": true,
-      "content_sha256": "55ce734594d4e305e23647ec194979414b5012802ff5871ad88ac64369ec5756",
+      "content_sha256": "5820f695270a3445c6551be32b5da181663e5c249d0ab96843c703084b3a13cf",
       "history": [
         {
           "accepted": true,
@@ -4096,7 +4100,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "b9bee896b74b4c27fc53f8021c33a7789f2b6609",
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": []
     },
     "movement/lapita-pottery": {
@@ -4313,7 +4317,7 @@
     },
     "movement/malacca-sultanate-art": {
       "completed": true,
-      "content_sha256": "3566b8de544afde22c9a840d088306c4c3d4a01fcf51519724add4804419b315",
+      "content_sha256": "6709f46697406137865cd3ca16dc4925526ad61a7307a19480f262beb7f56323",
       "history": [
         {
           "accepted": true,
@@ -4322,7 +4326,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": []
     },
     "movement/mamluk-art": {

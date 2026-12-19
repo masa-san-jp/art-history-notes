@@ -14,11 +14,13 @@ authority:
   jpsearch: null
   none_reason: null
 time:
-  start: "1407"
-  end: "1573"
-  display: "グジャラートのムザッファル朝は1407年頃、デリー・スルターン朝の衰退期に成立した。
-    1411年、建国者の孫アフマド・シャーがサバルマティー川沿いに新都アフマダーバードを建設した。
-    王朝は1573年、ムガル帝国のアクバルによる征服まで独立を保った"
+  start: "14XX"
+  end: "15XX"
+  display: "UNESCOは、アフマダーバードを15世紀にスルターン・アフマド・シャーが創建した都とし、スルターン朝期の建築遺産が残ると記す。
+    チャンパーネール・パーヴァガドについては、1484年にグジャラートのテュルク系支配者が山城を攻略し、
+    マフムード・ベガダが都としてから1536年に放棄されるまで首都だったと記す。始期は15世紀を指す14XX、
+    終期は16世紀を指す15XXとした。ムザッファル朝の成立1407年頃・アフマダーバード建設1411年・ムガル帝国の
+    征服1573年はWikipediaと19世紀末〜20世紀初頭の研究書の記述で、端点の定義が資料間で食い違う"
 naming:
   self_identified: false
   named_by: null
@@ -27,9 +29,9 @@ naming:
   note: "王朝名『グジャラート・スルターン朝』を冠した後代の美術史記述による様式区分。当事者
     （石工・建築家）自身がこの名で自らの様式を運動として名乗った記録は無い"
 claims:
-  - {field: time, source: "https://en.wikipedia.org/wiki/Gujarat_Sultanate", certainty: scholarly}
-  - {field: originated_in, source: "https://en.wikipedia.org/wiki/Gujarat_Sultanate", certainty: scholarly}
-  - {field: kind, source: "https://en.wikipedia.org/wiki/Indo-Islamic_architecture", certainty: scholarly}
+  - {field: time, source: "https://whc.unesco.org/en/list/1101/", certainty: scholarly}
+  - {field: originated_in, source: "https://whc.unesco.org/en/list/1551/", certainty: scholarly}
+  - {field: kind, source: "https://whc.unesco.org/en/list/1551/", certainty: scholarly}
 evidence: []
 space:
   - {role: originated_in, target: place/ahmedabad}
@@ -37,6 +39,12 @@ relations: []
 sources:
   - url: "https://www.wikidata.org/wiki/Q507796"
     kind: authority
+  - url: "https://whc.unesco.org/en/list/1551/"
+    kind: institutional
+    note: "UNESCO世界遺産センター「Historic City of Ahmadabad」（2017年登録）。城壁都市アフマダーバードを、スルターン・アフマド・シャーが15世紀にサバルマティー川東岸に創建したとし、バドラ城塞・城壁・城門・多数のモスクと墓廟にスルターン朝期の建築遺産が残ると記す。2026-12-20にWayback（2024版）で本文を確認"
+  - url: "https://whc.unesco.org/en/list/1101/"
+    kind: institutional
+    note: "UNESCO世界遺産センター「Champaner-Pavagadh Archaeological Park」（2004年登録）。1484年にグジャラートのテュルク系支配者が山城を攻略し、スルターン・マフムード・ベガダが都としたことで最も重要な歴史段階が始まり、チャンパーネールが1536年の放棄までグジャラートの首都だったと記す。「完全で変化の無い、ムガル以前のイスラーム都市として唯一」とも記す。2026-12-20にWayback（2024版）で本文を確認"
   - url: "https://en.wikipedia.org/wiki/Gujarat_Sultanate"
     kind: reference
     note: "『Gujarat Sultanate』の項。1407年頃の成立、1411年のアフマダーバード建設、
@@ -46,8 +54,8 @@ sources:
     note: "『Indo-Islamic architecture』の項。グジャラートの様式が、精緻なミフラーブ・
       ミナレット、ジャーリー（透かし彫りの石格子）、チャットリー（丸屋根の四阿）など、後の
       ムガル建築の要素の多くを先取りしていたと記す"
-status: draft
-updated: 2026-09-16
+status: verified
+updated: 2026-12-20
 ---
 
 # グジャラート・スルターン朝建築 / Gujarat Sultanate Architecture
@@ -78,6 +86,14 @@ updated: 2026-09-16
 存続期間（1407-1573年）を通じて、複数世代の石工・建築家がモスク・墓廟を建立し続けた点を、
 [ヴィジャヤナガル美術](vijayanagara-art.md)・[マムルーク美術](mamluk-art.md)と同型の
 構造と見た。
+
+## 機関資料での照合（2026-12-20）
+
+UNESCOは、アフマダーバードを15世紀のスルターン・アフマド・シャーによる創建とし、スルターン朝期の
+建築遺産が残ると記す。チャンパーネールは1484年にスルターン・マフムード・ベガダが都とし、1536年の
+放棄まで首都だったと記す。この2点から、造形の時間を15〜16世紀（`14XX`〜`15XX`）に置いた。
+1407年・1411年・1573年といった年の端点は、UNESCOでは確かめられないため世紀に丸めた。
+発生地はアフマダーバードとした。ただし首都は1484〜1536年にチャンパーネールへ移った。
 
 ## 未着手
 
