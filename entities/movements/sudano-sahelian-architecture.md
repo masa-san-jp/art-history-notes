@@ -14,10 +14,14 @@ authority:
   jpsearch: null
   none_reason: null
 time:
-  start: "1327"
+  start: "13XX"
   end: null
-  display: "トンブクトゥのジンガレイベル・モスク（大モスク）が1327年、マンサ・ムーサの
-    メッカ巡礼（1324年）の資金で建立された。この年を代表例の起点とした"
+  display: "UNESCO世界遺産センターのトンブクトゥ登録ページは、サンコレ・モスクを14世紀の建立、
+    シディ・ヤヒヤ・モスクを1400年頃の建立とし、ジンガレイベル・モスクの当初の建設はマンサ・ムーサ
+    （Kankan Moussa）の巡礼帰途に遡ると記す。1327年という年はこのページに無い（マンサ・ムーサの
+    在位1312-1337年、1324年の巡礼、1327年の建立は南アフリカ歴史オンラインの記述で、機関資料では
+    確かめていない）。始期は14世紀（13XX）にとどめた。同ページは、土の建築の維持管理の技法が
+    現在まで続くと記すため、終期は継続中として置かず不明（null）とした"
 naming:
   self_identified: false
   named_by: null
@@ -26,14 +30,20 @@ naming:
   note: "『スーダノ・サヘル』という地理区分名を冠した後代の建築史記述による様式区分。当事者
     （建築家・職人）自身がこの名で自らの様式を運動として名乗った記録は無い"
 claims:
-  - {field: time, source: "https://en.wikipedia.org/wiki/Sudano-Sahelian_architecture", certainty: scholarly}
-  - {field: originated_in, source: "https://en.wikipedia.org/wiki/Sudano-Sahelian_architecture", certainty: scholarly}
-  - {field: kind, source: "https://en.wikipedia.org/wiki/Sudano-Sahelian_architecture", certainty: scholarly}
+  - {field: time, source: "https://whc.unesco.org/en/list/119/", certainty: scholarly}
+  - {field: originated_in, source: "https://whc.unesco.org/en/list/119/", certainty: scholarly}
+  - {field: kind, source: "https://whc.unesco.org/en/list/116/", certainty: scholarly}
 evidence: []
 space:
   - {role: originated_in, target: place/timbuktu}
 relations: []
 sources:
+  - url: "https://whc.unesco.org/en/list/119/"
+    kind: institutional
+    note: "UNESCO世界遺産センターの「トンブクトゥ」登録ページ。2026-12-21にInternet Archive（2024年版）で本文を確認した。トンブクトゥの経済・文化の最盛期を15〜16世紀とし、サンコレ・モスクは14世紀の建立、シディ・ヤヒヤ・モスクは1400年頃の建立、ジンガレイベル・モスクの当初の建設はマンサ・ムーサの巡礼帰途に遡り、1570-1583年に再建・拡張されたと記す。3つのモスクを土の建築の傑出した例とし、伝統的な維持管理の技法が現在まで続くと記す"
+  - url: "https://whc.unesco.org/en/list/116/"
+    kind: institutional
+    note: "UNESCO世界遺産センターの「ジェンネ旧市街」登録ページ。2026-12-21にInternet Archive（2024年版）で本文を確認した。ジェンネをサハラ以南のアフリカにおけるイスラーム建築の代表例とし、土の集中的な使用を特徴とすると記す。縦方向の強調と控え壁を持つ独特の造形を持つと記す"
   - url: "https://www.wikidata.org/wiki/Q489021"
     kind: authority
   - url: "https://en.wikipedia.org/wiki/Sudano-Sahelian_architecture"
@@ -46,8 +56,8 @@ sources:
     note: "マンサ・ムーサ（在位1312-1337年）の治世下、1324年のメッカ巡礼後、ムスリムの
       建築家・学者・書物を持ち帰り、1327年、巡礼の資金でジンガレイベル・モスクを建立した
       と記す"
-status: draft
-updated: 2026-09-16
+status: verified
+updated: 2026-12-21
 ---
 
 # スーダノ・サヘル建築 / Sudano-Sahelian Architecture
@@ -71,8 +81,21 @@ UNESCO世界遺産に登録されている。サンコレ大学をはじめと�
 血縁・工房ではなく、サヘル地域の広い範囲・長い期間にわたり、複数の民族・世代の建築家が
 共通する土着の技法（日干しレンガ、突き出た木材梁）を用い続けた点を重視した。
 
+## 時間と空間の照合
+
+2026-12-21に、UNESCO世界遺産センターのトンブクトゥ（登録番号119）とジェンネ旧市街（同116）の
+登録ページをInternet Archive経由で取得して確かめた。トンブクトゥのページは、サンコレ・モスクを
+14世紀、シディ・ヤヒヤ・モスクを1400年頃の建立とし、3つのモスクを土の建築の例とする。ジェンネの
+ページは、土を集中的に用いるサハラ以南のイスラーム建築の代表例とする。これらから始期を14世紀
+（`13XX`）、発生地をトンブクトゥとした。
+
+1327年というジンガレイベル・モスクの建立年は、UNESCOのページに記載が無く、南アフリカ歴史
+オンラインの記述にとどまる。ジンガレイベルの建立年と、サヘル全体を一つの造形群として括る語
+「スーダノ・サヘル」自体の典拠は、機関資料では確かめていない（Wikipediaの記述）。
+
 ## 未着手
 
+- ジンガレイベル・モスクの1327年建立の機関資料での確認
 - マンサ・ムーサを person エンティティとして立てるかどうか
 - ジンガレイベル・モスク、サンコレ・モスクを work エンティティとして立てるかどうか
 - 文化圏間接続（4経路）: トンブクトゥ写本の一部はライブラリー・オブ・コングレス・大英図書館が
