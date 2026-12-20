@@ -3851,7 +3851,7 @@
     },
     "movement/kokand-khanate-art": {
       "completed": true,
-      "content_sha256": "8481fddb8504eae2675dc777c5bf210f8660787b2aa1e4cfbd4b582627241a37",
+      "content_sha256": "353bb806673040654d18dc9abf5ae7c9340d161ca6febc124e3ac6543bbc8fe3",
       "history": [
         {
           "accepted": true,
@@ -3884,7 +3884,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": [
         {
           "evidence": "幾何学文様・アラベスク・花卉文様のタイル装飾",
@@ -3893,6 +3893,8 @@
           "source_refs": [
             "https://en.wikipedia.org/wiki/Khanate_of_Kokand",
             "https://en.wikipedia.org/wiki/Palace_of_Khud%C3%A1y%C3%A1r_Kh%C3%A1n",
+            "https://www.metmuseum.org/art/collection/search/31901",
+            "https://www.metmuseum.org/art/collection/search/33530",
             "https://www.wikidata.org/wiki/Q7126242"
           ]
         },
@@ -3903,6 +3905,8 @@
           "source_refs": [
             "https://en.wikipedia.org/wiki/Khanate_of_Kokand",
             "https://en.wikipedia.org/wiki/Palace_of_Khud%C3%A1y%C3%A1r_Kh%C3%A1n",
+            "https://www.metmuseum.org/art/collection/search/31901",
+            "https://www.metmuseum.org/art/collection/search/33530",
             "https://www.wikidata.org/wiki/Q7126242"
           ]
         }
@@ -4908,7 +4912,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": [
         {
           "evidence": "遊牧民の\n一生を誕生から死まで、結婚・フェルト作り・山岳信仰・狩猟・牧畜などの場面を通じて描く",
@@ -6210,7 +6214,7 @@
     },
     "movement/sudano-sahelian-architecture": {
       "completed": true,
-      "content_sha256": "81da3a2f87f192c0eb77b82e224f3c595c023b5c8327a0adc9df5b5e0e23c07f",
+      "content_sha256": "4b3b64067bf06ebdb49f584bafe688fca55b7204171b29aa274992450c71f434",
       "history": [
         {
           "accepted": true,
@@ -6219,7 +6223,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": []
     },
     "movement/sukhothai-art": {

@@ -14,15 +14,14 @@ authority:
   jpsearch: null
   none_reason: null
 time:
-  start: "1912"
-  end: ".."
-  display: "1912〜13年、バルドギーン・シャラヴ（愛称マルザン・シャラヴ）の代表作《モンゴルの一日》
-    （当初は『日常の出来事』の題）を起点年とした。ただし英語版Wikipediaの『Mongol zurag』項は
-    『1921年革命の余波で（シャラヴらにより）様式が切り開かれた』と記しており、この作品自体の
-    制作年（1912〜13年）と食い違う。**未確認**: このずれの原因（シャラヴの活動期全体を指すか、
-    様式としての確立時期を指すかの違いなど）。QAGOMA・Sapar Contemporary Galleryなど複数の
-    情報源が『Contemporary Mongol Zurag』として21世紀の継続的な実践を記録しており、`end`は
-    継続中とした"
+  start: "19XX"
+  end: null
+  display: "documenta 14の資料は、シャラヴの代表作《モンゴルの一日》の制作を1912〜13年とし、
+    ウルガ派（Urga School）を19世紀末〜20世紀初頭のモンゴル絵画の造形と記す。英語版Wikipediaの
+    『Mongol zurag』項は『1921年革命の余波で造形が切り開かれた』と記し、作品の制作年と食い違う。
+    この食い違いの原因は確かめていないため、始期は20世紀（19XX）にとどめた。21世紀の
+    『Contemporary Mongol Zurag』（QAGOMA・Sapar Contemporary Galleryなど）は取得して
+    確かめていないため、終期は不明（null）とした"
 naming:
   self_identified: false
   named_by: null
@@ -34,7 +33,7 @@ naming:
 claims:
   - {field: time, source: "https://www.documenta14.de/en/artists/21988/baldugiin-sharav", certainty: scholarly}
   - {field: originated_in, source: "https://www.documenta14.de/en/artists/21988/baldugiin-sharav", certainty: scholarly}
-  - {field: kind, source: "https://en.wikipedia.org/wiki/Mongol_zurag", certainty: scholarly}
+  - {field: kind, source: "https://www.documenta14.de/en/artists/21988/baldugiin-sharav", certainty: scholarly}
 evidence: []
 space:
   - {role: originated_in, target: place/ulaanbaatar}
@@ -57,8 +56,8 @@ sources:
     kind: reference
     note: "バルドギーン・シャラヴ（愛称マルザン＝『機知に富む』）の項。近代絵画様式のモンゴルへの
       導入者とされる一方、代表作《モンゴルの一日》はより伝統的なズラグ様式で描かれたと記す"
-status: draft
-updated: 2026-09-21
+status: verified
+updated: 2026-12-21
 ---
 
 # モンゴル・ズラグ / Mongol Zurag
@@ -88,19 +87,22 @@ updated: 2026-09-21
 
 `start`の年代づけには資料間の食い違いがある。documenta 14の資料は代表作《モンゴルの一日》の制作を
 1912〜13年とする一方、英語版Wikipediaは様式そのものが「1921年革命の余波で切り開かれた」と記す。
-本項では、具体的な制作年が特定できる1912年を`start`として採用し、この食い違いを`time.display`に
-明記した。**未確認**: 食い違いの原因（シャラヴの活動期全体を指すか、様式としての確立・命名時期を
-指すかなど）。
+本項では、2026-12-21にdocumenta 14のページを取得して確かめた範囲（ウルガ派を19世紀末〜20世紀初頭の
+造形とする記述と、1912〜13年の制作年）にとどめ、`start`を20世紀（`19XX`）とした。1912年は作品1点の
+制作年であり、造形の始まりを示さない。**未確認**: 食い違いの原因（シャラヴの活動期全体を指すか、
+造形としての確立・命名時期を指すかなど）。
 
-`end`は継続中（`..`）とした。QAGOMA（クイーンズランド州立美術館）の「Contemporary Mongol Zurag」、
+`end`は不明（`null`）とした。QAGOMA（クイーンズランド州立美術館）の「Contemporary Mongol Zurag」、
 ヴェネツィアでの展覧会「Mongol Zurag: The Art of Resistance」、Sapar Contemporary Galleryの
-展示など、21世紀に入っても同じ名でこの様式の継承・展開が語られている（WebSearch経由、二次情報、
-個別の一次資料は本調査では未確認）。
+展示など、21世紀にも同じ名でこの造形が語られているとする情報はあるが（WebSearch経由、二次情報）、
+個別の一次資料は取得できておらず、継続中とは断定しない。
 
 ## 空間
 
 `originated_in`はウランバートル（[place/ulaanbaatar](../places/ulaanbaatar.md)、当時の名称は
-イフ・フレー／ウルガ）。
+イフ・フレー／ウルガ）。documenta 14のページは、ウルガ派の作品の所蔵先をウランバートルの
+ボグド・ハーン宮殿博物館とするが、「ウルガ」とウランバートルが同一の都市である点は、このページには
+書かれていない（**未確認**）。
 
 ## カッセルでの展示
 
