@@ -1374,12 +1374,17 @@
         {
           "url": "https://en.wikipedia.org/wiki/Meknes",
           "kind": "reference",
-          "note": "『Meknes』の項。11世紀にアルモラビド朝の軍事拠点として建設され、ムーレイ・ イスマーイール（1672-1727年）の治世に帝都となったと記す。イスラーム様式と ヨーロッパ様式の融合を特徴とすると記す"
+          "note": "『Meknes』の項（取得日 2026-12-22）。11世紀にアルモラビド朝の軍事拠点として建設され、 ムーレイ・イスマーイールが1672年の即位後に首都とし、新しい宮殿都市の工事が55年の治世を 通じて続いたと記す"
         },
         {
           "url": "https://whc.unesco.org/en/list/793/",
           "kind": "institutional",
-          "note": "UNESCO世界遺産センターのメクネス歴史都市の登録ページ。17世紀の帝都としての 都市構造の保存状態を評価根拠とすると記す"
+          "note": "UNESCO世界遺産センターのメクネス歴史都市の登録ページ（Wayback 2024版を2026-12-22に確認）。 ムーレイ・イスマーイールがスペイン＝ムーア風（Spanish-Moorish style）の都市にしたと記し、17世紀マグリブにおける イスラーム建築とヨーロッパ建築の融合が今も見られるとする"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Moulay_Ismail",
+          "kind": "reference",
+          "note": "『Moulay Ismail』の項（取得日 2026-12-22）。メクネスの宮殿群の建設は、ルイ14世のヴェルサイユでの工事を知る前に始まっていたと記す"
         }
       ],
       "status": "draft",
@@ -15146,6 +15151,76 @@
       "updated": "2026-09-15",
       "path": "entities/movements/novgorod-school-icon-painting.md"
     },
+    "movement/orientalism": {
+      "id": "movement/orientalism",
+      "uri": "urn:ahn:movement/orientalism",
+      "type": "movement",
+      "kind": "retrospective",
+      "label_ja": "オリエンタリズム（美術）",
+      "label_en": "Orientalism",
+      "authority": {
+        "wikidata": "Q42865",
+        "aat": "300055784",
+        "ulan": null,
+        "tgn": null,
+        "ndl": null,
+        "jpsearch": null,
+        "none_reason": null
+      },
+      "time": {
+        "start": "18XX",
+        "end": null,
+        "display": "19世紀の西洋の画家による西アジア・北アフリカ主題の絵画を指す。具体的な開始年は出典で確認できていない（出典はドラクロワの1832年のアルジェリア・モロッコ訪問と、1893年のフランス東方画家協会設立を挙げる）"
+      },
+      "naming": {
+        "self_identified": false,
+        "named_by": null,
+        "named_when": null,
+        "original_label": "Orientalism / Orientalist painting",
+        "note": "出典によると、フランスでは美術批評家ジュール＝アントワーヌ・カスタニャリーが蔑称に近い意味で『オリエンタリスト』の語を広めた。一方、1893年にはジェローム名誉会長のもとフランス東方画家協会が設立され、画家が自らをこの括りの一員とみなす契機になったと出典は記す。英国では『オリエンタリスト』は単に画家の一種を指した。当事者が括りを名乗ったのは19世紀末で、題材を共有する画家群への後代の括りとしての性格が強いため retrospective とした"
+      },
+      "claims": [],
+      "evidence": [],
+      "space": [
+        {
+          "role": "originated_in",
+          "target": "place/paris"
+        }
+      ],
+      "relations": [
+        {
+          "type": "diffused_to",
+          "target": "place/istanbul",
+          "certainty": "scholarly",
+          "source": "https://en.wikipedia.org/wiki/Osman_Hamdi_Bey"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q42865",
+          "kind": "authority",
+          "note": "Wikidata Q42865『Orientalism』。取得日 2026-12-22。P1014（Getty AAT）= 300055784"
+        },
+        {
+          "url": "https://vocab.getty.edu/aat/300055784",
+          "kind": "authority",
+          "note": "Getty AAT 300055784『Orientalism』（多言語ラベル。取得日 2026-12-22）"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Orientalism",
+          "kind": "reference",
+          "note": "『Orientalism』の項（取得日 2026-12-22）。美術史では主に19世紀の西洋の画家が旅行などを通じて制作した東方主題の作品を指すこと、フランス東方画家協会が1893年に設立されたこと、ドラクロワとジェロームが主導的な存在とされること、エドワード・サイードの1978年の著作以降に語義が批判的な意味へ広がったことを記す"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Osman_Hamdi_Bey",
+          "kind": "reference",
+          "note": "『Osman Hamdi Bey』の項（取得日 2026-12-22）。1860年にパリへ渡り、フランスのオリエンタリスト画家ジェロームとブーランジェに師事したこと、のちに博物館長・美術学校長となってからも師の画風で描き続けたことを記す。ただしオスマンの主題を同時代の西洋の作家より能動的・知的な役割で描いたとも記す"
+        }
+      ],
+      "status": "draft",
+      "updated": "2026-12-22",
+      "path": "entities/movements/orientalism.md"
+    },
     "movement/ottoman-miniature": {
       "id": "movement/ottoman-miniature",
       "uri": "urn:ahn:movement/ottoman-miniature",
@@ -15311,6 +15386,12 @@
           "target": "place/paris",
           "certainty": "scholarly",
           "source": "https://en.wikipedia.org/wiki/Keeper_of_the_Mausoleum_(1903)"
+        },
+        {
+          "type": "influenced_by",
+          "target": "movement/orientalism",
+          "certainty": "scholarly",
+          "source": "https://en.wikipedia.org/wiki/Osman_Hamdi_Bey"
         }
       ],
       "sources": [
@@ -80558,6 +80639,18 @@
       "to": "place/veliky-novgorod"
     },
     {
+      "from": "movement/orientalism",
+      "type": "diffused_to",
+      "to": "place/istanbul",
+      "certainty": "scholarly",
+      "source": "https://en.wikipedia.org/wiki/Osman_Hamdi_Bey"
+    },
+    {
+      "from": "movement/orientalism",
+      "type": "originated_in",
+      "to": "place/paris"
+    },
+    {
       "from": "movement/ottoman-miniature",
       "type": "influenced_by",
       "to": "movement/safavid-painting",
@@ -80575,6 +80668,13 @@
       "to": "place/paris",
       "certainty": "scholarly",
       "source": "https://en.wikipedia.org/wiki/Keeper_of_the_Mausoleum_(1903)"
+    },
+    {
+      "from": "movement/ottoman-westernization-painting",
+      "type": "influenced_by",
+      "to": "movement/orientalism",
+      "certainty": "scholarly",
+      "source": "https://en.wikipedia.org/wiki/Osman_Hamdi_Bey"
     },
     {
       "from": "movement/ottoman-westernization-painting",
@@ -97475,6 +97575,12 @@
       "derived": true
     },
     {
+      "from": "place/istanbul",
+      "type": "received",
+      "to": "movement/orientalism",
+      "derived": true
+    },
+    {
       "from": "movement/safavid-painting",
       "type": "influenced",
       "to": "movement/ottoman-miniature",
@@ -97483,6 +97589,12 @@
     {
       "from": "place/paris",
       "type": "received",
+      "to": "movement/ottoman-westernization-painting",
+      "derived": true
+    },
+    {
+      "from": "movement/orientalism",
+      "type": "influenced",
       "to": "movement/ottoman-westernization-painting",
       "derived": true
     },

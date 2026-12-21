@@ -38,6 +38,7 @@ space:
   - {role: originated_in, target: place/istanbul}
 relations:
   - {type: diffused_to, target: place/paris, certainty: scholarly, source: "https://en.wikipedia.org/wiki/Keeper_of_the_Mausoleum_(1903)"}
+  - {type: influenced_by, target: movement/orientalism, certainty: scholarly, source: "https://en.wikipedia.org/wiki/Osman_Hamdi_Bey"}
 sources:
   - url: "https://en.wikipedia.org/wiki/Turkish_painting"
     kind: reference
@@ -85,15 +86,20 @@ updated: 2026-09-16
 これに基づき`relations`へ`diffused_to place/paris`を張り、mena起源からeurope-westへの接続を
 記録した。
 
+## オリエンタリズムとの接続
+
+英語版Wikipedia「[Osman Hamdi Bey](https://en.wikipedia.org/wiki/Osman_Hamdi_Bey)」（二次情報、取得日
+2026-12-22）によると、ハムディ・ベイは法学を学ぶためパリに渡った（1860年）後に絵画へ転じ、
+フランスのオリエンタリスト画家ジャン＝レオン・ジェロームとギュスターヴ・ブーランジェに師事した。
+その後も、教師であるジェロームとブーランジェの画風で描き続けたと記す。同項はまた、ハムディ・ベイが
+オスマンの主題を、同時代の西洋の作家より能動的・知的な役割で描いたとも記す。このため、関係は
+`influenced_by` movement/orientalism（`certainty: scholarly`）とし、影響の範囲は教育と画風に限った。
+オスマン西欧化絵画全体の担い手が同じ経路で学んだとは言えない（**未確認**）。
+
 ## 未着手
 
 - オスマン・ハムディ・ベイを person エンティティとして立てるかどうか
 - 《霊廟の番人》を work エンティティとして立てるかどうか
 - サナーイ・イ・ネフィーセ美術学校を org エンティティとして立てるかどうか
 - 1793年の陸軍工兵学校での絵画授業と、1882年の美術学校設立との間の展開の一次資料での確認
-- **未接続の候補**: 英語版Wikipedia「Osman Hamdi Bey」（2026-09-21確認）は、彼がパリで
-  ジャン＝レオン・ジェロームとギュスターヴ・ブーランジェに師事し、『フランス・
-  オリエンタリスム派』の代表的画家2人から学んだと明記する。ただし『オリエンタリスム』
-  （Orientalism）という西洋の運動を指すmovementエンティティが本KBに未整備のため、
-  `relations`には反映しなかった。将来Orientalismをmovementとして立てた際に
-  `influenced_by`で接続する候補
+- 日本語名「サナーイ・イ・ネフィーセ」の資料（トルコ語一次資料）での校名・設立日の確認

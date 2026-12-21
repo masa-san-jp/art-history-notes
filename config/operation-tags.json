@@ -374,7 +374,7 @@
     },
     "movement/alaouite-imperial-architecture": {
       "completed": true,
-      "content_sha256": "51d68b61a70250297883a955b0ee7e079709e085f44e17a2ff808f6db7f5f842",
+      "content_sha256": "a18413593e7af25e528dcec9198d772bb7bf4ca54b55707784f6f66de6e62014",
       "history": [
         {
           "accepted": true,
@@ -383,7 +383,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": []
     },
     "movement/an-gyeon-school": {
@@ -5429,6 +5429,20 @@
         }
       ],
       "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "tags": []
+    },
+    "movement/orientalism": {
+      "completed": true,
+      "content_sha256": "85c09676903bc22a0473ff4dceaf4393526af2203c215942bf2e06cd8c46254a",
+      "history": [
+        {
+          "accepted": true,
+          "attempt": 1,
+          "element_id": "movement.orientalism.operation.1",
+          "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
+        }
+      ],
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": []
     },
     "movement/ottoman-miniature": {

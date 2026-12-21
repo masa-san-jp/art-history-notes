@@ -3,9 +3,9 @@
   "findings": [],
   "cross_region": {
     "schema_version": 1,
-    "movement_total": 181,
+    "movement_total": 182,
     "counts": {
-      "connected": 135,
+      "connected": 136,
       "reviewed-no-documented-link": 46,
       "unreviewed": 0
     },
@@ -107,6 +107,7 @@
       "movement/nihonga",
       "movement/nok-sculpture",
       "movement/novgorod-school-icon-painting",
+      "movement/orientalism",
       "movement/ottoman-westernization-painting",
       "movement/pala-art",
       "movement/papunya-tula",
@@ -4089,6 +4090,34 @@
         "review": null
       },
       {
+        "movement_id": "movement/orientalism",
+        "status": "connected",
+        "origin_regions": [
+          "europe-west"
+        ],
+        "routes": [
+          {
+            "kind": "diffused-to-place",
+            "edges": [
+              {
+                "from": "movement/orientalism",
+                "type": "diffused_to",
+                "to": "place/istanbul",
+                "certainty": "scholarly",
+                "source": "https://en.wikipedia.org/wiki/Osman_Hamdi_Bey"
+              }
+            ],
+            "destination_regions": [
+              "mena"
+            ]
+          }
+        ],
+        "reasons": [
+          "1経路で起源region外へ到達"
+        ],
+        "review": null
+      },
+      {
         "movement_id": "movement/ottoman-miniature",
         "status": "reviewed-no-documented-link",
         "origin_regions": [
@@ -4131,10 +4160,25 @@
             "destination_regions": [
               "europe-west"
             ]
+          },
+          {
+            "kind": "movement-relation",
+            "edges": [
+              {
+                "from": "movement/ottoman-westernization-painting",
+                "type": "influenced_by",
+                "to": "movement/orientalism",
+                "certainty": "scholarly",
+                "source": "https://en.wikipedia.org/wiki/Osman_Hamdi_Bey"
+              }
+            ],
+            "destination_regions": [
+              "europe-west"
+            ]
           }
         ],
         "reasons": [
-          "1経路で起源region外へ到達"
+          "2経路で起源region外へ到達"
         ],
         "review": null
       },

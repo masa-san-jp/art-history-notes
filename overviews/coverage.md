@@ -1,5 +1,5 @@
 ---
-as_of: 2026-12-09
+as_of: 2026-12-22
 depends_on: []
 ---
 
@@ -12,14 +12,14 @@ depends_on: []
 受け入れ条件の閾値も同じファイルに置いてある（issue #1 と対応）。
 
 <!-- generated:coverage:start -->
-データの最新日: 2026-12-09 — `uv run --locked python tools/build_graph.py` が生成（手で書き換えない）
+データの最新日: 2026-12-22 — `uv run --locked python tools/build_graph.py` が生成（手で書き換えない）
 
-movement **181** 件（stub 0件は不算入）／内訳 {'draft': 44, 'stub': 0, 'verified': 137}
+movement **182** 件（stub 0件は不算入）／内訳 {'draft': 45, 'stub': 0, 'verified': 137}
 concept **12** 件 / method **4** 件 / method→work|movement **3** 本
 
 | 文化圏 | 9BCE | 4C | 6C | 7C | 8C | 9C | 10C | 11C | 12C | 13C | 14C | 15C | 16C | 17C | 18C | 19C | 20C | 21C | 年代不明 | 計 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| europe-west（西欧・南欧・北欧） |  |  |  |  |  |  |  |  | 1 | 1 | 1 | 1 | 2 |  | 2 | 9 | 10 |  |  | 27 |
+| europe-west（西欧・南欧・北欧） |  |  |  |  |  |  |  |  | 1 | 1 | 1 | 1 | 2 |  | 2 | 10 | 10 |  |  | 28 |
 | europe-east（中東欧・ロシア・ビザンツ圏） |  | 1 |  |  |  |  |  |  | 1 | 1 | 1 | 1 | 2 | 2 | 1 | 1 | 3 |  |  | 14 |
 | americas-north（北米） |  |  |  |  |  |  |  |  |  | 1 |  |  |  | 1 | 1 | 1 | 4 |  | 1 | 9 |
 | mena（中東・北アフリカ） ※非西洋 |  |  |  |  |  |  |  |  | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 | 3 |  |  | 12 |
@@ -42,10 +42,10 @@ concept **12** 件 / method **4** 件 / method→work|movement **3** 本
 
 受け入れ条件の達成度:
 
-- movement_total: 181/100（stub 0件は不算入）
+- movement_total: 182/100（stub 0件は不算入）
 - non_west_ratio: 0.70/0.5
 - per_bucket_min: 13/13 バケットが 3件以上
-- pre_1800_ratio: 0.60/0.3
+- pre_1800_ratio: 0.59/0.3
 - isolated_ratio: 0.00（上限 0.1）
 
 基準movementの根拠付きverified化:

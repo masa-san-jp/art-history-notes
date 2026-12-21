@@ -34,15 +34,11 @@
     },
     "movement/alaouite-imperial-architecture": {
       "completed": true,
-      "content_sha256": "fb196f3d32808bf8664d6048397b3f80b76f73f0637c44fa7457e3465f3a123e",
+      "content_sha256": "ab5e3f4d4cd629cbad558f2ab1faddf97d8b9e00b4486bb7d8183d7bec334b7e",
       "excerpts": [
         {
           "source_locator": "entities/movements/alaouite-imperial-architecture.md#定義と範囲",
-          "text": "イスラーム様式とヨーロッパ様式が融合した「スペイン＝ムーア様式」"
-        },
-        {
-          "source_locator": "entities/movements/alaouite-imperial-architecture.md#定義と範囲",
-          "text": "高さ15メートル・全長40キロメートルに及ぶ城壁に囲まれる"
+          "text": "旧市街の南に新しい宮殿都市の建設が始まり、工事は55年の治世を通じて続いた"
         }
       ],
       "history": [
@@ -51,17 +47,17 @@
           "attempt": 1,
           "element_id": "K1.card.movement.alaouite-imperial-architecture.1",
           "failed_checks": [],
-          "value_sha256": "9af6cadb6e4a5576319c289f5c117d0042cbabd701502287b77f7edf8faf504b"
+          "value_sha256": "43d7e6b6020440c04eba6f4d8fcb333aebb5e88042b50a84790aac8d1871734b"
         },
         {
           "accepted": true,
           "attempt": 1,
           "element_id": "K1.card.movement.alaouite-imperial-architecture.2",
           "failed_checks": [],
-          "value_sha256": "2e94d43fe8d1f3981d3525c28cfdf7487247ea353bf053d1ada8ad7586c9d992"
+          "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061"
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d"
     },
     "movement/art-et-liberte": {
       "completed": true,
@@ -1342,6 +1338,33 @@
         }
       ],
       "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061"
+    },
+    "movement/orientalism": {
+      "completed": true,
+      "content_sha256": "b6c9850596cad5316c5a93657e841120a33d80024ebcecc9c28846a129c6b77c",
+      "excerpts": [
+        {
+          "source_locator": "entities/movements/orientalism.md#定義と範囲",
+          "text": "現地を観察して描く者と、アトリエで想像して描く者がいた"
+        }
+      ],
+      "history": [
+        {
+          "accepted": true,
+          "attempt": 1,
+          "element_id": "K1.card.movement.orientalism.1",
+          "failed_checks": [],
+          "value_sha256": "c7e6e91a6a97131e24f6c92314d7f7ddb22c70ac9f1b7f8b83e10186ddd7f99e"
+        },
+        {
+          "accepted": true,
+          "attempt": 1,
+          "element_id": "K1.card.movement.orientalism.2",
+          "failed_checks": [],
+          "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
+        }
+      ],
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d"
     },
     "movement/ottoman-miniature": {
       "completed": true,
