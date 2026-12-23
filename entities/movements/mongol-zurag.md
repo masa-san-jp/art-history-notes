@@ -58,7 +58,7 @@ sources:
     note: "バルドギーン・シャラヴ（愛称マルザン＝『機知に富む』）の項。近代絵画様式のモンゴルへの
       導入者とされる一方、代表作《モンゴルの一日》はより伝統的なズラグ様式で描かれたと記す"
 status: draft
-updated: 2026-09-21
+updated: 2026-12-24
 ---
 
 # モンゴル・ズラグ / Mongol Zurag
@@ -120,7 +120,16 @@ medium similar to Tibetan thangka）」を用いる様式と記す。本KBでは
 `relations`へ`derives_from movement/menri-school`を張った。ただし主題（宗教的図像ではなく
 世俗的・民族的主題）は大きく異なる点に注意する。
 
+## 2026-12-24の再確認
+
+documenta 14の同ページ（2026-12-24に本文を取得）は、《モンゴルの一日》を「Baldugiin Sharav (attributed)」「1912–13,
+provenance not verified」と記し、本文でも「As legend has it」で制作経緯を語り、《冬宮殿》は「rumored to be painted by Sharav」とする。
+作者帰属と制作年の双方が資料自身によって未確定とされているため、`time.start: 1912` と `claims` の `time` は
+verified の根拠として足りない。`status` は `draft` のままにする。
+
 ## 未着手
+
+- 《モンゴルの一日》の作者帰属と制作年（1912〜13年）を、documenta 14以外の所蔵館（G. Zanabazar Museum of Fine Arts）資料で確かめる
 
 - バルドギーン・シャラヴを person エンティティとして立てるかどうか
 - 《モンゴルの一日》を work エンティティとして立てるかどうか

@@ -28,14 +28,13 @@ naming:
     自らの制作を『バムン美術』という運動名で名乗った記録は無い"
 claims:
   - {field: time, source: "https://www.smb.museum/en/museums-institutions/ethnologisches-museum/collection-research/focus-on-collection-holdings/mandu-yenu-the-royal-throne-of-bamum/", certainty: scholarly}
-  - {field: originated_in, source: "https://en.wikipedia.org/wiki/Foumban_Royal_Palace", certainty: scholarly}
-  - {field: kind, source: "https://en.wikipedia.org/wiki/Kingdom_of_Bamum", certainty: scholarly}
+  - {field: originated_in, source: "https://www.smb.museum/en/museums-institutions/ethnologisches-museum/collection-research/focus-on-collection-holdings/mandu-yenu-the-royal-throne-of-bamum/", certainty: scholarly}
+  - {field: kind, source: "https://www.smb.museum/en/museums-institutions/ethnologisches-museum/collection-research/focus-on-collection-holdings/mandu-yenu-the-royal-throne-of-bamum/", certainty: scholarly}
 evidence: []
 space:
   - {role: originated_in, target: place/foumban}
 relations:
   - {type: diffused_to, target: place/berlin, certainty: scholarly, source: "https://www.smb.museum/en/museums-institutions/ethnologisches-museum/collection-research/focus-on-collection-holdings/mandu-yenu-the-royal-throne-of-bamum/"}
-  - {type: diffused_to, target: place/paris, certainty: scholarly, source: "https://www.smb.museum/en/museums-institutions/ethnologisches-museum/collection-research/focus-on-collection-holdings/mandu-yenu-the-royal-throne-of-bamum/"}
 sources:
   - url: "https://www.wikidata.org/wiki/Q1629505"
     kind: authority
@@ -51,10 +50,11 @@ sources:
     kind: institutional
     note: "ベルリン民族学博物館の公式ページ。王座『マンドゥ・イェヌ』の複製が1908年、ンジョヤ王から
       ドイツ皇帝ヴィルヘルム2世へ贈られ、現在同館所蔵であること、玉座がヨーロッパ産ガラスビーズと
-      インド洋産の子安貝で装飾されていることを記す。パリのケ・ブランリー美術館にも別の玉座が
-      所蔵されると記す"
-status: draft
-updated: 2026-09-16
+      インド洋産の子安貝で装飾されていることを記す。ンジョヤ王の治世を ca. 1887–1933、王国を
+      カメルーン・グラスフィールズ（Cameroon Grasslands）にあり「19世紀最後の3分の1以降の豪華な宮廷
+      美術」で知られるとし、複製が首都フンバン（Foumban）に残ったと記す（2026-12-24に取得し本文を確認）"
+status: verified
+updated: 2026-12-24
 ---
 
 # バムン美術 / Bamum Art
@@ -81,11 +81,21 @@ updated: 2026-09-16
 ## ベルリン・パリでの収蔵
 
 1908年、ンジョヤ王は隣国ンソ王国への共同遠征の後、王座をドイツ皇帝ヴィルヘルム2世へ贈った。
-現在この王座（の複製）はベルリンの民族学博物館が所蔵する。パリのケ・ブランリー美術館にも別の
-バムン王座が所蔵される（同館公式ページ）。これに基づき`relations`へ`diffused_to`を
-`place/berlin`・`place/paris`の双方に張り、africa-sub起源からeurope-westへの接続を記録した。
+現在この王座はベルリンの民族学博物館が所蔵し、複製は首都フンバンに残った（同館公式ページ、2026-12-24に本文を確認）。
+これに基づき`relations`へ`diffused_to`を`place/berlin`に張り、africa-sub起源からeurope-westへの接続を記録した。
+以前記していたパリのケ・ブランリー美術館の玉座は、同館ページの本文にその記述が無く、他の一次・機関資料にも
+届いていないため、`place/paris`への関係を外した。
+
+## 時間・空間・kind の根拠
+
+ベルリン民族学博物館の同ページ（機関資料、2026-12-24取得）は、バムン王国を「カメルーン・グラスフィールズにあり、
+19世紀最後の3分の1以降の豪華な宮廷美術（opulent, courtly art）で知られる」とし、ンジョヤ王の治世を
+ca. 1887–1933と記す。`time`は治世の幅、`originated_in`は王都フンバン、`kind: period-style`は
+王の庇護下の宮廷美術という枠をこれで確かめた。
 
 ## 未着手
+
+- パリのケ・ブランリー美術館が所蔵するバムンの玉座の一次・機関資料での確認（今回は同館ページに届かず未確認）
 
 - 王イブラヒム・ンジョヤを person エンティティとして立てるかどうか
 - 王座「マンドゥ・イェヌ」を work エンティティとして立てるかどうか
