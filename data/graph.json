@@ -2749,12 +2749,12 @@
         },
         {
           "field": "originated_in",
-          "source": "https://en.wikipedia.org/wiki/Foumban_Royal_Palace",
+          "source": "https://www.smb.museum/en/museums-institutions/ethnologisches-museum/collection-research/focus-on-collection-holdings/mandu-yenu-the-royal-throne-of-bamum/",
           "certainty": "scholarly"
         },
         {
           "field": "kind",
-          "source": "https://en.wikipedia.org/wiki/Kingdom_of_Bamum",
+          "source": "https://www.smb.museum/en/museums-institutions/ethnologisches-museum/collection-research/focus-on-collection-holdings/mandu-yenu-the-royal-throne-of-bamum/",
           "certainty": "scholarly"
         }
       ],
@@ -2769,12 +2769,6 @@
         {
           "type": "diffused_to",
           "target": "place/berlin",
-          "certainty": "scholarly",
-          "source": "https://www.smb.museum/en/museums-institutions/ethnologisches-museum/collection-research/focus-on-collection-holdings/mandu-yenu-the-royal-throne-of-bamum/"
-        },
-        {
-          "type": "diffused_to",
-          "target": "place/paris",
           "certainty": "scholarly",
           "source": "https://www.smb.museum/en/museums-institutions/ethnologisches-museum/collection-research/focus-on-collection-holdings/mandu-yenu-the-royal-throne-of-bamum/"
         }
@@ -2798,11 +2792,11 @@
         {
           "url": "https://www.smb.museum/en/museums-institutions/ethnologisches-museum/collection-research/focus-on-collection-holdings/mandu-yenu-the-royal-throne-of-bamum/",
           "kind": "institutional",
-          "note": "ベルリン民族学博物館の公式ページ。王座『マンドゥ・イェヌ』の複製が1908年、ンジョヤ王から ドイツ皇帝ヴィルヘルム2世へ贈られ、現在同館所蔵であること、玉座がヨーロッパ産ガラスビーズと インド洋産の子安貝で装飾されていることを記す。パリのケ・ブランリー美術館にも別の玉座が 所蔵されると記す"
+          "note": "ベルリン民族学博物館の公式ページ。王座『マンドゥ・イェヌ』の複製が1908年、ンジョヤ王から ドイツ皇帝ヴィルヘルム2世へ贈られ、現在同館所蔵であること、玉座がヨーロッパ産ガラスビーズと インド洋産の子安貝で装飾されていることを記す。ンジョヤ王の治世を ca. 1887–1933、王国を カメルーン・グラスフィールズ（Cameroon Grasslands）にあり「19世紀最後の3分の1以降の豪華な宮廷 美術」で知られるとし、複製が首都フンバン（Foumban）に残ったと記す（2026-12-24に取得し本文を確認）"
         }
       ],
-      "status": "draft",
-      "updated": "2026-09-16",
+      "status": "verified",
+      "updated": "2026-12-24",
       "path": "entities/movements/bamum-art.md"
     },
     "movement/bandung-school": {
@@ -4850,7 +4844,7 @@
         }
       ],
       "status": "draft",
-      "updated": "2026-12-04",
+      "updated": "2026-12-24",
       "path": "entities/movements/conceptual-art.md"
     },
     "movement/constructivism": {
@@ -13236,7 +13230,7 @@
         }
       ],
       "status": "draft",
-      "updated": "2026-09-21",
+      "updated": "2026-12-24",
       "path": "entities/movements/mongol-zurag.md"
     },
     "movement/mono-ha": {
@@ -78525,13 +78519,6 @@
     },
     {
       "from": "movement/bamum-art",
-      "type": "diffused_to",
-      "to": "place/paris",
-      "certainty": "scholarly",
-      "source": "https://www.smb.museum/en/museums-institutions/ethnologisches-museum/collection-research/focus-on-collection-holdings/mandu-yenu-the-royal-throne-of-bamum/"
-    },
-    {
-      "from": "movement/bamum-art",
       "type": "originated_in",
       "to": "place/foumban"
     },
@@ -96288,12 +96275,6 @@
     },
     {
       "from": "place/berlin",
-      "type": "received",
-      "to": "movement/bamum-art",
-      "derived": true
-    },
-    {
-      "from": "place/paris",
       "type": "received",
       "to": "movement/bamum-art",
       "derived": true

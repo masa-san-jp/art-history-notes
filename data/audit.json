@@ -711,25 +711,10 @@
             "destination_regions": [
               "europe-west"
             ]
-          },
-          {
-            "kind": "diffused-to-place",
-            "edges": [
-              {
-                "from": "movement/bamum-art",
-                "type": "diffused_to",
-                "to": "place/paris",
-                "certainty": "scholarly",
-                "source": "https://www.smb.museum/en/museums-institutions/ethnologisches-museum/collection-research/focus-on-collection-holdings/mandu-yenu-the-royal-throne-of-bamum/"
-              }
-            ],
-            "destination_regions": [
-              "europe-west"
-            ]
           }
         ],
         "reasons": [
-          "2経路で起源region外へ到達"
+          "1経路で起源region外へ到達"
         ],
         "review": null
       },
