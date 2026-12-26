@@ -1205,7 +1205,7 @@
     },
     "movement/barroco-mineiro": {
       "completed": true,
-      "content_sha256": "a3e6e5b9209866b497eb63c14cdb7fcec034c073e74df93baf2a072c6c431c23",
+      "content_sha256": "bcab9ee5eb13b45c1ad967a5f786ef55a02ea132c6112e88d9fe2c99ccf72329",
       "history": [
         {
           "accepted": true,
@@ -1214,7 +1214,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": []
     },
     "movement/basohli-painting": {
@@ -6805,7 +6805,7 @@
     },
     "movement/ukrainian-baroque": {
       "completed": true,
-      "content_sha256": "979fb17837e0bb8c5c893107536d30af150a3fb604230ef4f2971a6bb38f9f2a",
+      "content_sha256": "8b61a903d734c817e50b395e53380c0dac0f6d50e701b58039301f6447f46e64",
       "history": [
         {
           "accepted": true,
@@ -6826,7 +6826,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": [
         {
           "evidence": "西欧のバロックに比べ装飾が控えめで単純な形態",
@@ -6834,6 +6834,7 @@
           "source_locator": "entities/movements/ukrainian-baroque.md#定義と範囲",
           "source_refs": [
             "https://en.wikipedia.org/wiki/Ukrainian_Baroque",
+            "https://whc.unesco.org/en/list/527/",
             "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CP%5CA%5CPortraiture.htm",
             "https://www.wikidata.org/wiki/Q1542287"
           ]

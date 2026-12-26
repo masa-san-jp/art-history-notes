@@ -3236,9 +3236,9 @@
         "none_reason": null
       },
       "time": {
-        "start": "171X",
-        "end": "18XX",
-        "display": "18世紀初頭〜19世紀。中心地ヴィラ・リカ（現オウロ・プレット）の建設が1711年。金・ ダイヤモンド鉱山の繁栄を背景に様式が発達し、アレイジャジーニョ（1738年頃-1814年）の代表作 《十二預言者像》（コンゴーニャス、1800-1805年）を頂点として19世紀まで続いたとされる"
+        "start": "17XX",
+        "end": "17XX",
+        "display": "ユネスコ世界遺産の説明は、オウロ・プレット（ヴィラ・リカ）を18世紀初頭の創設・1720年から1897年のミナスジェライス州都とし、ブラジル・バロックの最重要作の多くを生んだ地とする。コンゴーニャスの聖域は18世紀後半の建設とする。このため始期・終期とも18世紀とした。1711年（ヴィラ・リカ建設）と、19世紀までの継続（アレイジャジーニョの《十二預言者像》1800-1805年）はWikipediaのみに拠り、機関資料では確かめていない"
       },
       "naming": {
         "self_identified": false,
@@ -3250,17 +3250,17 @@
       "claims": [
         {
           "field": "time",
-          "source": "https://en.wikipedia.org/wiki/Aleijadinho",
+          "source": "https://whc.unesco.org/en/list/124/",
           "certainty": "scholarly"
         },
         {
           "field": "originated_in",
-          "source": "https://pt.wikipedia.org/wiki/Barroco_mineiro",
+          "source": "https://whc.unesco.org/en/list/124/",
           "certainty": "scholarly"
         },
         {
           "field": "kind",
-          "source": "https://pt.wikipedia.org/wiki/Barroco_mineiro",
+          "source": "https://whc.unesco.org/en/list/124/",
           "certainty": "scholarly"
         }
       ],
@@ -3293,10 +3293,20 @@
           "url": "https://en.wikipedia.org/wiki/Aleijadinho",
           "kind": "reference",
           "note": "アントニオ・フランシスコ・リズボア（愛称アレイジャジーニョ、1730または1738年-1814年）の 項。ブラジル植民地美術の『ほぼ総意による最大の担い手』とされ、活動地をオウロ・プレット、 サバラー、サン・ジョアン・デル・レイ、コンゴーニャスとする。代表作《十二預言者像》 （コンゴーニャス、1800-1805年、蝋石彫刻）を記す"
+        },
+        {
+          "url": "https://whc.unesco.org/en/list/124/",
+          "kind": "institutional",
+          "note": "ユネスコ世界遺産「Historic Town of Ouro Preto」（登録番号124）の説明。18世紀初頭に創設された金鉱の中心ヴィラ・リカ（現オウロ・プレット）が1720-1897年ミナスジェライス州の都で、『ブラジル・バロック期の最重要作の多くを担った傑出した芸術家』（アレイジャジーニョ、マヌエル・ダ・コスタ・アタイーデら）の拠点だったと記す。2026-12-27にWayback Machine（2024年版）で確認（whc.unesco.orgへの直接取得はCloudflareで403）"
+        },
+        {
+          "url": "https://whc.unesco.org/en/list/334/",
+          "kind": "institutional",
+          "note": "ユネスコ世界遺産「Sanctuary of Bom Jesus do Congonhas」（登録番号334）の説明。聖域を『18世紀後半』の建設とし、ソープストーンの十二預言者像などをアレイジャジーニョの業績とする。2026-12-27にWayback Machine（2024年版）で確認"
         }
       ],
-      "status": "draft",
-      "updated": "2026-11-18",
+      "status": "verified",
+      "updated": "2026-12-27",
       "path": "entities/movements/barroco-mineiro.md"
     },
     "movement/basohli-painting": {
@@ -19520,7 +19530,7 @@
       "time": {
         "start": "16XX",
         "end": "17XX",
-        "display": "17〜18世紀、コサック・ヘーチマン国家（Hetmanate）の時代に広まった。ヘーチマン、 イヴァン・マゼーパの治世（1687-1708年）に最盛期を迎えたとされる"
+        "display": "ユネスコ世界遺産「キーウ：聖ソフィア大聖堂と関連修道院群、キーウ・ペチェールシク大修道院」の説明は、聖ソフィア大聖堂を囲む修道院建築が17〜18世紀にウクライナ・バロックの造形で建てられたとし、時代区分をヘーチマン国家期とする。このため17〜18世紀とした。イヴァン・マゼーパの治世（1687-1708年）に最盛期を迎えたとするWikipediaの記述は、機関資料では確かめていない"
       },
       "naming": {
         "self_identified": false,
@@ -19532,17 +19542,17 @@
       "claims": [
         {
           "field": "time",
-          "source": "https://en.wikipedia.org/wiki/Ukrainian_Baroque",
+          "source": "https://whc.unesco.org/en/list/527/",
           "certainty": "scholarly"
         },
         {
           "field": "originated_in",
-          "source": "https://en.wikipedia.org/wiki/Ukrainian_Baroque",
+          "source": "https://whc.unesco.org/en/list/527/",
           "certainty": "scholarly"
         },
         {
           "field": "kind",
-          "source": "https://en.wikipedia.org/wiki/Ukrainian_Baroque",
+          "source": "https://whc.unesco.org/en/list/527/",
           "certainty": "scholarly"
         }
       ],
@@ -19575,10 +19585,15 @@
           "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CP%5CA%5CPortraiture.htm",
           "kind": "reference",
           "note": "ウクライナ百科事典の『Portraiture』項。ラテン語persona由来の『パルスナ（parsunnyi）』 肖像画が、フメリニツキー・マゼーパら歴代ヘーチマンを正装で描いたと記す"
+        },
+        {
+          "url": "https://whc.unesco.org/en/list/527/",
+          "kind": "institutional",
+          "note": "ユネスコ世界遺産「Kyiv: Saint-Sophia Cathedral and Related Monastic Buildings, Kyiv-Pechersk Lavra」（登録番号527）の説明。遺産をキーウ・ルーシ期とヘーチマン国家期の2つの時代に属するとし、聖ソフィア大聖堂を囲む鐘楼・府主教邸・食堂・ザボロフスキー門などの修道院建築を『17〜18世紀にウクライナ・バロックの造形で建てた』と記す。2026-12-27にWayback Machine（2024年版）で確認（whc.unesco.orgへの直接取得はCloudflareで403）"
         }
       ],
-      "status": "draft",
-      "updated": "2026-09-21",
+      "status": "verified",
+      "updated": "2026-12-27",
       "path": "entities/movements/ukrainian-baroque.md"
     },
     "movement/utagawa-school": {
