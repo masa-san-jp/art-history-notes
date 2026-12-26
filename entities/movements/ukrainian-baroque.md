@@ -16,8 +16,7 @@ authority:
 time:
   start: "16XX"
   end: "17XX"
-  display: "17〜18世紀、コサック・ヘーチマン国家（Hetmanate）の時代に広まった。ヘーチマン、
-    イヴァン・マゼーパの治世（1687-1708年）に最盛期を迎えたとされる"
+  display: "ユネスコ世界遺産「キーウ：聖ソフィア大聖堂と関連修道院群、キーウ・ペチェールシク大修道院」の説明は、聖ソフィア大聖堂を囲む修道院建築が17〜18世紀にウクライナ・バロックの造形で建てられたとし、時代区分をヘーチマン国家期とする。このため17〜18世紀とした。イヴァン・マゼーパの治世（1687-1708年）に最盛期を迎えたとするWikipediaの記述は、機関資料では確かめていない"
 naming:
   self_identified: false
   named_by: null
@@ -27,9 +26,9 @@ naming:
     美術史記述による呼称。『マゼーパ・バロック』はヘーチマン、イヴァン・マゼーパの個人名に
     由来するが、マゼーパ自身がこの様式を自らの名で名乗った記録は無い"
 claims:
-  - {field: time, source: "https://en.wikipedia.org/wiki/Ukrainian_Baroque", certainty: scholarly}
-  - {field: originated_in, source: "https://en.wikipedia.org/wiki/Ukrainian_Baroque", certainty: scholarly}
-  - {field: kind, source: "https://en.wikipedia.org/wiki/Ukrainian_Baroque", certainty: scholarly}
+  - {field: time, source: "https://whc.unesco.org/en/list/527/", certainty: scholarly}
+  - {field: originated_in, source: "https://whc.unesco.org/en/list/527/", certainty: scholarly}
+  - {field: kind, source: "https://whc.unesco.org/en/list/527/", certainty: scholarly}
 evidence: []
 space:
   - {role: originated_in, target: place/kyiv}
@@ -47,8 +46,11 @@ sources:
     kind: reference
     note: "ウクライナ百科事典の『Portraiture』項。ラテン語persona由来の『パルスナ（parsunnyi）』
       肖像画が、フメリニツキー・マゼーパら歴代ヘーチマンを正装で描いたと記す"
-status: draft
-updated: 2026-09-21
+  - url: "https://whc.unesco.org/en/list/527/"
+    kind: institutional
+    note: "ユネスコ世界遺産「Kyiv: Saint-Sophia Cathedral and Related Monastic Buildings, Kyiv-Pechersk Lavra」（登録番号527）の説明。遺産をキーウ・ルーシ期とヘーチマン国家期の2つの時代に属するとし、聖ソフィア大聖堂を囲む鐘楼・府主教邸・食堂・ザボロフスキー門などの修道院建築を『17〜18世紀にウクライナ・バロックの造形で建てた』と記す。2026-12-27にWayback Machine（2024年版）で確認（whc.unesco.orgへの直接取得はCloudflareで403）"
+status: verified
+updated: 2026-12-27
 ---
 
 # ウクライナ・バロック / Ukrainian Baroque
@@ -77,6 +79,17 @@ updated: 2026-09-21
 `period-style` とした。単一の血縁・工房ではなく、コサック・ヘーチマン国家という政体の存続期間を
 通じて、複数の担い手（建築家、イコン画家、パルスナの画家）が制作し続けた点を、
 [タルノヴォ画派](tarnovo-artistic-school.md)・[サンテロ](santero.md)と同型の構造と見た。
+
+## ユネスコによる確認（2026-12-27）
+
+ユネスコ世界遺産の説明は、キーウの聖ソフィア大聖堂を囲む鐘楼・府主教邸・食堂・ザボロフスキー門など
+の修道院建築を、ヘーチマン国家期の17〜18世紀にウクライナ・バロックの造形で建てたと記す。これで
+`time`（17〜18世紀）・`originated_in`（キーウ）・`kind`（国家期に結びつく時代の造形）を機関資料で
+確かめた。
+
+**未確認**: イヴァン・マゼーパの治世（1687-1708年）に最盛期を迎えたこと、チェルニーヒウが
+もう一つの中心地であること、造形の発生地がキーウであること（ユネスコはキーウの遺構を挙げるのみ
+で発生地とは述べない）。いずれもWikipediaのみに拠る。
 
 ## 未着手
 
