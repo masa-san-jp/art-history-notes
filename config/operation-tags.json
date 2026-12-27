@@ -2489,7 +2489,7 @@
     },
     "movement/four-wangs": {
       "completed": true,
-      "content_sha256": "433f3194fcba4cc82a1321452440555e7559c227af736b4762a85eb1abca0f0a",
+      "content_sha256": "ff3b4675d9e34f6a9878df3785c044fb4d457ea666dff5fe69650dd26a66378f",
       "history": [
         {
           "accepted": true,
@@ -2498,7 +2498,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": []
     },
     "movement/futurism": {
@@ -4244,7 +4244,7 @@
     },
     "movement/makonde-carving": {
       "completed": true,
-      "content_sha256": "7966c150bcf299eb7a659c08aaeb853beba8546db61d708f8ada212d6f69f953",
+      "content_sha256": "48d70ec2be298e6c849abc4a5d2766579b78e5d0ada64d66f51e3c9fa4a0c633",
       "history": [
         {
           "accepted": true,
@@ -4277,7 +4277,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": [
         {
           "evidence": "マコンデ人（Wikidata [Q48885](https://www.wikidata.org/wiki/Q48885)）が担う木彫",
@@ -4291,6 +4291,7 @@
             "https://journals.openedition.org/etudesafricaines/4878",
             "https://the-short-century.eaman.org/unit_titles/modern-art-in-tanzania/",
             "https://www.blackwoodconservation.org/makonde-art/",
+            "https://www.metmuseum.org/art/collection/search/503685",
             "https://www.wikidata.org/wiki/Q17109576"
           ]
         },
@@ -4306,6 +4307,7 @@
             "https://journals.openedition.org/etudesafricaines/4878",
             "https://the-short-century.eaman.org/unit_titles/modern-art-in-tanzania/",
             "https://www.blackwoodconservation.org/makonde-art/",
+            "https://www.metmuseum.org/art/collection/search/503685",
             "https://www.wikidata.org/wiki/Q17109576"
           ]
         }
@@ -5920,7 +5922,7 @@
     },
     "movement/rinpa": {
       "completed": true,
-      "content_sha256": "c9849f5458a552c17ef24f7003c1173d07e6f4e53b09cd9cd58075df47e6a803",
+      "content_sha256": "5094f339d7fe05bb74ae9972aebce764c15cdedf07143928f9676dec328a716e",
       "history": [
         {
           "accepted": true,
@@ -5929,7 +5931,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": []
     },
     "movement/rococo": {

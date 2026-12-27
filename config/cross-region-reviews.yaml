@@ -48,13 +48,6 @@ reviews:
   sources:
   - https://www.moma.org/documents/moma_catalogue_1702_300298262.pdf
   - https://www.wikidata.org/wiki/Q80113
-- movement_id: movement/four-wangs
-  status: no-documented-cross-region-relation
-  checked: '2026-08-25'
-  note: 2026-08-25時点で、movement→movement relation、movement→placeのdiffused_to、space.active_in、movement→event/orgのexhibited_at→held_at/sited_inの4経路を、当該movementに登録された資料を対象に確認した。起源region外への文書化された接続は確認できない。未確認なのは、資料化されていない個人間往来・展示・受容、ならびに視覚的類似だけであり、視覚的類似から因果関係は推定していない。
-  sources:
-  - https://www.kyohaku.go.jp/old/eng/theme/floor2_5/past/chinese_20150512.html
-  - https://www.shanghaimuseum.net/mu/frontend/pg/article/id/RI00004055
 - movement_id: movement/golden-horde-art
   status: no-documented-cross-region-relation
   checked: '2026-09-16'
@@ -118,13 +111,6 @@ reviews:
   sources:
   - https://ja.wikipedia.org/wiki/%E6%96%87%E4%BA%BA%E7%94%BB
   - https://www.britannica.com/art/wenrenhua
-- movement_id: movement/makonde-carving
-  status: no-documented-cross-region-relation
-  checked: '2026-08-25'
-  note: 2026-08-25時点で、movement→movement relation、movement→placeのdiffused_to、space.active_in、movement→event/orgのexhibited_at→held_at/sited_inの4経路を、当該movementに登録された資料を対象に確認した。起源region外への文書化された接続は確認できない。未確認なのは、資料化されていない個人間往来・展示・受容、ならびに視覚的類似だけであり、視覚的類似から因果関係は推定していない。
-  sources:
-  - https://journals.openedition.org/etudesafricaines/4878
-  - https://en.wikipedia.org/wiki/Makonde_art
 - movement_id: movement/mandalay-style
   status: no-documented-cross-region-relation
   checked: '2026-08-25'
@@ -195,13 +181,6 @@ reviews:
   sources:
   - https://www.britannica.com/art/Realism-art
   - https://www.wikidata.org/wiki/Q2642826
-- movement_id: movement/rinpa
-  status: no-documented-cross-region-relation
-  checked: '2026-08-25'
-  note: 2026-08-25時点で、movement→movement relation、movement→placeのdiffused_to、space.active_in、movement→event/orgのexhibited_at→held_at/sited_inの4経路を、当該movementに登録された資料を対象に確認した。起源region外への文書化された接続は確認できない。未確認なのは、資料化されていない個人間往来・展示・受容、ならびに視覚的類似だけであり、視覚的類似から因果関係は推定していない。
-  sources:
-  - https://www.wikidata.org/wiki/Q3179819
-  - https://www.getty.edu/research/tools/vocabularies/aat/
 - movement_id: movement/rococo
   status: no-documented-cross-region-relation
   checked: '2026-08-25'
