@@ -30,6 +30,7 @@ space:
 relations:
   - {type: influenced_by, target: person/dong-qichang, certainty: scholarly, source: "https://www.metmuseum.org/ko/essays/wang-hui-1632-1717"}
   - {type: influenced_by, target: movement/literati-painting, certainty: scholarly, source: "https://www.shanghaimuseum.net/mu/frontend/pg/article/id/RI00004055"}
+  - {type: diffused_to, target: place/new-york-city, certainty: scholarly, source: "https://www.metmuseum.org/art/collection/search/41481"}
 sources:
   - url: "https://www.wikidata.org/wiki/Q3099098"
     kind: authority
@@ -59,6 +60,9 @@ sources:
     kind: institutional
   - url: "https://www.metmuseum.org/ko/essays/wang-hui-1632-1717"
     kind: institutional
+  - url: "https://www.metmuseum.org/art/collection/search/41481"
+    kind: institutional
+    note: "メトロポリタン美術館収蔵、王翬《Landscapes after old masters》（中国、1674年・1677年の年記、1989.141.4a–rr、ディロン基金購入、1989年、isPublicDomain: true）。2026-12-28にMet Open Access APIで取得"
 images:
   - url: https://www.artic.edu/iiif/2/d2c1e32e-f890-a12a-19e0-f8d638d19bdf/full/843,/0/default.jpg
     source_page: https://www.artic.edu/artworks/86233
@@ -76,7 +80,7 @@ images:
     license: cc0
     note: "王原祁《倣黄公望山水図（Landscape after Huang Gongwang）》1701年、シカゴ美術館蔵（is_public_domain: true）"
 status: verified
-updated: 2026-08-25
+updated: 2026-12-28
 ---
 
 # 四王 / Four Wangs
@@ -227,6 +231,17 @@ Wikipediaの各人物記事の記述を採った。王時敏は「生于万历�
 **未確認**: 太倉と常熟以外での活動範囲（例えば王翬が『康熙南巡図』制作のため上京し北京で活動
 した記録が中国語版Wikipedia「王翬」にあるが、これを `space.role: active_in` として追加するかは
 判断していない）。
+
+### 域外での受容地点——ニューヨーク
+
+動いたのは**物**である。メトロポリタン美術館は王翬《古人に倣う山水（Landscapes after old masters）》
+（1674年・1677年の年記、1989.141.4a–rr、ディロン基金購入、1989年）を収蔵し、作者を「Wang Hui」、
+文化を「China」と記録している（[Met 41481](https://www.metmuseum.org/art/collection/search/41481)、
+取得元: Met Open Access API、2026-12-28、isPublicDomain: true）。`diffused_to place/new-york-city` は
+**四王の一人の作例が域外（americas-north）の美術館に入っている収蔵地点**を記録するにとどめ、
+ニューヨークの美術運動への影響は主張しない。
+
+**未確認**: 作例が中国からニューヨークへ渡った経路・年代。Met の記録は購入の年（1989年）までしか示さない。
 
 ## 未着手
 

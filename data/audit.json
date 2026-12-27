@@ -5,8 +5,8 @@
     "schema_version": 1,
     "movement_total": 181,
     "counts": {
-      "connected": 135,
-      "reviewed-no-documented-link": 46,
+      "connected": 138,
+      "reviewed-no-documented-link": 43,
       "unreviewed": 0
     },
     "connected": [
@@ -53,6 +53,7 @@
       "movement/ecole-de-dakar",
       "movement/ecole-de-tunis",
       "movement/fauvism",
+      "movement/four-wangs",
       "movement/futurism",
       "movement/gondarine-church-painting",
       "movement/goryeo-buddhist-painting",
@@ -84,6 +85,7 @@
       "movement/kokand-khanate-art",
       "movement/kongo-christian-art",
       "movement/lingnan-school",
+      "movement/makonde-carving",
       "movement/mamluk-art",
       "movement/mapuche-silverwork",
       "movement/marquesan-tiki",
@@ -119,6 +121,7 @@
       "movement/rai-stones",
       "movement/rattanakosin-mural-painting",
       "movement/renaissance",
+      "movement/rinpa",
       "movement/safavid-painting",
       "movement/santero",
       "movement/serbian-baroque-painting",
@@ -154,7 +157,6 @@
       "movement/colonial-limner-painting",
       "movement/dong-ho-painting",
       "movement/expressionism",
-      "movement/four-wangs",
       "movement/golden-horde-art",
       "movement/gujarat-sultanate-architecture",
       "movement/italian-divisionism",
@@ -168,7 +170,6 @@
       "movement/lapita-pottery",
       "movement/latte-stone-architecture",
       "movement/literati-painting",
-      "movement/makonde-carving",
       "movement/malacca-sultanate-art",
       "movement/mandalay-style",
       "movement/mannerism",
@@ -182,7 +183,6 @@
       "movement/ottoman-miniature",
       "movement/pa-fortification-architecture",
       "movement/realism",
-      "movement/rinpa",
       "movement/rococo",
       "movement/shanghai-school",
       "movement/shiraz-school",
@@ -1787,24 +1787,31 @@
       },
       {
         "movement_id": "movement/four-wangs",
-        "status": "reviewed-no-documented-link",
+        "status": "connected",
         "origin_regions": [
           "asia-east-china"
         ],
-        "routes": [],
-        "reasons": [
-          "2026-08-25時点で、movement→movement relation、movement→placeのdiffused_to、space.active_in、movement→event/orgのexhibited_at→held_at/sited_inの4経路を、当該movementに登録された資料を対象に確認した。起源region外への文書化された接続は確認できない。未確認なのは、資料化されていない個人間往来・展示・受容、ならびに視覚的類似だけであり、視覚的類似から因果関係は推定していない。"
+        "routes": [
+          {
+            "kind": "diffused-to-place",
+            "edges": [
+              {
+                "from": "movement/four-wangs",
+                "type": "diffused_to",
+                "to": "place/new-york-city",
+                "certainty": "scholarly",
+                "source": "https://www.metmuseum.org/art/collection/search/41481"
+              }
+            ],
+            "destination_regions": [
+              "americas-north"
+            ]
+          }
         ],
-        "review": {
-          "movement_id": "movement/four-wangs",
-          "status": "no-documented-cross-region-relation",
-          "checked": "2026-08-25",
-          "note": "2026-08-25時点で、movement→movement relation、movement→placeのdiffused_to、space.active_in、movement→event/orgのexhibited_at→held_at/sited_inの4経路を、当該movementに登録された資料を対象に確認した。起源region外への文書化された接続は確認できない。未確認なのは、資料化されていない個人間往来・展示・受容、ならびに視覚的類似だけであり、視覚的類似から因果関係は推定していない。",
-          "sources": [
-            "https://www.kyohaku.go.jp/old/eng/theme/floor2_5/past/chinese_20150512.html",
-            "https://www.shanghaimuseum.net/mu/frontend/pg/article/id/RI00004055"
-          ]
-        }
+        "reasons": [
+          "1経路で起源region外へ到達"
+        ],
+        "review": null
       },
       {
         "movement_id": "movement/futurism",
@@ -3065,24 +3072,31 @@
       },
       {
         "movement_id": "movement/makonde-carving",
-        "status": "reviewed-no-documented-link",
+        "status": "connected",
         "origin_regions": [
           "africa-sub"
         ],
-        "routes": [],
-        "reasons": [
-          "2026-08-25時点で、movement→movement relation、movement→placeのdiffused_to、space.active_in、movement→event/orgのexhibited_at→held_at/sited_inの4経路を、当該movementに登録された資料を対象に確認した。起源region外への文書化された接続は確認できない。未確認なのは、資料化されていない個人間往来・展示・受容、ならびに視覚的類似だけであり、視覚的類似から因果関係は推定していない。"
+        "routes": [
+          {
+            "kind": "diffused-to-place",
+            "edges": [
+              {
+                "from": "movement/makonde-carving",
+                "type": "diffused_to",
+                "to": "place/new-york-city",
+                "certainty": "scholarly",
+                "source": "https://www.metmuseum.org/art/collection/search/503685"
+              }
+            ],
+            "destination_regions": [
+              "americas-north"
+            ]
+          }
         ],
-        "review": {
-          "movement_id": "movement/makonde-carving",
-          "status": "no-documented-cross-region-relation",
-          "checked": "2026-08-25",
-          "note": "2026-08-25時点で、movement→movement relation、movement→placeのdiffused_to、space.active_in、movement→event/orgのexhibited_at→held_at/sited_inの4経路を、当該movementに登録された資料を対象に確認した。起源region外への文書化された接続は確認できない。未確認なのは、資料化されていない個人間往来・展示・受容、ならびに視覚的類似だけであり、視覚的類似から因果関係は推定していない。",
-          "sources": [
-            "https://journals.openedition.org/etudesafricaines/4878",
-            "https://en.wikipedia.org/wiki/Makonde_art"
-          ]
-        }
+        "reasons": [
+          "1経路で起源region外へ到達"
+        ],
+        "review": null
       },
       {
         "movement_id": "movement/malacca-sultanate-art",
@@ -4577,24 +4591,31 @@
       },
       {
         "movement_id": "movement/rinpa",
-        "status": "reviewed-no-documented-link",
+        "status": "connected",
         "origin_regions": [
           "asia-east-japan"
         ],
-        "routes": [],
-        "reasons": [
-          "2026-08-25時点で、movement→movement relation、movement→placeのdiffused_to、space.active_in、movement→event/orgのexhibited_at→held_at/sited_inの4経路を、当該movementに登録された資料を対象に確認した。起源region外への文書化された接続は確認できない。未確認なのは、資料化されていない個人間往来・展示・受容、ならびに視覚的類似だけであり、視覚的類似から因果関係は推定していない。"
+        "routes": [
+          {
+            "kind": "diffused-to-place",
+            "edges": [
+              {
+                "from": "movement/rinpa",
+                "type": "diffused_to",
+                "to": "place/new-york-city",
+                "certainty": "scholarly",
+                "source": "https://www.metmuseum.org/art/collection/search/44896"
+              }
+            ],
+            "destination_regions": [
+              "americas-north"
+            ]
+          }
         ],
-        "review": {
-          "movement_id": "movement/rinpa",
-          "status": "no-documented-cross-region-relation",
-          "checked": "2026-08-25",
-          "note": "2026-08-25時点で、movement→movement relation、movement→placeのdiffused_to、space.active_in、movement→event/orgのexhibited_at→held_at/sited_inの4経路を、当該movementに登録された資料を対象に確認した。起源region外への文書化された接続は確認できない。未確認なのは、資料化されていない個人間往来・展示・受容、ならびに視覚的類似だけであり、視覚的類似から因果関係は推定していない。",
-          "sources": [
-            "https://www.wikidata.org/wiki/Q3179819",
-            "https://www.getty.edu/research/tools/vocabularies/aat/"
-          ]
-        }
+        "reasons": [
+          "1経路で起源region外へ到達"
+        ],
+        "review": null
       },
       {
         "movement_id": "movement/rococo",

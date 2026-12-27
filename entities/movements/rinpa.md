@@ -30,6 +30,7 @@ space:
   - {role: active_in, target: place/tokyo}
 relations:
   - {type: influenced_by, target: movement/yamato-e, certainty: scholarly, source: "https://jpsearch.go.jp/en/gallery/ndl-JBpERWwDqYZ"}
+  - {type: diffused_to, target: place/new-york-city, certainty: scholarly, source: "https://www.metmuseum.org/art/collection/search/44896"}
 sources:
   - url: "https://www.wikidata.org/wiki/Q3179819"
     kind: authority
@@ -41,6 +42,9 @@ sources:
     kind: authority
   - url: "https://www.metmuseum.org/it/essays/rinpa-painting-style"
     kind: institutional
+  - url: "https://www.metmuseum.org/art/collection/search/44896"
+    kind: institutional
+    note: "メトロポリタン美術館収蔵、尾形光琳《鶴と松と竹（Cranes, Pines, and Bamboo）》（日本、18世紀初頭、1975.268.62, .63、ハリー・G・C・パッカード・コレクション寄贈ほか、1975年、isPublicDomain: true）。2026-12-28にMet Open Access APIで取得"
 images:
   - url: https://images.metmuseum.org/CRDImages/as/original/DT231.jpg
     source_page: https://www.metmuseum.org/art/collection/search/39664
@@ -53,7 +57,7 @@ images:
     license: cc0
     note: "俵屋宗達《牡丹・木蓮・蒲公英図》（Peonies, Magnolia, and Dandelions）。シカゴ美術館蔵（is_public_domain: true）"
 status: verified
-updated: 2026-08-25
+updated: 2026-12-28
 ---
 
 # 琳派 / Rimpa school
@@ -109,6 +113,18 @@ Wikidata の inception は1600年。精度は不明なので EDTF では `1600~`
 「江戸琳派」と呼ばれたと説明している。したがって、江戸（現東京）を `active_in` として記録する
 （[国立国会図書館](https://www.ndl.go.jp/kaleido/entry/20/2.html)）。これは江戸琳派の担い手・作品を
 個別エンティティとして網羅したことを意味しない。
+
+### 域外での受容地点——ニューヨーク
+
+動いたのは**物**である。メトロポリタン美術館は尾形光琳《鶴と松と竹（Cranes, Pines, and Bamboo）》
+（日本、18世紀初頭、1975.268.62, .63、ハリー・G・C・パッカード・コレクション寄贈ほか、1975年）を収蔵し、
+作者を「Ogata Kōrin」、文化を「Japan」と記録している
+（[Met 44896](https://www.metmuseum.org/art/collection/search/44896)、取得元: Met Open Access API、
+2026-12-28、isPublicDomain: true）。`diffused_to place/new-york-city` は**琳派の主要画家の作例が
+域外（americas-north）の美術館に入っている収蔵地点**を記録するにとどめ、ニューヨークの美術運動への
+影響は主張しない。
+
+**未確認**: 作例が日本からニューヨークへ渡った経路・年代。Met の記録は寄贈の年（1975年）までしか示さない。
 
 ## 未着手
 

@@ -31,6 +31,7 @@ space:
   - {role: active_in, target: place/dar-es-salaam}
 relations:
   - {type: patronized_by, target: person/mohamed-peera, certainty: scholarly, source: "https://journals.openedition.org/etudesafricaines/4878"}
+  - {type: diffused_to, target: place/new-york-city, certainty: scholarly, source: "https://www.metmuseum.org/art/collection/search/503685"}
 sources:
   - url: "https://www.wikidata.org/wiki/Q17109576"
     kind: authority
@@ -48,8 +49,11 @@ sources:
     kind: reference
   - url: "https://journals.openedition.org/etudesafricaines/4878"
     kind: scholarly
+  - url: "https://www.metmuseum.org/art/collection/search/503685"
+    kind: institutional
+    note: "メトロポリタン美術館収蔵《Singanga》（マコンデ人、20世紀初頭、2002.221、ロジャース基金、2002年、国は「Tanzania」と記録、isPublicDomain: false）。2026-12-28にMet Open Access APIで取得"
 status: verified
-updated: 2026-08-25
+updated: 2026-12-28
 ---
 
 # マコンデ彫刻 / Makonde carving
@@ -176,6 +180,19 @@ blackwoodconservation.org、eaman）は「1950年代初頭」とするが、キ�
 という技法上の具体的な出来事の場所（モザンビーク側）を根拠に単一の `originated_in` とし、
 タンザニア側は本文の記述に留めた——本来は複数起源として扱うべき可能性があり、その場合は
 被覆マップ上「複数起源」として別集計されるべき対象である。
+
+### 域外での受容地点——ニューヨーク
+
+動いたのは**物**である。メトロポリタン美術館はマコンデ人の《Singanga》（20世紀初頭、2002.221、
+ロジャース基金、2002年）を収蔵し、文化を「Makonde people」、国を「Tanzania」と記録している
+（[Met 503685](https://www.metmuseum.org/art/collection/search/503685)、取得元: Met Open Access API、
+2026-12-28、isPublicDomain: false）。`diffused_to place/new-york-city` は**この作例が域外
+（americas-north）の美術館コレクションに入っている収蔵地点**を記録するにとどめ、ニューヨークの
+美術運動への影響は主張しない。
+
+**未確認**: 作例がタンザニアからニューヨークへ渡った経路・年代（収集者、取引、入手年）。Met の記録は
+取得の年（2002年）までしか示さない。また Met はこの作例の国をタンザニアとしており、本ファイルの
+`originated_in`（ムエダ、モザンビーク）とは別の地点である。
 
 ## 未着手
 

@@ -6614,6 +6614,12 @@
           "target": "movement/literati-painting",
           "certainty": "scholarly",
           "source": "https://www.shanghaimuseum.net/mu/frontend/pg/article/id/RI00004055"
+        },
+        {
+          "type": "diffused_to",
+          "target": "place/new-york-city",
+          "certainty": "scholarly",
+          "source": "https://www.metmuseum.org/art/collection/search/41481"
         }
       ],
       "sources": [
@@ -6672,6 +6678,11 @@
         {
           "url": "https://www.metmuseum.org/ko/essays/wang-hui-1632-1717",
           "kind": "institutional"
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/41481",
+          "kind": "institutional",
+          "note": "メトロポリタン美術館収蔵、王翬《Landscapes after old masters》（中国、1674年・1677年の年記、1989.141.4a–rr、ディロン基金購入、1989年、isPublicDomain: true）。2026-12-28にMet Open Access APIで取得"
         }
       ],
       "images": [
@@ -6698,7 +6709,7 @@
         }
       ],
       "status": "verified",
-      "updated": "2026-08-25",
+      "updated": "2026-12-28",
       "path": "entities/movements/four-wangs.md"
     },
     "movement/futurism": {
@@ -11566,6 +11577,12 @@
           "target": "person/mohamed-peera",
           "certainty": "scholarly",
           "source": "https://journals.openedition.org/etudesafricaines/4878"
+        },
+        {
+          "type": "diffused_to",
+          "target": "place/new-york-city",
+          "certainty": "scholarly",
+          "source": "https://www.metmuseum.org/art/collection/search/503685"
         }
       ],
       "sources": [
@@ -11600,10 +11617,15 @@
         {
           "url": "https://journals.openedition.org/etudesafricaines/4878",
           "kind": "scholarly"
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/503685",
+          "kind": "institutional",
+          "note": "メトロポリタン美術館収蔵《Singanga》（マコンデ人、20世紀初頭、2002.221、ロジャース基金、2002年、国は「Tanzania」と記録、isPublicDomain: false）。2026-12-28にMet Open Access APIで取得"
         }
       ],
       "status": "verified",
-      "updated": "2026-08-25",
+      "updated": "2026-12-28",
       "path": "entities/movements/makonde-carving.md"
     },
     "movement/malacca-sultanate-art": {
@@ -16778,6 +16800,12 @@
           "target": "movement/yamato-e",
           "certainty": "scholarly",
           "source": "https://jpsearch.go.jp/en/gallery/ndl-JBpERWwDqYZ"
+        },
+        {
+          "type": "diffused_to",
+          "target": "place/new-york-city",
+          "certainty": "scholarly",
+          "source": "https://www.metmuseum.org/art/collection/search/44896"
         }
       ],
       "sources": [
@@ -16800,6 +16828,11 @@
         {
           "url": "https://www.metmuseum.org/it/essays/rinpa-painting-style",
           "kind": "institutional"
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/44896",
+          "kind": "institutional",
+          "note": "メトロポリタン美術館収蔵、尾形光琳《鶴と松と竹（Cranes, Pines, and Bamboo）》（日本、18世紀初頭、1975.268.62, .63、ハリー・G・C・パッカード・コレクション寄贈ほか、1975年、isPublicDomain: true）。2026-12-28にMet Open Access APIで取得"
         }
       ],
       "images": [
@@ -16819,7 +16852,7 @@
         }
       ],
       "status": "verified",
-      "updated": "2026-08-25",
+      "updated": "2026-12-28",
       "path": "entities/movements/rinpa.md"
     },
     "movement/rococo": {
@@ -79256,6 +79289,13 @@
     },
     {
       "from": "movement/four-wangs",
+      "type": "diffused_to",
+      "to": "place/new-york-city",
+      "certainty": "scholarly",
+      "source": "https://www.metmuseum.org/art/collection/search/41481"
+    },
+    {
+      "from": "movement/four-wangs",
       "type": "originated_in",
       "to": "place/taicang"
     },
@@ -79946,6 +79986,13 @@
       "to": "person/mohamed-peera",
       "certainty": "scholarly",
       "source": "https://journals.openedition.org/etudesafricaines/4878"
+    },
+    {
+      "from": "movement/makonde-carving",
+      "type": "diffused_to",
+      "to": "place/new-york-city",
+      "certainty": "scholarly",
+      "source": "https://www.metmuseum.org/art/collection/search/503685"
     },
     {
       "from": "movement/makonde-carving",
@@ -80806,6 +80853,13 @@
       "to": "movement/yamato-e",
       "certainty": "scholarly",
       "source": "https://jpsearch.go.jp/en/gallery/ndl-JBpERWwDqYZ"
+    },
+    {
+      "from": "movement/rinpa",
+      "type": "diffused_to",
+      "to": "place/new-york-city",
+      "certainty": "scholarly",
+      "source": "https://www.metmuseum.org/art/collection/search/44896"
     },
     {
       "from": "movement/rinpa",
@@ -96731,6 +96785,12 @@
       "derived": true
     },
     {
+      "from": "place/new-york-city",
+      "type": "received",
+      "to": "movement/four-wangs",
+      "derived": true
+    },
+    {
       "from": "person/filippo-tommaso-marinetti",
       "type": "created",
       "to": "movement/futurism",
@@ -97111,6 +97171,12 @@
     {
       "from": "person/mohamed-peera",
       "type": "patronized",
+      "to": "movement/makonde-carving",
+      "derived": true
+    },
+    {
+      "from": "place/new-york-city",
+      "type": "received",
       "to": "movement/makonde-carving",
       "derived": true
     },
@@ -97621,6 +97687,12 @@
     {
       "from": "movement/yamato-e",
       "type": "influenced",
+      "to": "movement/rinpa",
+      "derived": true
+    },
+    {
+      "from": "place/new-york-city",
+      "type": "received",
       "to": "movement/rinpa",
       "derived": true
     },
