@@ -471,7 +471,7 @@
     },
     "movement/muhammad-ali-mosque-architecture": {
       "completed": true,
-      "content_sha256": "cb780454382f7d6a8e70d30fe82c871059fe147fa88e62ff90536da7aad5db2b",
+      "content_sha256": "a7cec381b719c9708a8546e963e6a2a12191cd41a76802bad9939146d88c50ac",
       "history": [
         {
           "accepted": true,
@@ -492,7 +492,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "3c2b53d487cd5afdcf3bdc46e03bc00697cfe683",
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": [
         {
           "evidence": "モスクを、おそらくギリシャ人かアルメニア人の建築家により建てさせた。",
@@ -500,6 +500,7 @@
           "source_locator": "entities/movements/muhammad-ali-mosque-architecture.md#定義と範囲",
           "source_refs": [
             "https://en.wikipedia.org/wiki/Mosque_of_Muhammad_Ali",
+            "https://whc.unesco.org/en/list/89/",
             "https://www.wikidata.org/wiki/Q652046"
           ]
         }

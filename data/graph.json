@@ -11212,9 +11212,9 @@
         "none_reason": null
       },
       "time": {
-        "start": "09XX",
-        "end": "17XX",
-        "display": "英語版Wikipedia『Latte stone』は、紀元900年頃に使用が始まり、1521年の フェルディナンド・マゼラン来航後も続いたが、スペインによる植民地化を経て1700年頃 までに完全に廃れたと記す"
+        "start": "07XX",
+        "end": "16XX",
+        "display": "Guampedia『Latte Structures』（2026-12-29取得）は、研究者の間で最古のラッテの年代に 合意がなく、1200 BP（西暦750年頃）とする説と800 BP（西暦1150年頃）とする説があるが、 伝統的なラッテ建築は300 BP（西暦1650年頃）までに止んだとする点では概ね一致すると記す。 startは早い側の説（07XX）、endは終了期（16XX）で置いた。英語版Wikipediaの『紀元900年頃に 開始、1700年頃までに廃れた』は本欄では採らない"
       },
       "naming": {
         "self_identified": false,
@@ -11226,17 +11226,17 @@
       "claims": [
         {
           "field": "time",
-          "source": "https://en.wikipedia.org/wiki/Latte_stone",
+          "source": "https://www.guampedia.com/latte-structures/",
           "certainty": "scholarly"
         },
         {
           "field": "originated_in",
-          "source": "https://en.wikipedia.org/wiki/Latte_stone",
+          "source": "https://www.guampedia.com/latte-structures/",
           "certainty": "scholarly"
         },
         {
           "field": "kind",
-          "source": "https://www.wikidata.org/wiki/Q4211672",
+          "source": "https://www.guampedia.com/latte-structures/",
           "certainty": "scholarly"
         }
       ],
@@ -11257,10 +11257,20 @@
           "url": "https://en.wikipedia.org/wiki/Latte_stone",
           "kind": "reference",
           "note": "『Latte stone』の項。半球形の笠石を頂く柱状の石造構造物で、初期のチャモロ人が 建物の土台として用い始めたのは紀元900年頃とし、1521年のマゼラン来航後も一般的に 使われ続けたが、スペインによる植民地化を経て1700年頃までに完全に廃れたと記す。 現在ではグアム・北マリアナ諸島の米国硬貨、道路標識などにチャモロ人アイデンティティ の象徴として用いられると記す"
+        },
+        {
+          "url": "https://www.guampedia.com/latte-structures/",
+          "kind": "scholarly",
+          "note": "Guampedia『Latte Structures』（2026-12-29取得）。マリアナ諸島に固有の石造遺構とし、 半球形の笠石（tåsa）を矩形・台形の石柱（haligi）に載せ、通常は二列に並べて切妻の 木造・草葺き建物を支えたと記す。最古のラッテの年代は研究者間で1200 BPと800 BPに 割れるが、伝統的なラッテ建築は300 BPまでに止んだとする点は概ね一致し、ラッテと関連する 道具・土器の複合は『チャモロ文化の自然な発展』と見る専門家が多い一方、征服民または 別の移住の波による造営とする説もあると記す。著者・運営主体はページ本文から未確認"
+        },
+        {
+          "url": "https://www.guampedia.com/latte/",
+          "kind": "scholarly",
+          "note": "Guampedia『Latte』（2026-12-29取得）。マリアナ諸島の古代の人々に帰されるラッテを、 家屋の支柱を表す石柱と笠石の呼称とし、グアム後期先史時代（約1200〜300 BP）に使われ始め、 スペインによる植民地化の後に放棄されたと記す。『casas de los antiguos』（古人の家）という 呼び名を挙げ、ほかのオセアニアの文化にこの形の石造建築を用いた例は知られていないと記す。 著者・運営主体はページ本文から未確認"
         }
       ],
-      "status": "draft",
-      "updated": "2026-09-16",
+      "status": "verified",
+      "updated": "2026-12-29",
       "path": "entities/movements/latte-stone-architecture.md"
     },
     "movement/lingnan-school": {
@@ -13559,7 +13569,7 @@
       "id": "movement/muhammad-ali-mosque-architecture",
       "uri": "urn:ahn:movement/muhammad-ali-mosque-architecture",
       "type": "movement",
-      "kind": "self-declared",
+      "kind": "period-style",
       "label_ja": "ムハンマド・アリー朝モスク建築",
       "label_en": "Muhammad Ali Dynasty Mosque Architecture",
       "authority": {
@@ -13572,9 +13582,9 @@
         "none_reason": "Wikidataの『Muhammad Ali Mosque』（Q652046）は建造物1件を指す個別項目であり、 様式・movement単位の項目ではないため採用しなかった。movement単位のWikidata項目は 検索で特定できなかった"
       },
       "time": {
-        "start": "1830",
-        "end": "1848",
-        "display": "1830年に建設開始、1848年（Wikidataのinception年）完成。実際の建設は 1857年頃まで続いたとする資料もある（英語版Wikipedia『Mosque of Muhammad Ali』）"
+        "start": "181X",
+        "end": "186X",
+        "display": "UNESCO世界遺産センター『Historic Cairo』（2026-12-29にweb.archive.org経由で取得）は、 城塞のムハンマド・アリー・パシャ・モスクを1815-1865年と記す。start・endはこの範囲を10年代で 置いた。1830年着工・1848年完成とするWikidata・英語版Wikipediaの年は、UNESCOでは確かめて いないので採らない"
       },
       "naming": {
         "self_identified": false,
@@ -13586,17 +13596,17 @@
       "claims": [
         {
           "field": "time",
-          "source": "https://www.wikidata.org/wiki/Q652046",
+          "source": "https://whc.unesco.org/en/list/89/",
           "certainty": "scholarly"
         },
         {
           "field": "originated_in",
-          "source": "https://en.wikipedia.org/wiki/Mosque_of_Muhammad_Ali",
+          "source": "https://whc.unesco.org/en/list/89/",
           "certainty": "scholarly"
         },
         {
           "field": "kind",
-          "source": "https://en.wikipedia.org/wiki/Mosque_of_Muhammad_Ali",
+          "source": "https://whc.unesco.org/en/list/89/",
           "certainty": "scholarly"
         }
       ],
@@ -13631,10 +13641,15 @@
           "url": "https://en.wikipedia.org/wiki/Mosque_of_Muhammad_Ali",
           "kind": "reference",
           "note": "『Mosque of Muhammad Ali』の項。1827年、フランス人建築家パスカル・コストが ネオ・マムルーク様式を提案したが、ムハンマド・アリーはこれを退けたと記す。1832年から 進んだ実際の建設は『おそらくギリシャ人かアルメニア人』の建築家によるとし、様式は イスタンブールのシェフザーデ・モスク、スルタンアフメト・モスクと同じ配置を持つ 『完全にオットマン様式』であり、カイロの伝統的建築様式からの意図的な断絶を通じて、 ムハンマド・アリー自身がエジプトに新しい秩序を築こうとした意志の表れと解釈されると 記す。中庭北西の壁上には、1846年頃にフランス王ルイ・フィリップからルクソール・ オベリスクとの交換で贈られた鉄製の大時計塔（ネオ・ゴシックとオリエンタリズム様式の 混交）があると記す"
+        },
+        {
+          "url": "https://whc.unesco.org/en/list/89/",
+          "kind": "institutional",
+          "note": "UNESCO世界遺産センター『Historic Cairo』（2026-12-29取得、直接取得ではなくweb.archive.org/web/2024/経由）。 オスマン期のカイロの建築を、トルコの自然に着想した植物文のタイルを用いる『Ottoman style』と 特徴づけ、その例として『城塞のムハンマド・アリー・パシャ・モスク、1815-1865年』を挙げる。 19世紀の新カイロの建設により歴史地区は大きく損なわれずに残ったとも記す"
         }
       ],
-      "status": "draft",
-      "updated": "2026-11-17",
+      "status": "verified",
+      "updated": "2026-12-29",
       "path": "entities/movements/muhammad-ali-mosque-architecture.md"
     },
     "movement/nan-madol-architecture": {

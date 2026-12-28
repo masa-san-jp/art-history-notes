@@ -1,5 +1,5 @@
 ---
-as_of: 2026-12-09
+as_of: 2026-12-29
 depends_on: []
 ---
 
@@ -12,9 +12,9 @@ depends_on: []
 受け入れ条件の閾値も同じファイルに置いてある（issue #1 と対応）。
 
 <!-- generated:coverage:start -->
-データの最新日: 2026-12-09 — `uv run --locked python tools/build_graph.py` が生成（手で書き換えない）
+データの最新日: 2026-12-29 — `uv run --locked python tools/build_graph.py` が生成（手で書き換えない）
 
-movement **181** 件（stub 0件は不算入）／内訳 {'draft': 44, 'stub': 0, 'verified': 137}
+movement **181** 件（stub 0件は不算入）／内訳 {'draft': 42, 'stub': 0, 'verified': 139}
 concept **12** 件 / method **4** 件 / method→work|movement **3** 本
 
 | 文化圏 | 9BCE | 4C | 6C | 7C | 8C | 9C | 10C | 11C | 12C | 13C | 14C | 15C | 16C | 17C | 18C | 19C | 20C | 21C | 年代不明 | 計 |
@@ -31,7 +31,7 @@ concept **12** 件 / method **4** 件 / method→work|movement **3** 本
 | asia-east-korea（朝鮮半島） ※非西洋 |  |  |  |  |  |  |  |  |  | 1 |  | 1 |  | 1 | 1 |  | 1 |  |  | 5 |
 | asia-east-japan（日本） ※非西洋 |  |  |  |  |  | 1 |  |  |  | 1 |  | 2 |  | 1 | 3 | 1 | 4 |  |  | 13 |
 | americas-latin（中南米・カリブ） ※非西洋 |  |  |  |  |  |  |  |  |  |  |  | 1 | 2 | 1 | 2 | 1 | 5 |  |  | 12 |
-| oceania（オセアニア・太平洋） ※非西洋 |  |  | 1 |  |  |  | 1 | 1 |  | 1 | 1 | 1 | 1 |  | 1 | 1 | 1 |  | 6 | 16 |
+| oceania（オセアニア・太平洋） ※非西洋 |  |  | 1 |  | 1 |  |  | 1 |  | 1 | 1 | 1 | 1 |  | 1 | 1 | 1 |  | 6 | 16 |
 | **発生地未確認** |  |  |  |  | 1 |  |  | 1 |  |  |  |  |  |  |  |  |  | 1 |  | 3 |
 | **複数起源** |  |  |  |  |  |  |  |  |  |  |  | 1 |  |  |  |  |  |  |  | 1 |
 
