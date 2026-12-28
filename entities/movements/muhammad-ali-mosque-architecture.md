@@ -2,7 +2,7 @@
 id: movement/muhammad-ali-mosque-architecture
 uri: urn:ahn:movement/muhammad-ali-mosque-architecture
 type: movement
-kind: self-declared
+kind: period-style
 label_ja: ムハンマド・アリー朝モスク建築
 label_en: Muhammad Ali Dynasty Mosque Architecture
 authority:
@@ -16,10 +16,12 @@ authority:
     様式・movement単位の項目ではないため採用しなかった。movement単位のWikidata項目は
     検索で特定できなかった"
 time:
-  start: "1830"
-  end: "1848"
-  display: "1830年に建設開始、1848年（Wikidataのinception年）完成。実際の建設は
-    1857年頃まで続いたとする資料もある（英語版Wikipedia『Mosque of Muhammad Ali』）"
+  start: "181X"
+  end: "186X"
+  display: "UNESCO世界遺産センター『Historic Cairo』（2026-12-29にweb.archive.org経由で取得）は、
+    城塞のムハンマド・アリー・パシャ・モスクを1815-1865年と記す。start・endはこの範囲を10年代で
+    置いた。1830年着工・1848年完成とするWikidata・英語版Wikipediaの年は、UNESCOでは確かめて
+    いないので採らない"
 naming:
   self_identified: false
   named_by: null
@@ -28,9 +30,9 @@ naming:
   note: "モスクの名称『ムハンマド・アリー・モスク』自体は建立者の名を冠したものだが、
     これを様式movementとして括る呼称は後代の建築史記述による"
 claims:
-  - {field: time, source: "https://www.wikidata.org/wiki/Q652046", certainty: scholarly}
-  - {field: originated_in, source: "https://en.wikipedia.org/wiki/Mosque_of_Muhammad_Ali", certainty: scholarly}
-  - {field: kind, source: "https://en.wikipedia.org/wiki/Mosque_of_Muhammad_Ali", certainty: scholarly}
+  - {field: time, source: "https://whc.unesco.org/en/list/89/", certainty: scholarly}
+  - {field: originated_in, source: "https://whc.unesco.org/en/list/89/", certainty: scholarly}
+  - {field: kind, source: "https://whc.unesco.org/en/list/89/", certainty: scholarly}
 evidence: []
 space:
   - {role: originated_in, target: place/cairo}
@@ -53,8 +55,14 @@ sources:
       記す。中庭北西の壁上には、1846年頃にフランス王ルイ・フィリップからルクソール・
       オベリスクとの交換で贈られた鉄製の大時計塔（ネオ・ゴシックとオリエンタリズム様式の
       混交）があると記す"
-status: draft
-updated: 2026-11-17
+  - url: "https://whc.unesco.org/en/list/89/"
+    kind: institutional
+    note: "UNESCO世界遺産センター『Historic Cairo』（2026-12-29取得、直接取得ではなくweb.archive.org/web/2024/経由）。
+      オスマン期のカイロの建築を、トルコの自然に着想した植物文のタイルを用いる『Ottoman style』と
+      特徴づけ、その例として『城塞のムハンマド・アリー・パシャ・モスク、1815-1865年』を挙げる。
+      19世紀の新カイロの建設により歴史地区は大きく損なわれずに残ったとも記す"
+status: verified
+updated: 2026-12-29
 ---
 
 # ムハンマド・アリー朝モスク建築 / Muhammad Ali Dynasty Mosque Architecture
@@ -73,10 +81,12 @@ updated: 2026-11-17
 
 ## kind の判定
 
-`self-declared`とした。単一の血縁・工房の継承や、後代の美術史記述による括りではなく、
-ムハンマド・アリーというただ一人の統治者が、パスカル・コストの提案を退けてまで
-明確な政治的意図のもとに単一の様式選択（イスタンブールのオットマン帝室モスク様式の
-採用）を下した1回の宣言的な行為である点を重視した。
+`period-style`とした。当初は`self-declared`としていたが、ムハンマド・アリーがこの括りを名乗った
+記録は無く、モスクの呼称も建立者の名を冠しただけである（`naming`欄）。UNESCO世界遺産センター
+「Historic Cairo」（機関資料）は、このモスクを『Ottoman style』のカイロの例として、
+1815-1865年という時期とともに挙げる。担い手は一人の統治者だが、造形は王朝の統治期に紐づく
+建築であり、時代に結びついた形式として括るのが記録に近い。パスカル・コストの提案を退けた
+1回の選択という事実は、上の「定義と範囲」に残す。
 
 ## 空間的接続の判定
 

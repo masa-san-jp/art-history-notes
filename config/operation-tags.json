@@ -4144,7 +4144,7 @@
     },
     "movement/latte-stone-architecture": {
       "completed": true,
-      "content_sha256": "074d8b985d491ea2101c1e443f1f712d689e5e7c8d94fa8b0136ea9790dc8352",
+      "content_sha256": "67264be5e9fab2167c41a96ccde273f68032cb98d182145f913888cae50d4111",
       "history": [
         {
           "accepted": true,
@@ -4165,7 +4165,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": [
         {
           "evidence": "半球形の笠石（タサ）を頂く柱状の石材（ハリギ）\nからなる構造物",
@@ -4173,6 +4173,8 @@
           "source_locator": "entities/movements/latte-stone-architecture.md#定義と範囲",
           "source_refs": [
             "https://en.wikipedia.org/wiki/Latte_stone",
+            "https://www.guampedia.com/latte-structures/",
+            "https://www.guampedia.com/latte/",
             "https://www.wikidata.org/wiki/Q4211672"
           ]
         }
@@ -5024,7 +5026,7 @@
     },
     "movement/muhammad-ali-mosque-architecture": {
       "completed": true,
-      "content_sha256": "cb780454382f7d6a8e70d30fe82c871059fe147fa88e62ff90536da7aad5db2b",
+      "content_sha256": "a7cec381b719c9708a8546e963e6a2a12191cd41a76802bad9939146d88c50ac",
       "history": [
         {
           "accepted": true,
@@ -5033,7 +5035,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": []
     },
     "movement/nan-madol-architecture": {
