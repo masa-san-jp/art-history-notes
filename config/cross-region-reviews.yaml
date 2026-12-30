@@ -90,13 +90,6 @@ reviews:
   sources:
   - https://rubinmuseum.org/projecthimalayanart/essays/portrait-of-the-ninth-karmapa/
   - https://www.himalayanart.org/search/set.cfm?setID=248
-- movement_id: movement/khyenri-school
-  status: no-documented-cross-region-relation
-  checked: '2026-08-25'
-  note: 2026-08-25時点で、movement→movement relation、movement→placeのdiffused_to、space.active_in、movement→event/orgのexhibited_at→held_at/sited_inの4経路を、当該movementに登録された資料を対象に確認した。起源region外への文書化された接続は確認できない。未確認なのは、資料化されていない個人間往来・展示・受容、ならびに視覚的類似だけであり、視覚的類似から因果関係は推定していない。
-  sources:
-  - https://rubinmuseum.org/projecthimalayanart/essays/murals-of-gongkar-chode/
-  - https://www.himalayanart.org/search/set.cfm?setID=250
 - movement_id: movement/kowhaiwhai
   status: no-documented-cross-region-relation
   checked: '2026-08-25'
@@ -286,13 +279,6 @@ reviews:
   sources:
   - https://www.wikidata.org/wiki/Q3112053
   - https://en.wikipedia.org/wiki/Melayu_Kingdom
-- movement_id: movement/tongan-langi-architecture
-  status: no-documented-cross-region-relation
-  checked: '2026-09-16'
-  note: 2026-09-16時点で、movement→movement relation、movement→placeのdiffused_to、space.active_in、movement→event/orgのexhibited_at→held_at/sited_inの4経路を、当該movementに登録された資料を対象に確認した。石造の墓所建築という性質上可搬性の高い作例が乏しく、検索した範囲ではラーンギ建築や関連副葬品がトンガ域外の博物館へ収蔵された記録を確認できなかった。起源region外への文書化された接続は現時点で確認できない。
-  sources:
-  - https://www.wikidata.org/wiki/Q2359181
-  - https://en.wikipedia.org/wiki/Monuments_of_Tonga
 - movement_id: movement/malacca-sultanate-art
   status: no-documented-cross-region-relation
   checked: '2026-09-16'
@@ -321,3 +307,10 @@ reviews:
   sources:
   - https://www.wikidata.org/wiki/Q108907973
   - https://en.wikipedia.org/wiki/Kakatiya_dynasty
+- movement_id: movement/tongan-langi-architecture
+  status: no-documented-cross-region-relation
+  checked: '2026-09-16'
+  note: 2026-09-16時点で、movement→movement relation、movement→placeのdiffused_to、space.active_in、movement→event/orgのexhibited_at→held_at/sited_inの4経路を、当該movementに登録された資料を対象に確認した。石造の墓所建築という性質上可搬性の高い作例が乏しく、検索した範囲ではラーンギ建築や関連副葬品がトンガ域外の博物館へ収蔵された記録を確認できなかった。起源region外への文書化された接続は現時点で確認できない。
+  sources:
+  - https://www.wikidata.org/wiki/Q2359181
+  - https://en.wikipedia.org/wiki/Monuments_of_Tonga

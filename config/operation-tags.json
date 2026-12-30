@@ -6662,7 +6662,7 @@
     },
     "movement/tongan-langi-architecture": {
       "completed": true,
-      "content_sha256": "65c0f4e1498e372068b5ea6b42d2e2764956670847ca2343649d79146341e182",
+      "content_sha256": "502dbf91dfbbc1d98dfa85606d72f7d2a0ceedeb79281e77aa24a22363492d36",
       "history": [
         {
           "accepted": true,
@@ -6683,7 +6683,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "d5bd9bc544343fad551bda87bfe1b5623fda6061",
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": [
         {
           "evidence": "幅8フィートの珊瑚岩板を\n隙間なく組み合わせた",
@@ -6692,6 +6692,7 @@
           "source_refs": [
             "https://en.wikipedia.org/wiki/Monuments_of_Tonga",
             "https://en.wikipedia.org/wiki/Tu%CA%BBi_Tonga_Empire",
+            "https://whc.unesco.org/en/tentativelists/5167/",
             "https://www.wikidata.org/wiki/Q2359181"
           ]
         }
