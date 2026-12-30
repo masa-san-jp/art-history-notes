@@ -15,12 +15,9 @@ authority:
   none_reason: "movement単位のWikidata項目は検索で特定できなかった。ラーンギ（王墓）建築
     様式そのものを指す独立した項目は見当たらない"
 time:
-  start: "15XX"
-  end: "17XX"
-  display: "ラーンギ（トゥイ・トンガ王家の石造階段状墓所）自体は、13世紀半ばに遡る最古の
-    埋葬例が確認されるが、様式が最も洗練された『最も壮大』とされる例——トゥイ・
-    ウルアキマタ1世（テレア）による『パエパエ・オ・テレア』——は16世紀の建立とされる。
-    この最盛期を起点とした。トゥイ・トンガ王権が実質的な統治権を失ったのは17世紀とされる"
+  start: "12XX"
+  end: "18XX"
+  display: "ユネスコ世界遺産暫定リスト（トンガ政府提出）は、ムア（ラパハ）が13世紀から19世紀までトゥイ・トンガの第3の首都だったと記し、ラーンギ（王墓）はその間にトゥイ・トンガが葬られた場所とする。最古の埋葬は13世紀半ばとされ、最も壮大とされるパエパエ・オ・テレアは16世紀の建立とされる（二次情報）。暫定リストは王墓が現在も生きた儀礼の場だと記すため、終期は首都期の下限（19世紀）にとどめず、造営の下限を示す出典は未確認として18XXを仮置きした"
 naming:
   self_identified: false
   named_by: null
@@ -29,14 +26,17 @@ naming:
   note: "『ラーンギ』はトンガ語で王家の墓所を指す当事者由来の語だが、これを建築movementと
     して束ねるのは後代の考古学・建築史記述による"
 claims:
-  - {field: time, source: "https://en.wikipedia.org/wiki/Monuments_of_Tonga", certainty: scholarly}
-  - {field: originated_in, source: "https://en.wikipedia.org/wiki/Monuments_of_Tonga", certainty: scholarly}
-  - {field: kind, source: "https://en.wikipedia.org/wiki/Monuments_of_Tonga", certainty: scholarly}
+  - {field: time, source: "https://whc.unesco.org/en/tentativelists/5167/", certainty: scholarly}
+  - {field: originated_in, source: "https://whc.unesco.org/en/tentativelists/5167/", certainty: scholarly}
+  - {field: kind, source: "https://whc.unesco.org/en/tentativelists/5167/", certainty: scholarly}
 evidence: []
 space:
   - {role: originated_in, target: place/mua}
 relations: []
 sources:
+  - url: "https://whc.unesco.org/en/tentativelists/5167/"
+    kind: institutional
+    note: "UNESCO世界遺産暫定リスト『The Ancient Capitals of the Kingdom of Tonga』（トンガ政府提出、2007年。Wayback経由で2026-12-31取得）。ムア（ラパハ）が13〜19世紀のトゥイ・トンガの第3の首都で、約22基のラーンギ（土盛りの階段状台座を石板の壁で支える王墓）があると記す"
   - url: "https://www.wikidata.org/wiki/Q2359181"
     kind: authority
     note: "originated_inの対象地（ムア）のWikidata項目"
@@ -52,8 +52,8 @@ sources:
     kind: reference
     note: "『Tuʻi Tonga Empire』の項。ムアの王墓写真に『16世紀、ウルアキマタ1世建立』の
       注記があると記す"
-status: draft
-updated: 2026-09-16
+status: verified
+updated: 2026-12-31
 ---
 
 # トンガのラーンギ王墓建築 / Tongan Langi Royal Tomb Architecture
@@ -77,9 +77,11 @@ updated: 2026-09-16
 
 ## 時間の判定
 
-ラーンギ自体の起源は13世紀半ばに遡るが、本項では様式的に最も洗練され「最も壮大」と
-明示的に評されるパエパエ・オ・テレア（16世紀）を起点として採用した。より古い13世紀の
-埋葬例が存在することは`time.display`に残した。
+`start`は12XX（13世紀）とした。ユネスコ世界遺産暫定リスト（機関資料、2026-12-31取得）は、ムアが
+13世紀から19世紀までトゥイ・トンガの首都で、その地に約22基のラーンギがあると記す。様式的に最も
+壮大とされるパエパエ・オ・テレア（16世紀）は最盛期の例であり、起点にはしていない。`end`は首都期の
+下限に合わせて18XXとしたが、暫定リストは王墓が現在も儀礼の場だと記しており、造営の下限を示す
+出典は未確認である。
 
 ## 空間的接続の判定
 

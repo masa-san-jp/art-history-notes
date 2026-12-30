@@ -27,7 +27,8 @@ claims:
   - {field: kind, source: "https://rubinmuseum.org/projecthimalayanart/essays/murals-of-gongkar-chode/", certainty: scholarly}
 space:
   - {role: originated_in, target: place/gongkar-chode-monastery}
-relations: []
+relations:
+  - {type: responds_to, target: movement/newar-art, certainty: scholarly, source: "https://rubinmuseum.org/projecthimalayanart/essays/murals-of-gongkar-chode/"}
 sources:
   - url: "https://www.getty.edu/vow/AATFullDisplay?find=&logic=AND&note=&english=Y&subjectid=300264050"
     kind: authority
@@ -44,7 +45,7 @@ sources:
   - url: "https://www.wikidata.org/wiki/Q1253613"
     kind: authority
 status: verified
-updated: 2026-08-25
+updated: 2026-12-31
 ---
 
 # キェンリ派 / Khyenri school
@@ -185,6 +186,20 @@ Getty AATは典拠ID（同一性のハブ）としてのみ使う。
 （メンラ・トンドゥプがネニン僧院で学んだという記述と対称的に、キェンツェ・チェンモの修学地
 についての記述には今回当たっていない）。ゴンカル・チョデ僧院は確実な現存作例の所在地であって、
 必ずしも様式そのものの発祥地とは限らない。
+
+## ネパール系の造形との関係
+
+Rubin Museum Project Himalayan Art の論考「Murals of Gongkar Chode」（2026-12-31、Wayback経由で取得）の注11は、
+キェンツェ・チェンモによる伝統の創始が「チベットにおけるネパールおよびインドの絵画伝統の広がりに
+終止符を打ち、チベット独自の性格をもつ美術伝統の新しい方向を開いた」と記す。同論考はまた、
+ゴンカル・チョデの壁画をキェンツェ伝統で訓練された30人超の画家と、ネパール系の画法（Beri）で訓練された
+チベット人画家が描いたとし、キェンツェ伝統の絵では光背はあるが身光は描かれず、ネパール系の画法では
+僧の身体に光背と身光が付くと対比する。
+これを踏まえ、[ネワール美術](newar-art.md)への`responds_to`を`scholarly`で張った
+（賛否を問わない応答。動いたのは**画法**で、ネパール系の画法を学んだ画家が壁画制作に加わり、その後に
+離れる方向が立てられた）。メンリ派がネワール美術から受けた関係は[メンリ派](menri-school.md)に既にある。
+**未確認**: 論考の「Nepalese style」を本KBのネワール美術と同一と見なす点は照合していない。インド側
+の伝統は対応する movement を選ばず、関係を張っていない。
 
 ## 未着手
 
