@@ -6634,7 +6634,7 @@
     },
     "movement/tarnovo-artistic-school": {
       "completed": true,
-      "content_sha256": "05266b645e9da8e29596347a7dc4e9d03f35f9eb176dac6b30aec76b3782d365",
+      "content_sha256": "601f87b39d599b9b44ba8340dc9601e1c7201f141ac5719a77afb69094ad787c",
       "history": [
         {
           "accepted": true,
@@ -6643,7 +6643,7 @@
           "value_sha256": "c46c041ce888ac802aeaa833971696d791475277bca48f0f1a6615633aedf6c9"
         }
       ],
-      "source_commit": "372928427b3dcdb1921e7c2c9fe5ff2e305d51e9",
+      "source_commit": "c062d63e717cbbcede36411aae13054565df030d",
       "tags": []
     },
     "movement/thirteen-moderns": {
