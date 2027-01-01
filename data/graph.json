@@ -19050,7 +19050,7 @@
       "claims": [
         {
           "field": "time",
-          "source": "https://en.wikipedia.org/wiki/Painting_of_the_Tarnovo_Artistic_School",
+          "source": "https://whc.unesco.org/en/list/45",
           "certainty": "scholarly"
         },
         {
@@ -19060,7 +19060,7 @@
         },
         {
           "field": "kind",
-          "source": "https://en.wikipedia.org/wiki/Painting_of_the_Tarnovo_Artistic_School",
+          "source": "https://whc.unesco.org/en/list/45",
           "certainty": "scholarly"
         }
       ],
@@ -19096,6 +19096,11 @@
           "note": "『Painting of the Tarnovo Artistic School』の項。13〜14世紀、第二次ブルガリア帝国の 首都タルノヴォを中心地としたブルガリア絵画の主流とし、ビザンティン帝国のパレオロゴス朝 ルネサンスの影響を受けつつ独自の様式を持つと記す。代表的な写本としてソフィア詩篇（1337年）、 トミッチ詩篇（c.1360年）、イヴァン・アレクサンダル皇帝の四福音書（1355-56年、現ロンドン） を挙げる"
         },
         {
+          "url": "https://whc.unesco.org/en/list/45",
+          "kind": "institutional",
+          "note": "UNESCO世界遺産センター『Rock-Hewn Churches of Ivanovo』（2027-01-02取得、web.archive.org/web/20241218235539/経由）。ブルガリア北東部ルセンスキ・ロム川沿いの岩窟聖堂群で、13〜14世紀の5つの記念物を第二次ブルガリア国家（1187-1396）の例とし、14世紀の壁画を『タルノヴォ画派（Tarnovo School of painting）』の画家たちの技量の証と記す。1979年登録（基準 ii・iii）。タルノヴォが画派の発祥地・中心地であることは述べていない"
+        },
+        {
           "url": "https://en.wikipedia.org/wiki/Gospels_of_Tsar_Ivan_Alexander",
           "kind": "reference",
           "note": "『Gospels of Tsar Ivan Alexander』の項。1355-56年制作、大英図書館Add MS 39627として 現存し、タルノヴォ画派の伝統に連なる複数の匿名画家による366〜367点の細密画を含むと記す"
@@ -19107,7 +19112,7 @@
         }
       ],
       "status": "draft",
-      "updated": "2026-10-22",
+      "updated": "2027-01-02",
       "path": "entities/movements/tarnovo-artistic-school.md"
     },
     "movement/thirteen-moderns": {

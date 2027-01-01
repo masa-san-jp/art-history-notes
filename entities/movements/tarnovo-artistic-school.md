@@ -27,9 +27,9 @@ naming:
   note: "首都タルノヴォの名を冠した括りは後代の美術史記述によるもので、当事者（無名の画家たち）が
     自らをこの名で呼んだ記録は無い"
 claims:
-  - {field: time, source: "https://en.wikipedia.org/wiki/Painting_of_the_Tarnovo_Artistic_School", certainty: scholarly}
+  - {field: time, source: "https://whc.unesco.org/en/list/45", certainty: scholarly}
   - {field: originated_in, source: "https://en.wikipedia.org/wiki/Painting_of_the_Tarnovo_Artistic_School", certainty: scholarly}
-  - {field: kind, source: "https://en.wikipedia.org/wiki/Painting_of_the_Tarnovo_Artistic_School", certainty: scholarly}
+  - {field: kind, source: "https://whc.unesco.org/en/list/45", certainty: scholarly}
 evidence: []
 space:
   - {role: originated_in, target: place/veliko-tarnovo}
@@ -46,6 +46,9 @@ sources:
       ルネサンスの影響を受けつつ独自の様式を持つと記す。代表的な写本としてソフィア詩篇（1337年）、
       トミッチ詩篇（c.1360年）、イヴァン・アレクサンダル皇帝の四福音書（1355-56年、現ロンドン）
       を挙げる"
+  - url: "https://whc.unesco.org/en/list/45"
+    kind: institutional
+    note: "UNESCO世界遺産センター『Rock-Hewn Churches of Ivanovo』（2027-01-02取得、web.archive.org/web/20241218235539/経由）。ブルガリア北東部ルセンスキ・ロム川沿いの岩窟聖堂群で、13〜14世紀の5つの記念物を第二次ブルガリア国家（1187-1396）の例とし、14世紀の壁画を『タルノヴォ画派（Tarnovo School of painting）』の画家たちの技量の証と記す。1979年登録（基準 ii・iii）。タルノヴォが画派の発祥地・中心地であることは述べていない"
   - url: "https://en.wikipedia.org/wiki/Gospels_of_Tsar_Ivan_Alexander"
     kind: reference
     note: "『Gospels of Tsar Ivan Alexander』の項。1355-56年制作、大英図書館Add MS 39627として
@@ -55,7 +58,7 @@ sources:
     note: "大英図書館公式ブログ（元のURLは2026年10月に404となったため、Wayback Machineの2025-04-24保存版を指す）。写本が17世紀までにアトス山の聖パウロ修道院に渡り、1837年に
       同修道院長からイギリス人旅行者ロバート・カーゾンへ贈られ、最終的に同館所蔵となった経緯を記す"
 status: draft
-updated: 2026-10-22
+updated: 2027-01-02
 ---
 
 # タルノヴォ画派 / Painting of the Tarnovo Artistic School
@@ -86,6 +89,15 @@ updated: 2026-10-22
 政体・時代の枠を通じて、匿名の複数の画家（ボヤナの画家、四福音書の細密画家たち）が代々の発注に
 応じて制作し続けた点を、[ノヴゴロド派](novgorod-school-icon-painting.md)・
 [モスクワ派](moscow-school-icon-painting.md)と同型の構造と見た。
+
+## UNESCOとの照合（2027-01-02）
+
+UNESCO世界遺産センター「Rock-Hewn Churches of Ivanovo」（機関資料）は、13〜14世紀の5つの記念物を
+第二次ブルガリア国家（1187-1396）の例とし、14世紀の壁画を「タルノヴォ画派」の画家たちの作と記す。
+`time`の13〜14世紀と、政体の存続に結びつく`kind: period-style`はこの記述で確かめた。
+**未確認**: `originated_in`のヴェリコ・タルノヴォ。UNESCOは画派の名を挙げるだけで、発祥地・中心地が
+タルノヴォだとは述べず、英語版Wikipedia（二次情報）に頼ったまま。ボヤナ教会（UNESCO 42）の記述にも
+タルノヴォ画派の語は無い。この1点を機関資料で確かめるまで`draft`のままにする。
 
 ## 文化圏間の接続
 
